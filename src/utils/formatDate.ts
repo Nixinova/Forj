@@ -1,8 +1,20 @@
 export function formatDate(date: Date): string {
-	const [, month, day, year] = date.toDateString().split(" ");
-	return `${day} ${month} ${year}`;
+	return Intl.DateTimeFormat("en-GB", {
+		year: "numeric",
+		month: "short",
+		day: "numeric",
+	}).format(date);
 }
 
 export function formatDateTime(date: Date): string {
-	return date.toUTCString().replace("GMT", "UTC");
+	return (
+		Intl.DateTimeFormat("en-GB", {
+			year: "numeric",
+			month: "short",
+			day: "numeric",
+			hour: "2-digit",
+			minute: "2-digit",
+			timeZone: "Etc/UTC",
+		}).format(date) + " UTC"
+	);
 }
