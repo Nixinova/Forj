@@ -47,11 +47,6 @@
 .bugVer {
 	padding: 0.1em 0.25em;
 	border-radius: 4px;
-	background-color: #e0e0e0;
+	background-color: #ccc;
 	font-size: small;
-
-	&::before {
-		content: "~";
-		font-size: xx-small;
-	}
 }
