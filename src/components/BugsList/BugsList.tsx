@@ -27,7 +27,8 @@ export function BugsList() {
 				{bugsList.map((bug: Bug) => (
 					<div key={bug.id} className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")} onClick={() => setSelectedBug(bug)}>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
-						<span className={s.bugVer}>{dateToTU(new Date(bug.dateTime))?.name}</span>
+						<span className={s.pill}>{dateToTU(new Date(bug.dateTime))?.name}</span>
+						<span className={s.pill}>💬 {bug.replies?.length ?? 0}</span>
 					</div>
 				))}
 				{!bugsList.length && <div className={s.noResults}>No results found</div>}

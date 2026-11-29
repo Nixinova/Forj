@@ -44,9 +44,10 @@
 	margin-block: 0;
 }
 
-.bugVer {
+.pill:not(:empty) {
+	margin-inline: 0.1em;
 	padding: 0.1em 0.25em;
 	border-radius: 4px;
-	background-color: #ccc;
+	background-color: #c8c8c8;
 	font-size: small;
 }
