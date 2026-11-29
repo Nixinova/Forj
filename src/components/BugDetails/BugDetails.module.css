@@ -48,7 +48,7 @@
 
 .bugReaction {
 	margin-inline: 0.25rem;
-	background-color: #f0f0f0;
+	background-color: #ddd;
 	border-radius: 0.25rem;
 	padding: 0.1rem 0.25rem;
 	font-size: small;
@@ -98,7 +98,7 @@
 
 .bugReplyReaction {
 	margin-inline: 0.5rem;
-	background-color: #f0f0f0;
+	background-color: #ddd;
 	border-radius: 0.25rem;
 	padding: 0.1rem 0.25rem;
 	font-size: small;

@@ -1012,6 +1012,12 @@
 	},
 	{
 		"title": "Aura campfire doesn't work.",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1500306589519708370",
 		"id": "869d4wy8p",
 		"description": "I'm having a bug with the aura campfire. When I start my world, it won't let me interact with it to pass the time. I tried breaking it and putting it back, but the only way to fix it is by restarting the game.  The game is amazing.\n",
@@ -1078,6 +1084,12 @@
 	},
 	{
 		"title": "Textures for stone bricks when using sculpting don't line up",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1495172450466398509",
 		"id": "869cyuedv",
 		"description": "I was sculpting some stone bricks and then noticed the textures don't line up.\n",
@@ -1146,6 +1158,12 @@
 	},
 	{
 		"title": "Wingsuit upgrade keeps repeating",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1482618877165834390",
 		"id": "869cfzb5p",
 		"description": "The game is great but I guess in the end on the very last upgrade, when creating a wingsuit in the game I created it 2 times and it is telling me to create it again, so this could have been my 3rd time, so basically if I do this again I probably would have been wasting my saps, vertium fiber, and silk for nothing.\n",
@@ -1622,6 +1640,12 @@
 	},
 	{
 		"title": "The camera still changes to 1st person when re-entering a world.",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1400463065434030091",
 		"id": "869a00dqe",
 		"description": " \nI left my world in 3rd person, then when I re-entered my world I was in 1st person. \n\n\n\n\n\n\n",
@@ -2185,6 +2209,12 @@
 	},
 	{
 		"title": "Placing blocks has a visual delay sometimes when placing a long line at once",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1415364736421204182",
 		"id": "869aef5fb",
 		"description": " \ni was placing blocks in creative, in a line, and they just got delayed when placing. The blocks all still ended up correctly placed, but it meant i couldn't see that they were being placed. \n\n\nThis could potentially be a performance related thing?\n\n\n\n\n\n\n",
@@ -2900,6 +2930,12 @@
 	},
 	{
 		"title": "Phantom Aurberry Bush",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1368250324191543318",
 		"id": "8698y3tr9",
 		"description": " \nI was placing a bunch of the bushes, when suddenly they would stop rendering until others were placed or removed. And when a group came back, another vanished.\n\n\n\n\n",
@@ -3000,6 +3036,12 @@
 	},
 	{
 		"title": "Tunneller Scouts Don't Attack Players On Ice",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1372354307256488007",
 		"id": "86992dngt",
 		"description": " \nThis might not actually be an issue, it could be an intended feature but it seems quite strange and I feel like it could be unintentional.\n\nI was messing around with my current favourite creature and noticed that they don't seem to attack players who are standing on (or at least have their hitbox over) ice. It also may be if the path from the creature to the player goes over ice, I haven't checked yet.\n\nWhenever the player is on ice, the Tunneller Scout will ALWAYS burrow into the ground even if standing just a short distance away and never attacks. Sometimes it won't even go anywhere, it will just dive underground and then pop back up in the same place.\n\nI thought maybe they just can't roll around on the ice due to it being slippery but then I saw them doing exactly that, just not towards the player. They always just burrow away!\n\nIt doesn't matter whether the Tunneller Scout is on ice itself or not, it always burrows when at all interested in the player. As soon as the player steps off the ice it can suddenly attack again, but something about standing on the ice means they won't attack even though they can still do everything naturally by themselves when the player isn't involved.\n\nI tried standing on a single block in the middle of the ice but I think the hitbox is too big for that. I haven't been able to try on a larger area surrounded by ice yet.\n\n\n\n\n",
@@ -4348,6 +4390,12 @@
 	},
 	{
 		"title": "Plants regenerating",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1377319386120978512",
 		"id": "86997mv5e",
 		"description": " \nUpdating a world from the last build to the current one causes plants to regenerate, sometimes floating where players have previously destroyed elements.\n\n\n\n\n",
@@ -4566,6 +4614,12 @@
 	},
 	{
 		"title": "When going up stairs at some angles the game's camera stutters",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367191469860982814",
 		"id": "8698x8mtq",
 		"description": " \nWhen going up multiple steps in a straight or 90° angle the games camera seems to freaks out slightly. When in the other perspective it looks like the character is being teleported up those steps\n\n\n\n\n",
@@ -4929,6 +4983,12 @@
 	},
 	{
 		"title": "Can duplicate items while crafting at high enough speed",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1378635186740396093",
 		"id": "86998myed",
 		"description": " \nI decided to craft/cook all my raw meat at once at 10 at a time and was able to get an additional 10 cooked meat\n\n\n\n\n",
@@ -5143,6 +5203,12 @@
 	},
 	{
 		"title": "Respawning with very short render distance",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1383785694723444886",
 		"id": "8699ebzm8",
 		"description": " \nIf you go far away from your spawn point, leave the world and rejoin and die, when respawning you will have a very short render distance temporarily.\n\n\n\n\n",
@@ -5401,6 +5467,12 @@
 	},
 	{
 		"title": "Glitching Collisions And Falling Through The Map",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1370472478354313378",
 		"id": "86990kenm",
 		"description": " \nHappened in two separate locations. It seems to be due to the complex shapes in the natural caves.\n\nIt looks like diagonal walls combined with sloping floors causes the collisions to mess up and push the hitbox into the walls/floor which can result in either falling through the world into a cave below you, or if there are no caves present then you will just fall right into the void and die. This is incredibly concerning when you lose your items in Survival mode.\n\nThis has happened both from trying to find an issue and also just whilst walking around exploring and stumbling into it.\n\nThe clips provided show that it can be very easy to do over and over again and it can be done very easily by accident when just exploring around (one of the clips even shows that).\n\nI think whilst this issue of course will need to be fixed separately, it would also be useful to make it so dying by falling through the map doesn't cause you to lose your items as players who do this by accident are likely upset by losing their items, and players who wish to do this intentionally are most likely perfectly fine with the idea of keeping their inventory from it. Though I do see how this could be used as an exploit on multiplayer worlds in future.\n\n\n\n\n",
@@ -5748,6 +5820,12 @@
 	},
 	{
 		"title": "Animation Completely Messed Up",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1372349799420006542",
 		"id": "86992dkdy",
 		"description": " \nI'm not actually sure if anything triggered this to happen or if the game just completely went mad. The only thing I did before going into third person and seeing this was mess around and die in the void but I don't think that caused it.\n\nIt seems to be affecting every animation except idle flying.\n\nI thought it was just everything being inverted (so forwards becomes backwards etc) but then it seems like the animations could be different to what they were earlier.\n\n\n\n\n",
@@ -5887,6 +5965,12 @@
 	},
 	{
 		"title": "Sound cuts out when going past the 4096 border",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367570871585079420",
 		"id": "8698xj03q",
 		"description": " \nIf you rapidly place blocks you notice that the sound stops when going past the 4096 border. Its also noticable when gliding but the sound replays after a bit.\n\n\n\n\n",
@@ -6284,6 +6368,12 @@
 	},
 	{
 		"title": "If you disable cycle time of day and switch to survival the toggle will get re-enabled",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1377612240001171477",
 		"id": "86997w58y",
 		"description": " \nI was building something in my creative world, went into survival mode to do something and then went back into creative. After some time, I realised the game has re-enabled the daylight cycle toggle without me touching it.\n\n\n\n\n",
@@ -6319,6 +6409,12 @@
 	},
 	{
 		"title": "Z-fighting between carved glass and carved elements",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1373168918981644360",
 		"id": "86993bhvm",
 		"description": " \nCarved glass with a partially removed flat face touching a partially removed flat face of another element causes texture fighting, also known as z-fighting, stitching, or plane fighting.\n\nThe section where two differently shaped non-square faces overlap will have the z-fighting. The fighting itself occurs between the partially transparent far side of the glass and the texture of the element behind it. This causes the visible texture to alternate between slightly muted and heavily muted by the glass. Slightly muted is the current expected result for a full element touching a full glass element (the front of the glass causes it to be slightly muted). Heavily muted is the current result when air separates the element from the glass. Heavily muted is seen despite there being no air between the elements.\n\nWhen texture fighting occurs, the texture shifts rapidly as a player changes their position or camera angle. It occurs in triangles that are characteristic of the polygon meshes of the both elements, as well as jagged stripes and patches that seem like rounding errors. The heavily muted texture tends to dominate.\n\nZ-fighting occurs only when the two shapes of carving are not both square in nature. Particularly, if only stairs and/or slabs are used, there will be no z-fighting, and the slightly muted texture is correctly seen. This may be due to the precision of the mesh's coordinates for square-based carvings.\n\nZ-fighting occurs in all 6 directions (NWSE Up Down), at seemingly all possible coordinates. Z-fighting appears less random and less jagged the closer the player character gets to the elements.\n\n\n\n\n",
@@ -6600,6 +6696,12 @@
 	},
 	{
 		"title": "Hitting Mobs Through Blocks",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367269078825439362",
 		"id": "8698xaegj",
 		"description": " \nConsistent bug.\n\n\n\n\n",
@@ -6995,6 +7097,12 @@
 	},
 	{
 		"title": "Flying through blocks",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367958164955205652",
 		"id": "8698y0t8z",
 		"description": " \nFlying into a corner that has a slope.\nIt deals with how fast you are going as you have to be moving fast for it to glitch you through the wall.\nI got to do it multiple times but the video I attached had me go into a cave below.\n\n\n\n\n",
@@ -7065,6 +7173,12 @@
 	},
 	{
 		"title": "unintentional horizontal movements while building vertically underwater",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367580303656353882",
 		"id": "8698xj3z8",
 		"description": " \nWhile quickly building vertically underwater from the water floor to the surface, the player keeps moving\n\n\n\n\n",
@@ -7260,6 +7374,12 @@
 	},
 	{
 		"title": "When rapid placing you can place blocks inside mobs",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367838875753386106",
 		"id": "8698xwugc",
 		"description": " \nPlace a block away from a mob and continue holding place while moving. You can now place blocks inside the mob\n\n\n\n\n",
@@ -7496,6 +7616,12 @@
 	},
 	{
 		"title": "Lighting",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1368661139730333787",
 		"id": "8698y9t9d",
 		"description": " \nLighting at nighttime is discolouring blocks I assume more than planned. Sand goes green. Bricks go black\n\n\n\n\n",
@@ -8121,6 +8247,12 @@
 	},
 	{
 		"title": "Unable to place passable blocks on the same block you’re standing on",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1371317298094145536",
 		"id": "86990wack",
 		"description": " \nWhen looking down, I cannot place flowers nor torchers on the block I am standing on. Since you can just walk right through them, I believe normally you should be able to place it directly under you without jumping or being in the air.\n\n\n\n\n",
@@ -8218,6 +8350,12 @@
 	},
 	{
 		"title": "Light can pass through certain sculpted elements",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1369180488656486473",
 		"id": "8698yvdga",
 		"description": " \nIf a stair and ramp element are placed by each other on opposite sides of the block, there is no visible gap between the elements. however light can still pass through them. The same can occur with the concave and convex sloped elements.\n\n\n\n\n",
@@ -8253,6 +8391,12 @@
 	},
 	{
 		"title": "Flowing water occasionally replaces newly placed blocks",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 3
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1369178260021313667",
 		"id": "8698yvcxw",
 		"description": " \nI was working on building a dock off an island into some water. Occasionally when I would break a block and replace it with another one, the newly placed block would disappear after a few seconds. I assume this is due to the water wanting to flow into that space, but not realizing that there is already a solid block there. \n\n\n\n\n",
@@ -8345,6 +8489,12 @@
 	},
 	{
 		"title": "Kibi sometimes gets stuck with eating animation",
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367434245643046942",
 		"id": "8698xd3wm",
 		"description": " \nMostly this happens randomly and  it happen near of places where Kibi cannot go somewhere! When it is gets stuck it is only sit down and eat (and can be in there like multiple minutes (not take time but i seen it not moved there even he/she has way go what i make him)\n\n\n\n\n",

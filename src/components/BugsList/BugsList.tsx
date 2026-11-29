@@ -37,6 +37,7 @@ export function BugsList() {
 							)}
 						</span>
 						<span className={s.pill}>{dateToTU(new Date(bug.dateTime))?.name}</span>
+						<span className={s.pill}>{bug.reactions?.map((x) => x.emoji + x.count)}</span>
 						<span className={s.pill}>💬 {bug.replies?.length ?? 0}</span>
 						<span className={[s.pill, s.smallPill].join(" ")}>{isBugTriaged(bug) ? "Triaged" : ""}</span>
 					</div>
