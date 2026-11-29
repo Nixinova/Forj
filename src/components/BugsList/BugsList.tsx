@@ -7,10 +7,12 @@ import s from "./BugsList.module.css";
 export function BugsList() {
 	const [selectedBug, setSelectedBug] = useState<Bug | null>(null);
 
+	const bugsList = bugs.sort((a, b) => -a.dateTime.localeCompare(b.dateTime));
+
 	return (
 		<div className={s.bugsList}>
-			<div>
-				{bugs.map((bug: Bug) => (
+			<div className={s.bugListSidebar}>
+				{bugsList.map((bug: Bug) => (
 					<div key={bug.id} className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")} onClick={() => setSelectedBug(bug)}>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
 					</div>
