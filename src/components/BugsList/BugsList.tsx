@@ -6,6 +6,7 @@ import s from "./BugsList.module.css";
 import { Filters } from "../Filters/Filters";
 import { BugDetails } from "../BugDetails/BugDetails";
 import { dateToTU } from "../../utils/dateToTU";
+import { isBugTriaged } from "../../utils/isBugTriaged";
 
 export function BugsList() {
 	const [selectedBug, setSelectedBug] = useState<Bug | null>(null);
@@ -22,6 +23,7 @@ export function BugsList() {
 						<h2 className={s.bugTitle}>{bug.title}</h2>
 						<span className={s.pill}>{dateToTU(new Date(bug.dateTime))?.name}</span>
 						<span className={s.pill}>💬 {bug.replies?.length ?? 0}</span>
+						<span className={[s.pill, s.smallPill].join(" ")}>{isBugTriaged(bug) ? "Triaged" : ""}</span>
 					</div>
 				))}
 				{!bugsList.length && <div className={s.noResults}>No results found</div>}

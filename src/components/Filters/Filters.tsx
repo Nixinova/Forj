@@ -4,6 +4,7 @@ import { VersionsInfo } from "../../data/versions";
 import { tuToDateRange } from "../../utils/tuToDateRange";
 import { useEffect, useState } from "react";
 import type { Bug } from "../../types/Bug";
+import { isBugTriaged } from "../../utils/isBugTriaged";
 
 type FiltersProps = {
 	bugs: Bug[];
@@ -13,16 +14,18 @@ type FiltersProps = {
 export function Filters({ bugs, setFilteredBugs }: FiltersProps) {
 	const [search, setSearch] = useState<string | null>(null);
 	const [dateRange, setDateRange] = useState<{ min: Date; max: Date } | null>(null);
+	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(null);
 
 	useEffect(() => {
 		const inclusionFilter = (bug: Bug) => {
 			const matchesSearch = !search || JSON.stringify(Object.values(bug)).toLocaleLowerCase().includes(search.toLocaleLowerCase());
 			const matchesDateRange = !dateRange || (new Date(bug.dateTime) >= dateRange.min && new Date(bug.dateTime) <= dateRange.max);
-			return matchesSearch && matchesDateRange;
+			const matchesStatus = !status || (status === "triaged") === isBugTriaged(bug);
+			return matchesSearch && matchesDateRange && matchesStatus;
 		};
 		const newBugs = bugs.filter(inclusionFilter);
 		setFilteredBugs(newBugs);
-	}, [bugs, search, dateRange]);
+	}, [bugs, search, dateRange, status]);
 
 	return (
 		<>
@@ -37,6 +40,14 @@ export function Filters({ bugs, setFilteredBugs }: FiltersProps) {
 					{VersionsInfo.map((x) => (
 						<option key={x.version}>{x.name}</option>
 					))}
+				</select>
+			</label>
+			<label className={s.label}>
+				<>Status: </>
+				<select onChange={({ target: { value } }) => setStatus(!value ? null : (value as "triaged" | "untriaged"))}>
+					<option></option>
+					<option value="triaged">Triaged</option>
+					<option value="untriaged">Stale</option>
 				</select>
 			</label>
 		</>
