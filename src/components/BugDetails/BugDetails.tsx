@@ -31,7 +31,8 @@ export function BugDetails({ bug }: { bug: Bug }) {
 			<span className={s.bugReactions}>
 				{bug.reactions?.map((reaction) => (
 					<span key={reaction.emoji} className={s.bugReaction}>
-						{reaction.emoji}
+						{reaction.emoji.length > 2 ? ":" + reaction.emoji + ":" : reaction.emoji}
+						&thinsp;
 						{reaction.count}
 					</span>
 				))}
@@ -57,7 +58,8 @@ export function BugDetails({ bug }: { bug: Bug }) {
 						<span className={s.bugReplyReactions}>
 							{reply.reactions?.map((reaction) => (
 								<span key={reaction.emoji} className={s.bugReplyReaction}>
-									{reaction.emoji}
+									{reaction.emoji.length > 2 ? ":" + reaction.emoji + ":" : reaction.emoji}
+									&thinsp;
 									{reaction.count}
 								</span>
 							))}
