@@ -4,6 +4,7 @@ import type { User } from "./User";
 type MessageId = string;
 
 export type Message = {
+	url: string;
 	id: MessageId;
 	user: User;
 	text: string;

@@ -35,6 +35,7 @@ function scrape() {
 		});
 		if (i === 0) {
 			const match = msgText.textContent.match(/^ID: (\S+)\s+Description: (.+)\s+Please add any relevant images as a reply.$/s);
+			newBug.url = window.location.href;
 			newBug.id = match[1];
 			newBug.description = match[2];
 			newBug.dateTime = msgTime;
@@ -42,6 +43,7 @@ function scrape() {
 		} else {
 			newBug.replies ??= [];
 			newBug.replies.push({
+				url: window.location.href.replace(/\d+\/threads\/\d+$/, "") + msg.id.split("-").slice(2).join("/"),
 				id: msgs[i].id.split("-")[3],
 				user: {
 					displayName: msgUser.textContent,

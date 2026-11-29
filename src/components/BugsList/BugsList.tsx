@@ -21,7 +21,11 @@ export function BugsList() {
 					<>
 						<span className={s.bugId}>{selectedBug.id}</span>
 						<h2 className={s.bugTitle}>{selectedBug.title}</h2>
-						<span className={s.bugDateTime}>{new Date(selectedBug.dateTime).toUTCString()}</span>
+						<span className={s.bugDateTime}>
+							<a href={selectedBug.url} target="_blank" rel="noopener noreferrer">
+								{new Date(selectedBug.dateTime).toUTCString()}
+							</a>
+						</span>
 						<p className={s.bugDescription}>{selectedBug.description}</p>
 						<span className={s.bugReactions}>
 							{selectedBug.reactions?.map((reaction) => (
@@ -38,7 +42,11 @@ export function BugsList() {
 									<span className={s.bugReplyRoleLabel} style={{ backgroundColor: reply.user.topRole?.colour }}>
 										{reply.user.topRole?.name}
 									</span>
-									<span className={s.bugReplyDateTime}>{new Date(reply.dateTime).toUTCString()}</span>
+									<span className={s.bugReplyDateTime}>
+										<a href={reply.url} target="_blank" rel="noopener noreferrer">
+											{new Date(reply.dateTime).toUTCString()}
+										</a>
+									</span>
 									<p className={s.bugReplyText}>{reply.text}</p>
 									<span className={s.bugReplyReactions}>
 										{reply.reactions?.map((reaction) => (

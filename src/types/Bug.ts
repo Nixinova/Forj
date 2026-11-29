@@ -3,6 +3,7 @@ import type { Reaction } from "./Reaction";
 
 // must be json-compatible
 export type Bug = {
+	url: string;
 	id: string;
 	title: string;
 	description: string;
