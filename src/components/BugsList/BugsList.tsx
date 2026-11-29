@@ -5,6 +5,7 @@ import type { Bug } from "../../types/Bug";
 import s from "./BugsList.module.css";
 import { Filters } from "../Filters/Filters";
 import { BugDetails } from "../BugDetails/BugDetails";
+import { dateToTU } from "../../utils/dateToTU";
 
 export function BugsList() {
 	const [selectedBug, setSelectedBug] = useState<Bug | null>(null);
@@ -26,6 +27,7 @@ export function BugsList() {
 				{bugsList.map((bug: Bug) => (
 					<div key={bug.id} className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")} onClick={() => setSelectedBug(bug)}>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
+						<span className={s.bugVer}>{dateToTU(new Date(bug.dateTime))?.name}</span>
 					</div>
 				))}
 				{!bugsList.length && <div className={s.noResults}>No results found</div>}

@@ -43,3 +43,15 @@
 	font-weight: bold;
 	margin-block: 0;
 }
+
+.bugVer {
+	padding: 0.1em 0.25em;
+	border-radius: 4px;
+	background-color: #e0e0e0;
+	font-size: small;
+
+	&::before {
+		content: "~";
+		font-size: xx-small;
+	}
+}
