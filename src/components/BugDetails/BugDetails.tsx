@@ -54,6 +54,7 @@ export function BugDetails({ bug }: { bug: Bug }) {
 							</a>{" "}
 							• {dateToTU(new Date(reply.dateTime))?.name}
 						</span>
+						<span className={s.bugReplyTo}>{bug.replies?.find(x=>x.id===reply.replyTo)?.text.replace(/(?<=^.{60}).+$/, '...')}</span>
 						<p className={s.bugReplyText}>{reply.text}</p>
 						<span className={s.bugReplyReactions}>
 							{reply.reactions?.map((reaction) => (
