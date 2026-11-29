@@ -38,7 +38,7 @@ function scrape() {
 			return { emoji: emoji.alt, count: Number(count.textContent) };
 		});
 		if (i === 0) {
-			const match = msgText.textContent.match(/^ID: (\S+)\s+Description: (.+)\s+Please add any relevant images as a reply.$/s);
+			const match = msgText.textContent.match(/^ID:\s?(\S+)\s+Description:(.+)\s+Please add any relevant images as a reply.$/s);
 			newBug.url = window.location.href;
 			newBug.id = match[1];
 			newBug.description = match[2];
@@ -51,10 +51,13 @@ function scrape() {
 				id: msgs[i].id.split("-")[3],
 				user: {
 					displayName: msgUser.textContent,
-					topRole: {
-						name: msgRole.textContent,
-						colour: msgUser.style.color,
-					},
+					topRole:
+						msgRole.textContent !== msgUser.textContent
+							? {
+									name: msgRole.textContent,
+									colour: msgUser.style.color || msgUser.style.textDecorationColor,
+								}
+							: undefined,
 				},
 				text: msgText?.textContent ?? "",
 				replyTo: msgReply?.id.replace("message-content-", "") ?? "",
@@ -79,6 +82,8 @@ function prepare() {
 			.join("\n");
 		list.replaceWith(document.createTextNode(text));
 	});
+	// inline threads links
+	document.querySelectorAll("span.channelWithIcon").forEach((span) => (span.innerText = "[[" + span.innerText + "]]"));
 }
 
 function copyBugs() {
