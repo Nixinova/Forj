@@ -6,11 +6,12 @@ import { formatDateTime } from "../../utils/formatDate";
 import s from "./BugDetails.module.css";
 
 export function BugDetails({ bug }: { bug: Bug }) {
+	document.querySelector("title")!.innerText = "Forj | " + bug.title;
 	const [copied, setCopied] = useState(false);
 	return (
 		<>
 			<span
-				className={[s.bugId, copied?'':s.copyable].join(' ')}
+				className={[s.bugId, copied ? "" : s.copyable].join(" ")}
 				title={copied ? "Copied" : "Copy"}
 				onClick={() => {
 					navigator.clipboard.writeText(location.href);
