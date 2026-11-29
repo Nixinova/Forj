@@ -13,6 +13,8 @@ const selectors = {
 function scrape() {
 	window.bugs ??= {};
 
+	prepare();
+
 	/** @type {Partial<import('../src/types/Bug').Bug>} */
 	const newBug = {};
 
@@ -21,7 +23,6 @@ function scrape() {
 		.getAttribute("aria-label")
 		.replace(/ \(thread\)$/, "");
 	const msgs = Array.from(document.querySelectorAll(selectors.msg));
-	document.querySelectorAll("img.emoji").forEach((img) => (img.innerHTML = img.alt));
 	for (let i = 0; i < msgs.length; i++) {
 		const msg = msgs[i];
 		const msgText = msg.querySelector(selectors.msg_text);
@@ -62,8 +63,23 @@ function scrape() {
 	window.bugs[newBug.id] = newBug;
 }
 
+function prepare() {
+	// inline all emojis
+	document.querySelectorAll("img.emoji").forEach((img) => (img.innerHTML = img.alt));
+	// remove hidden text
+	document.querySelectorAll(selectors.msg_text + " " + '[class*="hiddenVisually"]').forEach((span) => span.remove());
+	// replace all lists (ol, ul) with text bullets
+	document.querySelectorAll(selectors.msg_text + " ol, " + selectors.msg_text + " ul").forEach((list) => {
+		const bullet = list.tagName === "OL" ? list.start + "." : "•";
+		const text = Array.from(list.querySelectorAll("li"))
+			.map((li) => `${bullet} ${li.textContent}`)
+			.join("\n");
+		list.replaceWith(document.createTextNode(text));
+	});
+}
+
 function copyBugs() {
-	copy(JSON.stringify(Array.from(Object.values(window.bugs)), null, 2));
+	copy(JSON.stringify(Array.from(Object.values(window.bugs)), null, 4).replace(/ {4}/g, "\t"));
 }
 
 scrape();
