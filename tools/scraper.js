@@ -51,13 +51,8 @@ function scrape() {
 				id: msgs[i].id.split("-")[3],
 				user: {
 					displayName: msgUser.textContent,
-					topRole:
-						msgRole.textContent !== msgUser.textContent
-							? {
-									name: msgRole.textContent,
-									colour: msgUser.style.color || msgUser.style.textDecorationColor,
-								}
-							: undefined,
+					colour: msgUser.style.color || msgUser.style.textDecorationColor,
+					specialRole: msgRole.textContent !== msgUser.textContent ? msgRole.textContent : undefined,
 				},
 				text: msgText?.textContent ?? "",
 				replyTo: msgReply?.id.replace("message-content-", "") ?? "",

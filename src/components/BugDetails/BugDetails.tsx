@@ -26,10 +26,10 @@ export function BugDetails({ bug }: { bug: Bug }) {
 			<div className={s.bugReplies}>
 				{bug.replies?.map((reply) => (
 					<div key={reply.id} className={s.bugReply}>
-						<span className={s.bugReplyUser}>{reply.user.displayName}</span>
-						<span className={s.bugReplyRoleLabel} style={{ backgroundColor: reply.user.topRole?.colour }}>
-							{reply.user.topRole?.name}
+						<span className={s.bugReplyUser} style={{ color: reply.user.colour }}>
+							{reply.user.displayName}
 						</span>
+						<span className={s.bugReplyRoleLabel}>{reply.user.specialRole}</span>
 						<span className={s.bugReplyDateTime}>
 							<a className={s.url} href={reply.url} target="_blank" rel="noopener noreferrer">
 								{formatDate(new Date(reply.dateTime))}
