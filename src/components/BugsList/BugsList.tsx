@@ -30,7 +30,12 @@ export function BugsList() {
 						}}
 					>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
-						<span className={s.bugDate}>{formatDate(new Date(bug.dateTime))}</span>
+						<span className={s.bugDate}>
+							{formatDate(new Date(bug.dateTime))}
+							{bug.replies && new Date(bug.dateTime).toDateString() !== new Date(bug.replies.at(-1)!.dateTime).toDateString() && (
+								<> &ndash; {formatDate(new Date(bug.replies.at(-1)!.dateTime))}</>
+							)}
+						</span>
 						<span className={s.pill}>{dateToTU(new Date(bug.dateTime))?.name}</span>
 						<span className={s.pill}>💬 {bug.replies?.length ?? 0}</span>
 						<span className={[s.pill, s.smallPill].join(" ")}>{isBugTriaged(bug) ? "Triaged" : ""}</span>
