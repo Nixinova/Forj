@@ -1,7 +1,7 @@
 const selectors = {
 	threadTitle: 'div[class*="chat"] > section[class*="chatContent"][aria-label]',
 	msg: 'div[class*="chat"] [data-list-id="chat-messages"] li[id^="chat-messages-"]',
-	msg_text: 'div[id^="message-content"] > span',
+	msg_text: 'div[id^="message-content"]',
 	msg_userText: 'span[id^="message-username"] > span:first-child',
 	msg_topRole: 'span[id^="message-username"] > span:last-child',
 	msg_time: 'time[id^="message-timestamp"]',
@@ -21,6 +21,7 @@ function scrape() {
 		.getAttribute("aria-label")
 		.replace(/ \(thread\)$/, "");
 	const msgs = Array.from(document.querySelectorAll(selectors.msg));
+	document.querySelectorAll("img.emoji").forEach((img) => (img.innerHTML = img.alt));
 	for (let i = 0; i < msgs.length; i++) {
 		const msg = msgs[i];
 		const msgText = msg.querySelector(selectors.msg_text);
@@ -30,7 +31,7 @@ function scrape() {
 		const msgReactions = Array.from(msg.querySelectorAll(selectors.msg_reactions)).map((reaction) => {
 			const emoji = reaction.querySelector(selectors.msg_reactions_emoji);
 			const count = reaction.querySelector(selectors.msg_reactions_count);
-			return { emoji: emoji.alt, count: count.textContent };
+			return { emoji: emoji.alt, count: Number(count.textContent) };
 		});
 		if (i === 0) {
 			const match = msgText.textContent.match(/^ID: (\S+)\s+Description: (.+)\s+Please add any relevant images as a reply.$/s);

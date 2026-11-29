@@ -7,17 +7,11 @@
 		"reactions": [
 			{
 				"emoji": "👍",
-				"user": {
-					"username": "User One",
-					"displayName": "User One"
-				}
+				"count": 2
 			},
 			{
 				"emoji": "❤️",
-				"user": {
-					"username": "User Two",
-					"displayName": "User Two"
-				}
+				"count": 1
 			}
 		],
 		"replies": [
@@ -41,7 +35,13 @@
 					"displayName": "User Four"
 				},
 				"text": "Another reply to the bug.",
-				"dateTime": "2024-06-15T14:00:00+12:00"
+				"dateTime": "2024-06-15T14:00:00+12:00",
+				"reactions": [
+					{
+						"emoji": "😂",
+						"count": 3
+					}
+				]
 			}
 		]
 	},

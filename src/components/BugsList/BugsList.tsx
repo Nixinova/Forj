@@ -25,8 +25,9 @@ export function BugsList() {
 						<p className={s.bugDescription}>{selectedBug.description}</p>
 						<span className={s.bugReactions}>
 							{selectedBug.reactions?.map((reaction) => (
-								<span key={reaction.emoji} title={reaction.user.displayName}>
+								<span key={reaction.emoji} className={s.bugReaction}>
 									{reaction.emoji}
+									{reaction.count}
 								</span>
 							))}
 						</span>
@@ -39,6 +40,14 @@ export function BugsList() {
 									</span>
 									<span className={s.bugReplyDateTime}>{new Date(reply.dateTime).toUTCString()}</span>
 									<p className={s.bugReplyText}>{reply.text}</p>
+									<span className={s.bugReplyReactions}>
+										{reply.reactions?.map((reaction) => (
+											<span key={reaction.emoji} className={s.bugReplyReaction}>
+												{reaction.emoji}
+												{reaction.count}
+											</span>
+										))}
+									</span>
 								</div>
 							))}
 						</div>
