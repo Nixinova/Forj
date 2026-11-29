@@ -56,7 +56,7 @@ function scrape() {
 				user: {
 					displayName: msgUser.textContent,
 					colour: msgUser.style.color || msgUser.style.textDecorationColor,
-					specialRole: msgRole.textContent !== msgUser.textContent ? msgRole.textContent : undefined,
+					specialRole: msgRole.textContent !== msgUser.textContent ? msgRole.textContent.replace(/ Level \d+/, "") : undefined,
 				},
 				text: msgText?.textContent ?? "",
 				replyTo: msgReply?.id.replace("message-content-", "") ?? "",
