@@ -60,7 +60,7 @@ function scrape() {
 					specialRole: msgRole.textContent !== msgUser.textContent ? msgRole.textContent.replace(/ Level \d+/, "") : undefined,
 				},
 				text: msgText?.textContent ?? "",
-				replyTo: msgReply?.id.replace("message-content-", "") ?? "",
+				replyTo: msgReply?.id.replace("message-content-", ""),
 				dateTime: msgTime,
 				reactions: msgReactions,
 			});

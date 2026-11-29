@@ -527,7 +527,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2026-07-29T15:30:14.747Z",
 				"reactions": []
 			},
@@ -540,7 +539,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Note: still a great update!",
-				"replyTo": "",
 				"dateTime": "2026-07-29T15:31:22.787Z",
 				"reactions": []
 			},
@@ -553,7 +551,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for the bug report. Is it Glass or Refined Glass? The latter issue is not a bug. You can't break an Active Gateway Terminal, once you activate one, it makes any other Gateway Terminals in the world Inactive. Inactive Gateway Terminals can still be broken.",
-				"replyTo": "",
 				"dateTime": "2026-07-29T15:32:02.725Z",
 				"reactions": []
 			},
@@ -579,7 +576,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "We'll look into the Refined Glass issue then, thanks!",
-				"replyTo": "",
 				"dateTime": "2026-07-29T15:34:35.709Z",
 				"reactions": [
 					{
@@ -619,7 +615,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, thanks for the bug report! As we are in pre-alpha the game won't yet support a large variety of aspect ratios. Could you please let us know what the aspect ratio/resolution of your screen is? This will help us in the future when it comes to widening screen compatibility 🙂",
-				"replyTo": "",
 				"dateTime": "2026-08-12T07:41:26.363Z",
 				"reactions": []
 			}
@@ -641,7 +636,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, thanks for the bug report! This is technically not a bug, it looks like you fell into a cave. There are instances where caves can generate next to water or completely underwater which are currently expected, however, we are hoping to make some improvements to this in the future as it isn't ideal.",
-				"replyTo": "",
 				"dateTime": "2026-08-05T09:15:24.157Z",
 				"reactions": []
 			}
@@ -663,7 +657,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, thanks for the bug report! We are aware of this issue internally, unfortunately it is a complicated issue to resolve but we're working hard on a fix for a future update!",
-				"replyTo": "",
 				"dateTime": "2026-08-05T09:13:00.346Z",
 				"reactions": []
 			}
@@ -685,7 +678,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2026-07-29T16:58:48.717Z",
 				"reactions": []
 			},
@@ -698,7 +690,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "👀 this is a interesting bug, I wonder how it occurs in the games code...?",
-				"replyTo": "",
 				"dateTime": "2026-07-29T17:00:21.264Z",
 				"reactions": []
 			},
@@ -711,7 +702,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I assume it just loads the magshells at two seperate points, and thats why it duplicates",
-				"replyTo": "",
 				"dateTime": "2026-07-29T17:00:47.538Z",
 				"reactions": []
 			},
@@ -724,7 +714,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "It gets bad when you dont notice it",
-				"replyTo": "",
 				"dateTime": "2026-07-29T17:01:00.087Z",
 				"reactions": [
 					{
@@ -742,7 +731,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Its now permanently spawning more and more every time i use a gateway, even after i break them all (edited)",
-				"replyTo": "",
 				"dateTime": "2026-07-29T17:20:27.868Z",
 				"reactions": []
 			},
@@ -755,7 +743,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, thanks for the bug report! We have identified the issue and resolved it internally. You should see a fix for this in a future update.",
-				"replyTo": "",
 				"dateTime": "2026-08-05T09:12:02.351Z",
 				"reactions": []
 			}
@@ -857,7 +844,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, could you tell us the exact instruction the game is giving?",
-				"replyTo": "",
 				"dateTime": "2026-06-03T08:53:44.218Z",
 				"reactions": []
 			}
@@ -879,7 +865,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Did the leaves also not touch other materials? such as grass or dirt or stone?",
-				"replyTo": "",
 				"dateTime": "2026-05-25T19:55:46.253Z",
 				"reactions": []
 			},
@@ -892,7 +877,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, thanks for the bug report! From the screenshot that was added I can see that a sculpted section of the tree was connected to a sculpted slope. Currently leaves will not auto-break if they are adjacent to any other Elements - This is behaviour we'd like to improve in future!",
-				"replyTo": "",
 				"dateTime": "2026-05-26T08:46:52.488Z",
 				"reactions": []
 			}
@@ -914,7 +898,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello thanks for the report! This is an intentional design but we appreciate the feedback - I've passed it onto the team 🙂",
-				"replyTo": "",
 				"dateTime": "2026-05-26T08:45:45.868Z",
 				"reactions": []
 			}
@@ -944,7 +927,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, just to check, are you using the sculpt tool on the very corner edge of the Element? Not the side. Here is a video showing the proper corner sculpting, alongside the normal stair sculpting.",
-				"replyTo": "",
 				"dateTime": "2026-05-19T13:12:37.032Z",
 				"reactions": []
 			}
@@ -966,7 +948,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, thanks for the bug report! This issue has already been fixed internally so this issue will be resolved in a future update.",
-				"replyTo": "",
 				"dateTime": "2026-05-15T08:18:32.296Z",
 				"reactions": []
 			}
@@ -1004,7 +985,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "It is not a bug. You need to upgrade the glider to get most out of it.",
-				"replyTo": "",
 				"dateTime": "2026-05-04T13:26:52.696Z",
 				"reactions": []
 			}
@@ -1032,7 +1012,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, thanks for the bug report. If your World is Online, you won't currently be able to pass time. This is currently expected but we will be adding the functionality to Online games in a future update.",
-				"replyTo": "",
 				"dateTime": "2026-05-04T07:59:14.503Z",
 				"reactions": []
 			}
@@ -1054,7 +1033,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! Yes this is an issue we are aware of, it affects any Element especially when using the Row mining tool - Looking to fix this in a future update",
-				"replyTo": "",
 				"dateTime": "2026-04-27T13:02:55.938Z",
 				"reactions": []
 			}
@@ -1076,7 +1054,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Snow Brick can be found in the same list as Stone Brick.\n\nPressing Y on Stone Brick will cycle through the variants. \nIf you have no ingredients it will default to stone, if you only had Snow it would default to Snow Brick.\nIf you have both Stone and Snow, it will default to Stone Brick.",
-				"replyTo": "",
 				"dateTime": "2026-04-27T08:38:54.642Z",
 				"reactions": []
 			}
@@ -1104,7 +1081,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2026-04-18T21:21:54.166Z",
 				"reactions": []
 			}
@@ -1126,7 +1102,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "The first one immediately equips. So you will find your wingsuit now performs better. A way of testing.. build aura campfire and set spawn point. Then die nearby. After respawning you should find the wingsuit at your deathpoint. This time it won’t immediately equip when picking up",
-				"replyTo": "",
 				"dateTime": "2026-04-12T07:42:17.747Z",
 				"reactions": []
 			}
@@ -1178,7 +1153,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Well stop crafting it then lol",
-				"replyTo": "",
 				"dateTime": "2026-03-15T07:01:57.153Z",
 				"reactions": []
 			},
@@ -1191,7 +1165,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "This is not a bug. The wingsuit is an item. When you die, you will also lose it.",
-				"replyTo": "",
 				"dateTime": "2026-03-15T16:17:54.325Z",
 				"reactions": []
 			}
@@ -1213,7 +1186,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "¿Tienes fotos o videos para mostrar lo que sucede?",
-				"replyTo": "",
 				"dateTime": "2026-02-25T06:03:39.725Z",
 				"reactions": []
 			}
@@ -1235,7 +1207,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:03:24.376Z",
 				"reactions": []
 			},
@@ -1248,7 +1219,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I was in the Xbox menu as soon as I pressed join",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:03:41.797Z",
 				"reactions": []
 			},
@@ -1261,7 +1231,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for this report @Jaxson. The 4J team will investigate and we'll reach back out if any additional information is desired. Cheers.",
-				"replyTo": "",
 				"dateTime": "2025-12-05T21:35:33.503Z",
 				"reactions": []
 			},
@@ -1274,7 +1243,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "@Jaxson It was noted by the dev team that you are using an old version/build of the game. Once you update this problem should be corrected. If you continue to encounter this issue once you've done so please feel free to raise another ticket. Thank you.",
-				"replyTo": "",
 				"dateTime": "2025-12-08T22:22:57.419Z",
 				"reactions": []
 			}
@@ -1296,7 +1264,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:02:59.276Z",
 				"reactions": []
 			},
@@ -1309,7 +1276,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Ignore my terrible parkour skill but you can see what I am talking about better now.",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:03:16.305Z",
 				"reactions": []
 			},
@@ -1322,7 +1288,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for the report, @Jaxson! 4J will investigate and if any additional information is requested then we will reach out to you at that time. Cheers.",
-				"replyTo": "",
 				"dateTime": "2025-12-05T22:00:48.744Z",
 				"reactions": []
 			},
@@ -1335,7 +1300,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "From @CrumbledHam: \n\nAfter gliding and landing. You can sometimes reactivate the glider without falling more than a block.\n\nf53e8b1c-a1d1-4001-9169-08da950adb4b2.mp4",
-				"replyTo": "",
 				"dateTime": "2025-12-06T11:51:54.980Z",
 				"reactions": []
 			},
@@ -1348,7 +1312,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hello, I can confirm that the 4J team has been aware of this known issue with a view to fix it in the future. Please do not hesitate to share any new findings & info that would helpful to the investigation.",
-				"replyTo": "",
 				"dateTime": "2025-12-06T11:57:50.237Z",
 				"reactions": []
 			}
@@ -1370,7 +1333,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-27T17:30:42.939Z",
 				"reactions": []
 			},
@@ -1383,7 +1345,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This bug should no longer happen with the latest build, Reforj TU4 - Aug 27. Please let us know if you can still reproduce it. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-27T09:13:14.974Z",
 				"reactions": []
 			},
@@ -1396,7 +1357,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "I can confirm that this issue may still happen in the latest build (TU5 - Dec 03). 4J team is investigating it with a view to fix it in the future. \nWe will be locking this thread, so please share any new findings at ⁠Glider issues as that thread has more & updated info.",
-				"replyTo": "",
 				"dateTime": "2025-12-06T11:51:07.055Z",
 				"reactions": []
 			}
@@ -1418,7 +1378,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:01:51.305Z",
 				"reactions": []
 			},
@@ -1431,7 +1390,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "An option in the game to set the world spawn point and individual player spawn point, as well as a teleporter item or block would be great as well (edited)",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:02:40.303Z",
 				"reactions": []
 			},
@@ -1444,7 +1402,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "More visuals on this",
-				"replyTo": "",
 				"dateTime": "2025-12-05T20:04:47.056Z",
 				"reactions": []
 			},
@@ -1457,7 +1414,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report @Jaxson! The 4J team will look in to this when they get the chance but please do add any additional information or possible reproduction steps if they're not instantly obvious. Cheers.",
-				"replyTo": "",
 				"dateTime": "2025-12-05T21:29:37.601Z",
 				"reactions": []
 			}
@@ -1479,7 +1435,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report. 4J will investigate.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T20:22:44.331Z",
 				"reactions": []
 			},
@@ -1492,7 +1447,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, @CrumbledHam! I can confirm that the team has been investigating the issue with a view to fix it in a future update. In the meantime, please do not hesitate to provide any additional info (including video) that might help with the investigation.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T11:18:13.209Z",
 				"reactions": []
 			}
@@ -1514,7 +1468,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-08-06T01:50:30.113Z",
 				"reactions": []
 			},
@@ -1527,7 +1480,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate it.",
-				"replyTo": "",
 				"dateTime": "2025-08-27T07:16:21.845Z",
 				"reactions": []
 			},
@@ -1540,7 +1492,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @Happy / Ethan, I can confirm that the team has been investigating this issue with a view to fix it in the future updates. In the meantime, please do not hesitate to provide any new/additional info.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T11:08:43.331Z",
 				"reactions": []
 			}
@@ -1562,7 +1513,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "The bug",
-				"replyTo": "",
 				"dateTime": "2025-09-08T14:51:26.630Z",
 				"reactions": []
 			},
@@ -1575,7 +1525,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "The original bug report [[⁠If you leave a world and rejoin…]]",
-				"replyTo": "",
 				"dateTime": "2025-09-08T14:53:35.646Z",
 				"reactions": []
 			},
@@ -1588,7 +1537,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for putting the bug report in here @KayForj ! I've had a look at this, it seems like this may not be related to the dupe bug at all and may have something to do with world regen, we'll be looking into it either way thanks for flagging it.",
-				"replyTo": "",
 				"dateTime": "2025-09-08T15:02:38.284Z",
 				"reactions": []
 			},
@@ -1601,7 +1549,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "No problem",
-				"replyTo": "",
 				"dateTime": "2025-09-08T15:04:30.924Z",
 				"reactions": []
 			},
@@ -1614,7 +1561,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I am able to duplicate this in my old worlds as well.",
-				"replyTo": "",
 				"dateTime": "2025-09-11T22:49:21.548Z",
 				"reactions": [
 					{
@@ -1632,7 +1578,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, the team has been investigating the issue but no further action will be taken on this for now. Please open a new bug report if you encounter similar issues in the new builds following the TU5 (03-Dec-25) release.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T10:42:55.548Z",
 				"reactions": []
 			}
@@ -1660,7 +1605,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Was experiencing this same thing when making the title update video",
-				"replyTo": "",
 				"dateTime": "2025-07-31T13:37:33.401Z",
 				"reactions": []
 			},
@@ -1673,7 +1617,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! 4J has been investigating the issue with a view to fix it in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-08-27T07:33:29.992Z",
 				"reactions": []
 			},
@@ -1686,7 +1629,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, this issue has been fixed in TU4 and should no longer occur in the latest build (TU5 - 03-Dec-25). Please do noıt hesitate to open a new bug report if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T10:29:30.004Z",
 				"reactions": []
 			}
@@ -1708,7 +1650,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report! 4J is aware of this issue and it should be fixed in a future build.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:27:02.266Z",
 				"reactions": []
 			},
@@ -1721,7 +1662,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, please provide any additional details at [[⁠unknown]] as the issues are related.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T10:18:57.798Z",
 				"reactions": []
 			}
@@ -1743,7 +1683,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J has been investigating this behaviour with a view to adjust it in a future build.",
-				"replyTo": "",
 				"dateTime": "2025-06-26T08:30:02.011Z",
 				"reactions": []
 			},
@@ -1756,7 +1695,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, this issue has been fixed and should no longer happen in the latest build (TU5 - 03-Dec-25). Please do not hesitate to open a new bug report if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:53:20.231Z",
 				"reactions": []
 			}
@@ -1778,7 +1716,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T20:35:04.424Z",
 				"reactions": []
 			},
@@ -1791,7 +1728,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J team is investigating the issue and hope to implement a fix in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T08:37:40.888Z",
 				"reactions": []
 			},
@@ -1804,7 +1740,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hello @CrumbledHam, the team has fixed this bug and it should no longer take place in the new build (TU5 - 03-Dec-25). Please open a new bug report if you still encounter this issue.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:51:42.427Z",
 				"reactions": []
 			}
@@ -1826,7 +1761,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-10-08T00:16:57.252Z",
 				"reactions": []
 			},
@@ -1839,7 +1773,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello! Thanks for the bug report 🙂 This has previously been flagged internally and should hopefully be fixed in a future update!",
-				"replyTo": "",
 				"dateTime": "2025-10-08T10:36:40.999Z",
 				"reactions": []
 			},
@@ -1852,7 +1785,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!!!",
-				"replyTo": "",
 				"dateTime": "2025-10-08T13:04:10.373Z",
 				"reactions": []
 			},
@@ -1865,7 +1797,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @KayForj! I'd like to inform you that this bug has been fixed and you should no longer encounter it in the latest update (TU5 - 03-Dec-25). Please submit a new bug report if you still encounter this issue.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:48:10.081Z",
 				"reactions": []
 			}
@@ -1887,7 +1818,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-10-24T11:35:58.504Z",
 				"reactions": []
 			},
@@ -1900,7 +1830,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-10-24T11:36:40.444Z",
 				"reactions": []
 			},
@@ -1913,7 +1842,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "This reminds of when Squid was standing still on that beach in Quest 😭",
-				"replyTo": "",
 				"dateTime": "2025-10-25T03:27:22.218Z",
 				"reactions": []
 			},
@@ -1926,7 +1854,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Oh yeah 😭",
-				"replyTo": "",
 				"dateTime": "2025-10-25T10:36:09.654Z",
 				"reactions": []
 			},
@@ -1939,7 +1866,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Ive had this happen to me a few times when i was speedrunning and recording the viewers play videos",
-				"replyTo": "",
 				"dateTime": "2025-10-26T18:35:10.497Z",
 				"reactions": []
 			},
@@ -1952,7 +1878,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hello, this issue has been fixed and should no longer happen in the new build (TU5 - 03-Dec-25). Please do not hesitate to open a new report (with screenshots/video) if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:45:46.852Z",
 				"reactions": []
 			}
@@ -1974,7 +1899,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello thanks for the bug report! We were aware of this issue, it has been resolved internally so should be fixed in the next update 🙂",
-				"replyTo": "",
 				"dateTime": "2025-10-03T07:39:55.368Z",
 				"reactions": []
 			},
@@ -1987,7 +1911,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, this bug has been fixed and should no longer happen in the latest build (TU5 - 03-Dec-25). But if you still encounter it, please open a new bug report and provide as much info (including screenshots/video) as possible for further investigation.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:26:39.532Z",
 				"reactions": []
 			}
@@ -2009,7 +1932,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello! 🙂 Thanks for the bug report, we were hoping you wouldn't find this 😅 It has been fixed internally so should hopefully be ok in the next update",
-				"replyTo": "",
 				"dateTime": "2025-09-23T16:00:01.151Z",
 				"reactions": []
 			},
@@ -2022,7 +1944,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi! I'd like to inform you that this bug should no longer happen in the latest update (TU5 - 03-Dec-25). Please submit a new bug report if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:16:34.854Z",
 				"reactions": []
 			}
@@ -2044,7 +1965,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello! 🙂 Thanks for the bug report, this has been fixed internally so should hopefully be fixed in the next update!",
-				"replyTo": "",
 				"dateTime": "2025-09-23T15:59:21.415Z",
 				"reactions": []
 			},
@@ -2057,7 +1977,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @CrumbledHam, you should no longer experience this bug as it has been fixed in the latest build (TU5 - 03-Dec-25). Please do not hesitate to open a new bug report if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:13:02.726Z",
 				"reactions": []
 			}
@@ -2079,7 +1998,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-09-11T23:59:59.797Z",
 				"reactions": []
 			},
@@ -2092,7 +2010,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "https://youtu.be/XeV8bDX0Llc door bug, full effect. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-09-12T00:01:18.173Z",
 				"reactions": []
 			},
@@ -2105,7 +2022,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hey! Thanks for the bug report! This one is pretty funny, at first I was confused as we couldn't reproduce this issue... turns out this only happens if you try to run through them going West or East! 😄 We'll look into fixing this for a future update.",
-				"replyTo": "",
 				"dateTime": "2025-09-12T08:21:37.307Z",
 				"reactions": []
 			},
@@ -2118,7 +2034,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Noted, hope it gets fixed soon!",
-				"replyTo": "",
 				"dateTime": "2025-09-12T14:16:08.916Z",
 				"reactions": []
 			},
@@ -2131,7 +2046,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @KayForj, I'd like to inform you that this bug should no longer occur in the latest build (TU5 - 03-Dec-25). If you still experience this, please submit a new bug report.",
-				"replyTo": "",
 				"dateTime": "2025-12-04T09:07:27.085Z",
 				"reactions": []
 			}
@@ -2153,7 +2067,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, thanks for the bug report! We have been aware of this issue internally for a while but we'll hopefully have a fix for it in a future update!",
-				"replyTo": "",
 				"dateTime": "2025-11-21T09:03:16.219Z",
 				"reactions": []
 			},
@@ -2166,7 +2079,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Similar report from @FantomCode: \nI was building with boom blocks to fill in a hole. I then started placing water on top of the blocks to fill the hole with water. As I was breaking the boom blocks, I noticed the particle effects that usually appear when you break them were absent, so the block would just instantly vanish. This effect would only happen if I was above water while the blocks were underwater. If I was underwater while the blocks were above water, the particle effect would only show from the bottom side of the block. I tested this with other blocks as well, and found it happened with them too. \nf47219ee-ef10-4a3f-95f8-8fff065d14bc.mov",
-				"replyTo": "",
 				"dateTime": "2025-12-03T10:59:45.022Z",
 				"reactions": []
 			}
@@ -2188,7 +2100,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-10-20T03:03:17.825Z",
 				"reactions": []
 			},
@@ -2201,7 +2112,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @FantomCode, thank you for your report. The team has already been investigating similar issues; so please report any new findings at [[⁠Transparent blocks disappear un…]] as the issues are related.",
-				"replyTo": "",
 				"dateTime": "2025-12-03T10:58:35.628Z",
 				"reactions": []
 			}
@@ -2229,7 +2139,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-09-10T16:44:13.262Z",
 				"reactions": []
 			},
@@ -2242,7 +2151,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I was having this happen to me whenever I was moving too fast in past TU's however this is unexpected slow, I have no idea why it is happening while you are moving slowly",
-				"replyTo": "",
 				"dateTime": "2025-09-10T16:46:03.968Z",
 				"reactions": []
 			},
@@ -2255,7 +2163,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! We'll investigate this one internally, any further information you have on this would be greatly appreciated!",
-				"replyTo": "",
 				"dateTime": "2025-09-12T13:56:48.679Z",
 				"reactions": []
 			},
@@ -2268,7 +2175,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "@Pout Could you please send some screenshots so we can see the scale of the build? This may help us track down the root cause",
-				"replyTo": "",
 				"dateTime": "2025-09-12T14:03:14.673Z",
 				"reactions": []
 			},
@@ -2294,7 +2200,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "something else that may be relevant is that i had recently switched away from a different game using xbox' quick resume feature. I have no idea how xbox works in terms of that or if it could have impacted how the game runs, but maybe?",
-				"replyTo": "",
 				"dateTime": "2025-09-12T14:08:36.525Z",
 				"reactions": []
 			},
@@ -2307,7 +2212,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for providing this info, it's really useful. We'll investigate 🫡",
-				"replyTo": "",
 				"dateTime": "2025-09-12T14:14:15.691Z",
 				"reactions": []
 			},
@@ -2320,7 +2224,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, this should no longer happen in the new build (TU5 - 03-Dec-25). \nPlease submit a new bug report if you still encounter the issue, and please make sure to provide as much info (including screenshots/video) as possible in your report.",
-				"replyTo": "",
 				"dateTime": "2025-12-03T10:24:37.348Z",
 				"reactions": []
 			}
@@ -2342,7 +2245,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, thanks for the bug report! We would like to investigate this but need some more info. If you have any more info or videos of the issue, please add them here 🙂",
-				"replyTo": "",
 				"dateTime": "2025-09-15T09:51:09.118Z",
 				"reactions": []
 			},
@@ -2355,7 +2257,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Please submit a new bug report if you still encounter this issue in the latest build (TU5 Update - 03-Dec-25); and please make sure to provide as much info as possible, including screenshots/video.",
-				"replyTo": "",
 				"dateTime": "2025-12-03T09:53:41.154Z",
 				"reactions": []
 			}
@@ -2377,7 +2278,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-08-27T15:38:46.334Z",
 				"reactions": []
 			},
@@ -2390,7 +2290,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "YES ITS BACK A NO CLIPPING BUG!!!",
-				"replyTo": "",
 				"dateTime": "2025-08-27T16:10:32.303Z",
 				"reactions": []
 			},
@@ -2403,7 +2302,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! The team has been investigating this behaviour and working on a fix internally, and it is expected to be fixed in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T07:51:43.354Z",
 				"reactions": []
 			},
@@ -2416,7 +2314,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hello! I'd like to inform you that this issue has been fixed and should no longer happen in the latest build (TU5 - 03-Dec-25). Please open a new bug report if you encounter the issue again.",
-				"replyTo": "",
 				"dateTime": "2025-12-03T09:31:41.579Z",
 				"reactions": []
 			}
@@ -2438,7 +2335,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello! 🙂 Thanks for the bug report, this has been fixed internally and should hopefully be resolved in the next update!",
-				"replyTo": "",
 				"dateTime": "2025-09-23T16:00:39.504Z",
 				"reactions": []
 			},
@@ -2451,7 +2347,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @CrumbledHam! As mentioned before, this issue has been fixed and should no longer occur in the latest update (TU5 - 03-Dec-25). Please open a new bug report if you still encounter this issue.",
-				"replyTo": "",
 				"dateTime": "2025-12-03T09:24:53.202Z",
 				"reactions": []
 			}
@@ -2473,7 +2368,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, thanks for the bug report! We'll investigate this to hopefully get it resolved for a future update",
-				"replyTo": "",
 				"dateTime": "2025-09-23T16:11:22.873Z",
 				"reactions": []
 			},
@@ -2486,7 +2380,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi, @CrumbledHam! This issue has been fixed and should no longer occur in the latest update (TU5 - 03-Dec-25). If you encounter the issue again, please submit a new bug report.",
-				"replyTo": "",
 				"dateTime": "2025-12-03T09:21:01.233Z",
 				"reactions": []
 			}
@@ -2519,7 +2412,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Ive been talking to 4J about this for a while now and last I knew they had no idea what was causing it, my guess for what has been happening with me is if you leave a container or inventory to fast when moving an item, but its also not 100% consistent so genuinely have no idea if thats whats causing it or not (i have not seen your clip this is based off of my experiences)",
-				"replyTo": "",
 				"dateTime": "2025-11-04T21:58:50.242Z",
 				"reactions": []
 			},
@@ -2543,7 +2435,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Yeah, i noticed this too",
-				"replyTo": "",
 				"dateTime": "2025-11-05T02:19:47.172Z",
 				"reactions": []
 			},
@@ -2556,7 +2447,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Ill bring it up with them",
-				"replyTo": "",
 				"dateTime": "2025-11-05T02:19:52.775Z",
 				"reactions": []
 			},
@@ -2569,7 +2459,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hey thanks for the bug report! \n\nWe have been unable to reproduce this issue internally though we are fairly confident the issue is unique to Items (such as ores and food) from what you have said.\n\nConsidering in your video Noble Glass Shards that are mined are affected it may be that Storage Crates are a red herring. \n\nIf you experience this issue again, any and all information/media would be extremely useful in helping us to reproduce and resolve this issue.",
-				"replyTo": "",
 				"dateTime": "2025-11-05T09:58:25.396Z",
 				"reactions": []
 			},
@@ -2595,7 +2484,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "That sounds like it may be a different issue but a clip would be useful yes please",
-				"replyTo": "",
 				"dateTime": "2025-11-05T14:54:37.990Z",
 				"reactions": []
 			},
@@ -2608,7 +2496,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Okay",
-				"replyTo": "",
 				"dateTime": "2025-11-05T18:03:14.359Z",
 				"reactions": []
 			},
@@ -2621,7 +2508,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "https://youtube.com/clip/UgkxhcBf6TcqJb0VhpG99yLUrEb2iyEJnNiq?si=bTMUPxzV_W33Q8UJ here you go neil!!!",
-				"replyTo": "",
 				"dateTime": "2025-11-05T18:07:04.676Z",
 				"reactions": [
 					{
@@ -2637,7 +2523,6 @@
 					"displayName": "xtremenationunited"
 				},
 				"text": "Any more news on this?",
-				"replyTo": "",
 				"dateTime": "2025-11-27T01:14:40.110Z",
 				"reactions": []
 			}
@@ -2659,7 +2544,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-09-29T03:43:06.421Z",
 				"reactions": []
 			},
@@ -2672,7 +2556,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello, thanks for the bug report. If you had not loaded this save file since the last update this is expected. Your world will have been soft regenerated causing any broken decor to respawn. This should not occur every update!",
-				"replyTo": "",
 				"dateTime": "2025-09-29T08:03:12.510Z",
 				"reactions": [
 					{
@@ -2699,7 +2582,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hello! 🙂 Thanks for the bug report, this has previously been flagged internally and should hopefully be fixed in a future update!",
-				"replyTo": "",
 				"dateTime": "2025-09-23T15:58:53.041Z",
 				"reactions": []
 			}
@@ -2721,7 +2603,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-09-11T22:47:27.342Z",
 				"reactions": []
 			},
@@ -2734,7 +2615,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "looks like its working as intended (im not a devopler but however I think the campfire fuel is fueled by the ember leaf, but I may be wrong!) (edited)",
-				"replyTo": "",
 				"dateTime": "2025-09-12T00:05:26.600Z",
 				"reactions": []
 			},
@@ -2747,7 +2627,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Point is if you let it burn through, the campfire becomes charcoal",
-				"replyTo": "",
 				"dateTime": "2025-09-12T05:59:17.191Z",
 				"reactions": []
 			},
@@ -2760,7 +2639,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report. Yeah this is currently intended behaviour. It could possibly be something we look to change in the future but as it stands the newly placed Campfire still requires an Ember Leaf to fuel so it isn't fully exploitable.",
-				"replyTo": "",
 				"dateTime": "2025-09-12T08:05:31.498Z",
 				"reactions": []
 			}
@@ -2782,7 +2660,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! This is currently intended behaviour, most special characters aren't allowed in world names. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-09-05T08:43:15.491Z",
 				"reactions": []
 			}
@@ -2804,7 +2681,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! We're still working on how this behaviour should work for Stations and Furniture though we'll take this onboard as feedback for deciding on which direction to go with it.",
-				"replyTo": "",
 				"dateTime": "2025-09-05T08:42:37.143Z",
 				"reactions": []
 			}
@@ -2826,7 +2702,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "@Prowl8413 The team is currently aware of this and are looking to improve upon the station functionality at this time. However, we thank you for your report! Cheers.",
-				"replyTo": "",
 				"dateTime": "2025-09-01T20:17:46.907Z",
 				"reactions": []
 			}
@@ -2848,7 +2723,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "7:00 mins in this video \n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T12:54:03.346Z",
 				"reactions": []
 			},
@@ -2861,7 +2735,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J has been investigating this issue which is expected to be fixed in a future build.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T21:15:43.570Z",
 				"reactions": []
 			},
@@ -2874,7 +2747,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @ItsMeJamesohara, this item should have been corrected in a prior build (Reforj TU3 - 30 July), but please feel free to update us again should you be able to reproduce this in the current build. Thank you! (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-29T22:28:35.157Z",
 				"reactions": []
 			}
@@ -2896,7 +2768,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-29T22:11:22.513Z",
 				"reactions": []
 			},
@@ -2909,7 +2780,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate it.",
-				"replyTo": "",
 				"dateTime": "2025-06-30T09:01:32.620Z",
 				"reactions": []
 			},
@@ -2922,7 +2792,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @LuigiLvr, this item should have been fixed as of the latest update. (Reforj TU4 - Aug 27) That said, please do let us know if you can reproduce this still and file a new bug report. Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-08-29T21:27:59.559Z",
 				"reactions": []
 			}
@@ -2950,7 +2819,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-03T15:39:06.726Z",
 				"reactions": []
 			},
@@ -2963,7 +2831,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-03T15:39:29.592Z",
 				"reactions": []
 			},
@@ -2976,7 +2843,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "First video is where the glitch first occurred",
-				"replyTo": "",
 				"dateTime": "2025-05-03T15:40:22.624Z",
 				"reactions": []
 			},
@@ -2989,7 +2855,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Also idk if this related but my game also froze",
-				"replyTo": "",
 				"dateTime": "2025-05-03T15:42:36.579Z",
 				"reactions": []
 			},
@@ -3002,7 +2867,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will investigate this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:33:34.874Z",
 				"reactions": []
 			},
@@ -3015,7 +2879,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @Andrea, this bug has been fixed in the in the latest build (Reforj TU4 - Aug 27) and you should no longer encounter this behaviour. Please do not hesitate to let us know if you can still reproduce it.",
-				"replyTo": "",
 				"dateTime": "2025-08-29T09:44:09.176Z",
 				"reactions": []
 			},
@@ -3028,7 +2891,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Yay (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-29T10:44:57.568Z",
 				"reactions": []
 			}
@@ -3082,7 +2944,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! This one is technically expected right now. They're clever things and try to avoid hazards; the generated ice is too close to water for them - Something for us to improve perhaps, we'll look into it anyway!",
-				"replyTo": "",
 				"dateTime": "2025-05-15T07:16:43.852Z",
 				"reactions": []
 			},
@@ -3095,7 +2956,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @Captain Pineapple, this bug has been fixed in the latest build (Reforj TU4 - Aug 27) and you should no longer encounter this behaviour. Please let us know if it can still be reproduced.",
-				"replyTo": "",
 				"dateTime": "2025-08-29T09:59:07.152Z",
 				"reactions": []
 			}
@@ -3117,7 +2977,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "If you used 2 half slabs one vertical and one flat u can make a safe space and the scouts will always attack you attack you so you don’t need to dodge or block them off just stand still",
-				"replyTo": "",
 				"dateTime": "2025-05-06T13:05:45.412Z",
 				"reactions": []
 			},
@@ -3130,7 +2989,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "15:00 mins in this video Reforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T13:06:04.467Z",
 				"reactions": []
 			},
@@ -3143,7 +3001,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for reporting this bug! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T21:18:48.320Z",
 				"reactions": [
 					{
@@ -3161,7 +3018,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @ItsMeJamesohara, a fix has been implemented for this bug and it should no longer happen in the latest build, Reforj TU4 - Aug 27. Please let us know if you still encounter this behaviour.",
-				"replyTo": "",
 				"dateTime": "2025-08-29T09:55:03.856Z",
 				"reactions": []
 			}
@@ -3185,7 +3041,6 @@
 					}
 				},
 				"text": "Here are the videos to go with this!",
-				"replyTo": "",
 				"dateTime": "2025-04-30T18:33:23.706Z",
 				"reactions": []
 			},
@@ -3200,7 +3055,6 @@
 					}
 				},
 				"text": "Plus one more on the OPPOSITE side",
-				"replyTo": "",
 				"dateTime": "2025-04-30T18:34:35.032Z",
 				"reactions": []
 			},
@@ -3213,7 +3067,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J team will be investigating the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T21:34:41.701Z",
 				"reactions": [
 					{
@@ -3231,7 +3084,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @Ashlynn The Fox🏳️‍⚧️, a fix has been implemented for this issue in the latest build (Reforj TU4 - Aug 27) and you should no longer encounter this behaviour. Please let us know if you are still able to reproduce it.",
-				"replyTo": "",
 				"dateTime": "2025-08-29T09:26:48.402Z",
 				"reactions": []
 			}
@@ -3253,7 +3105,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-01T22:04:29.745Z",
 				"reactions": []
 			},
@@ -3266,7 +3117,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-01T22:06:58.321Z",
 				"reactions": []
 			},
@@ -3279,7 +3129,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-06-02T08:05:53.795Z",
 				"reactions": []
 			},
@@ -3292,7 +3141,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "A fix has been implemented for this issue in the latest build (Reforj TU4 - Aug 27) and it should no longer happen. Please let us know if you are still able to reproduce it. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-29T09:20:08.783Z",
 				"reactions": []
 			}
@@ -3314,7 +3162,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "15:26 in this video \n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T13:06:41.203Z",
 				"reactions": []
 			},
@@ -3327,7 +3174,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will look into this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T20:51:33.367Z",
 				"reactions": []
 			},
@@ -3340,7 +3186,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "@ItsMeJamesohara, if you are still able to reproduce this issue, could you please provide any more/new info that is related to the issue; such as the exact repro steps, your settings, hardware etc. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:56:34.839Z",
 				"reactions": []
 			},
@@ -3353,7 +3198,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "This occurs for me when a tunnler scout goes down 2 slopes",
-				"replyTo": "",
 				"dateTime": "2025-05-28T21:24:53.141Z",
 				"reactions": []
 			},
@@ -3366,7 +3210,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "If possible, could you please provide a footage of the issue, @CrumbledHam?",
-				"replyTo": "",
 				"dateTime": "2025-05-29T07:38:41.483Z",
 				"reactions": []
 			},
@@ -3379,7 +3222,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "[[⁠unknown]]\nSomeone posted a video here",
-				"replyTo": "",
 				"dateTime": "2025-05-29T16:22:16.573Z",
 				"reactions": [
 					{
@@ -3397,7 +3239,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue has been fixed in the latest build (Reforj TU4 - Aug 27) and should no longer happen. Please let us know if you still encounter this behaviour.",
-				"replyTo": "",
 				"dateTime": "2025-08-29T09:17:59.737Z",
 				"reactions": []
 			}
@@ -3419,7 +3260,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:45:49.731Z",
 				"reactions": []
 			},
@@ -3432,7 +3272,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will investigate this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:40:12.636Z",
 				"reactions": []
 			},
@@ -3445,7 +3284,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @CrumbledHam, the team has evaluated your feedback and I would like to inform you that currently this is the expected behaviour of this mechanic. We greatly appreciate your input, so please continue to share your ideas & findings!",
-				"replyTo": "",
 				"dateTime": "2025-08-29T08:56:50.453Z",
 				"reactions": []
 			}
@@ -3467,7 +3305,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-07-06T15:32:10.241Z",
 				"reactions": []
 			},
@@ -3480,7 +3317,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! This is an odd one, the team will investigate but if you have any further information you can provide, such as previously placed emmissive elements in that space, that would be greatly appreciated.",
-				"replyTo": "",
 				"dateTime": "2025-07-07T09:41:22.584Z",
 				"reactions": []
 			},
@@ -3506,7 +3342,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-07-07T13:18:52.163Z",
 				"reactions": []
 			},
@@ -3519,7 +3354,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @Senshiro, the team had been investigating the issue without being able to reproduce it. We will be locking this thread as the build is outdated. So could you please open a new bug report (with detailed info/repro steps if possible) if you still encounter this issue in the new build (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-28T09:04:53.251Z",
 				"reactions": []
 			}
@@ -3541,7 +3375,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "This is what I'm doing. Just breaking a straight line of bedrock over and over again (I put aura in to show instead of just pitch black lol)",
-				"replyTo": "",
 				"dateTime": "2025-06-29T20:21:34.666Z",
 				"reactions": []
 			},
@@ -3554,7 +3387,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for the report! 4J will investigate this when they can.",
-				"replyTo": "",
 				"dateTime": "2025-06-29T21:13:50.871Z",
 				"reactions": []
 			},
@@ -3567,7 +3399,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @Cameron, the team has been investigating the issue but it has not been possible to reproduce it. Could you please open a new report you still encounter this issue in the new build, and try to provide detailed repro steps if possible as it will be helpful to the investigation.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T09:00:51.707Z",
 				"reactions": []
 			}
@@ -3589,7 +3420,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Wow your movement is buggy. Haven't encountered that at all.",
-				"replyTo": "",
 				"dateTime": "2025-06-12T23:42:49.247Z",
 				"reactions": [
 					{
@@ -3605,7 +3435,6 @@
 					"displayName": "FxGamer830"
 				},
 				"text": "Yeah, un-installed, reinstalled and still it played the same",
-				"replyTo": "",
 				"dateTime": "2025-06-13T03:04:46.481Z",
 				"reactions": []
 			},
@@ -3618,7 +3447,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "@FxGamer830 Hi, thanks for the bug report. We haven't seen an issue similar to this before and are unable to reproduce it.\n\nI noticed you said you were streaming from PC, can you provide more information on the setup? Does this issue still occur if you play directly from the Xbox console itself?\n\nPlease provide as much info as you can as it's likely a configuration issue.",
-				"replyTo": "",
 				"dateTime": "2025-06-13T08:52:45.990Z",
 				"reactions": []
 			},
@@ -3629,7 +3457,6 @@
 					"displayName": "FxGamer830"
 				},
 				"text": "yes, i used the xbox app on pc to stream, but I was playing straight on the xbox. the xbox app on pc has that connect button ( upper right corner) that is how i am able to stream youtube and twitch via xbox (by clicking on the connect button it mirrors the image coming directly from my xbox for the stream). My second monitor is connected directly to my xbox. Xbox wasnt a wired internet connection but connected via wifi, My pc is connected via wired internet ( i dont know if that would make a difference.)   I noticed as soon as i started up the game and you can see via video it felt as if i bairly touched the controller and it would either move super fast or take a while. My xbox has about 20-30 hours of gaming on it. The controller is the controller that came with the xbox. The batteries in the controller are rechargeable. In the above video you can see as well moving and moving forward and clicking the LS it would sometimes move a little faster but not constantly. I am going to try tomorrow just playing via xbox only and see how it will run.",
-				"replyTo": "",
 				"dateTime": "2025-06-13T13:51:01.786Z",
 				"reactions": []
 			},
@@ -3642,7 +3469,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Great thanks for providing so much info. We'll look into it but do let us know how the Xbox only test goes tomorrow too.",
-				"replyTo": "",
 				"dateTime": "2025-06-13T14:30:39.786Z",
 				"reactions": []
 			},
@@ -3655,7 +3481,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I had this issue as well. Were you playing the gamestream on your mainscreen or secondary? I noticed that as soon as you move it to main, the problem disappears. I never mentioned it as i thought it was not so much reforj related but rather the xbox app. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-14T09:06:44.664Z",
 				"reactions": []
 			},
@@ -3666,7 +3491,6 @@
 					"displayName": "FxGamer830"
 				},
 				"text": "Ok I think it has something to do with the xbox to pc connection. How I tested it was first I started playing just on the xbox everything played as intended. I took my gaming laptop out to do a quick test. Connected via xbox app and boom was able to recreate this issue. I use the xbox connect via pc to be able to stream from xbox on multiple platforms. I would still consider that aspect part of a bug, due to the fact your just mirroring your gameplay but by doing so it breaks the game.",
-				"replyTo": "",
 				"dateTime": "2025-06-14T23:34:53.482Z",
 				"reactions": []
 			},
@@ -3677,7 +3501,6 @@
 					"displayName": "FxGamer830"
 				},
 				"text": "(should be noted as well I have a Gaming pc as well as a gaming Laptop. the video above is using my gaming pc, today I used my gaming laptop with the same results. Im not sure why it would make the game play like that as if you look at my channel I play Fallout 76 via the pc xbox app with no issues",
-				"replyTo": "",
 				"dateTime": "2025-06-15T02:17:57.316Z",
 				"reactions": []
 			},
@@ -3690,7 +3513,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "That's really useful info both of you thank you. We'll still be looking into this and will hopefully be able to reproduce it now that the cause has been narrowed down.",
-				"replyTo": "",
 				"dateTime": "2025-06-16T07:48:02.927Z",
 				"reactions": [
 					{
@@ -3708,7 +3530,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @FxGamer830, could you please confirm whether you still encounter this issue in the latest build? Please also add any new / relevant info as it will be helpful to the investigation.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T08:56:14.757Z",
 				"reactions": []
 			}
@@ -3730,7 +3551,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-28T16:20:12.235Z",
 				"reactions": []
 			},
@@ -3743,7 +3563,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for the report. 4J will investigate this item. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-28T18:37:21.983Z",
 				"reactions": []
 			},
@@ -3756,7 +3575,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @CrumbledHam, we will be locking this thread. Could you please open a new report if you still encounter this behaviour in the new build?",
-				"replyTo": "",
 				"dateTime": "2025-08-28T08:44:20.323Z",
 				"reactions": []
 			}
@@ -3778,7 +3596,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-27T17:27:32.928Z",
 				"reactions": []
 			},
@@ -3791,7 +3608,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! 4J will investigate it.",
-				"replyTo": "",
 				"dateTime": "2025-05-31T07:38:36.169Z",
 				"reactions": []
 			},
@@ -3804,7 +3620,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @CrumbledHam, we will be locking this thread as this build is outdated. Please open a new bug report with detailed info & repro steps (if possible) if you still encounter this behaviour in the new version.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T08:38:57.721Z",
 				"reactions": []
 			}
@@ -3826,7 +3641,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi @LeahTheLioness thanks for the bug report! I've noticed your image doesn't have the game seed or world coordinates in it. Would you be able to add another image here that shows this info?\n\nThat would help us a lot in trying to reproduce this internally!",
-				"replyTo": "",
 				"dateTime": "2025-05-20T09:02:12.998Z",
 				"reactions": []
 			},
@@ -3839,7 +3653,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Sorry, hope this helps.",
-				"replyTo": "",
 				"dateTime": "2025-05-20T13:57:38.302Z",
 				"reactions": []
 			},
@@ -3852,7 +3665,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "No need to be sorry at all! That's really helpful thank you. Unfortunately it seems unlikely that we can fix it retroactively but we'll hopefully stop it from happening in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-05-20T14:06:26.081Z",
 				"reactions": []
 			},
@@ -3865,7 +3677,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I don't mind, I only reported it so you could hopefully prevent it in the future. Your game is amazing so far by the way.",
-				"replyTo": "",
 				"dateTime": "2025-05-20T14:14:14.344Z",
 				"reactions": [
 					{
@@ -3883,7 +3694,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thank you! Glad you're enjoying it 😄",
-				"replyTo": "",
 				"dateTime": "2025-05-20T14:33:01.957Z",
 				"reactions": []
 			},
@@ -3896,7 +3706,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hi @LeahTheLioness, we will be locking this thread as its an old build and the issue may no longer apply. Please open a new bug report if you still encounter this behaviour in the new version.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T08:31:43.448Z",
 				"reactions": [
 					{
@@ -3923,7 +3732,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! We are sorry to hear that you've encountered this issue. 4J will investigate it and hopefully this will be fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-08T08:18:47.846Z",
 				"reactions": []
 			},
@@ -3936,7 +3744,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "The issue should no longer happen after a certain hotfix but have you encountered this issue again, @ItsMeJamesohara? If so, please provide a detailed description for further investigation.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T19:02:24.564Z",
 				"reactions": []
 			},
@@ -3949,7 +3756,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Locking the thread as its build is outdated and the issue may no longer apply. Please open a new bug report if you still encounter it in the new build.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T08:25:31.691Z",
 				"reactions": []
 			}
@@ -3971,7 +3777,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "0:52 seconds in this video for a clip \n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T12:40:30.720Z",
 				"reactions": []
 			},
@@ -3984,7 +3789,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T20:56:40.711Z",
 				"reactions": []
 			},
@@ -3997,7 +3801,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Hey @ItsMeJamesohara, just an update: the team has been investigating this issue but has not been able to reproduce it. We will be locking this thread as the build in this report is outdated and the issue may no longer apply for the new ones. \nSo, please open a new bug report with detailed repro steps if you still encounter this behaviour in the latest build.",
-				"replyTo": "",
 				"dateTime": "2025-08-28T08:18:22.298Z",
 				"reactions": []
 			}
@@ -4019,7 +3822,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-07-03T06:15:08.493Z",
 				"reactions": []
 			},
@@ -4032,7 +3834,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! We were aware of a similar issue internally but not this particular setup so thanks for flagging we'll be looking into it 🙂",
-				"replyTo": "",
 				"dateTime": "2025-07-04T11:28:02.819Z",
 				"reactions": []
 			},
@@ -4045,7 +3846,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should no longer happen in the latest build, Reforj TU4 - Aug 27. Please let us know if you can still reproduce it. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-27T09:20:41.552Z",
 				"reactions": []
 			}
@@ -4067,7 +3867,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-28T19:28:44.481Z",
 				"reactions": []
 			},
@@ -4080,7 +3879,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for reporting this issue. 4J will review investigate.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T20:33:17.174Z",
 				"reactions": []
 			},
@@ -4093,7 +3891,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This is an intended mechanic at this time.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T21:18:36.880Z",
 				"reactions": []
 			},
@@ -4106,7 +3903,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This should no longer happen with the latest build, Reforj TU4 - Aug 27. Please let us know if you still encounter this behaviour. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-27T09:16:26.167Z",
 				"reactions": []
 			}
@@ -4128,7 +3924,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! We are aware of this issue and will hopefully have a fix in the future for it. Useful for us to have another affected world seed though! (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-13T13:31:20.639Z",
 				"reactions": []
 			},
@@ -4141,7 +3936,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "From my testing this seems to affect every seed if you break the initial element you spawn on",
-				"replyTo": "",
 				"dateTime": "2025-06-15T12:34:10.770Z",
 				"reactions": []
 			},
@@ -4154,7 +3948,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should no longer happen in the latest build, Reforj TU4 - Aug 27. Please let us know if you are able to reproduce it. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-27T09:08:44.896Z",
 				"reactions": []
 			}
@@ -4176,7 +3969,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-25T17:29:01.687Z",
 				"reactions": []
 			},
@@ -4189,7 +3981,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report. 4J will investigate.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T20:26:49.137Z",
 				"reactions": []
 			},
@@ -4202,7 +3993,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue has been fixed and should no longer occur in the latest build, Reforj TU4 - Aug 27. Please let us know if you can reproduce it again. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-27T09:05:39.319Z",
 				"reactions": []
 			}
@@ -4224,7 +4014,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T18:10:01.957Z",
 				"reactions": []
 			},
@@ -4237,7 +4026,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your report! 4J team will look into this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:19:44.102Z",
 				"reactions": []
 			},
@@ -4250,7 +4038,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue has been fixed and should no longer occur in the latest build, Reforj TU4 - Aug 27. Please let us know if you can reproduce it again. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-08-27T08:56:03.981Z",
 				"reactions": []
 			}
@@ -4272,7 +4059,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-14T17:11:50.109Z",
 				"reactions": []
 			},
@@ -4285,7 +4071,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report and the video. It'll help us in nailing down a repro for this so we can hopefully get a fix in a future update!",
-				"replyTo": "",
 				"dateTime": "2025-06-16T07:57:14.119Z",
 				"reactions": []
 			},
@@ -4298,7 +4083,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "The issue has been fixed and should no longer occur in the upcoming build. Please let us know if it happens again.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T10:08:45.651Z",
 				"reactions": [
 					{
@@ -4316,7 +4100,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank You!",
-				"replyTo": "",
 				"dateTime": "2025-06-25T12:08:22.778Z",
 				"reactions": []
 			},
@@ -4329,7 +4112,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "hey so I have no idea if this is intended; so basiclly I went and died (around the same place of the previous area I reported) and respawned at spawn even though I have my aura campfire lit? the only reason I am thinking this may be intental is because almost the exact same thing happened when this world got updated to patch the softlock and respawned back at spawn. anyways here are the bug and the reaction of the Aura campfire still being lit!",
-				"replyTo": "",
 				"dateTime": "2025-07-04T16:11:52.592Z",
 				"reactions": []
 			},
@@ -4342,7 +4124,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi yeah that's our temp fix for \"lockpicking\" people out of their softlocks, this will now happen instead - We are looking into a more robust solution for a future update",
-				"replyTo": "",
 				"dateTime": "2025-07-07T07:49:26.394Z",
 				"reactions": [
 					{
@@ -4369,7 +4150,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report. 4J will investigate.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T20:22:41.125Z",
 				"reactions": []
 			},
@@ -4382,7 +4162,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This is a similar case to [[⁠Sound bug when swimming]] so we'll lock this one and continue within that one with updates/information.",
-				"replyTo": "",
 				"dateTime": "2025-06-26T20:06:44.076Z",
 				"reactions": []
 			}
@@ -4410,7 +4189,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-28T16:15:44.712Z",
 				"reactions": []
 			},
@@ -4423,7 +4201,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for reporting this this issue. 4J will investigate. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-28T18:38:51.858Z",
 				"reactions": []
 			},
@@ -4436,7 +4213,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Currently, this is expected behaviour as it happens only once per world update and should not occur again. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-26T09:40:16.525Z",
 				"reactions": []
 			}
@@ -4458,7 +4234,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J has been investigating the issue with a view to resolve it in a future build.",
-				"replyTo": "",
 				"dateTime": "2025-06-26T08:37:40.808Z",
 				"reactions": []
 			}
@@ -4480,7 +4255,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-02T15:43:50.516Z",
 				"reactions": []
 			},
@@ -4493,7 +4267,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Not just them,  tunnlers.  Found the same thing.",
-				"replyTo": "",
 				"dateTime": "2025-06-02T16:08:00.787Z",
 				"reactions": []
 			},
@@ -4506,7 +4279,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-02T16:10:33.552Z",
 				"reactions": []
 			},
@@ -4519,7 +4291,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Was going to @ you @CrumbledHam about a mob farm, but you found it first. Lol gg",
-				"replyTo": "",
 				"dateTime": "2025-06-02T16:11:19.253Z",
 				"reactions": []
 			},
@@ -4532,7 +4303,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-02T16:17:17.931Z",
 				"reactions": []
 			},
@@ -4545,7 +4315,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report. 4J will investigate this matter.",
-				"replyTo": "",
 				"dateTime": "2025-06-02T20:09:16.883Z",
 				"reactions": []
 			},
@@ -4558,7 +4327,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This bug has been fixed in the new build. Please let us know if you still encounter this behaviour.",
-				"replyTo": "",
 				"dateTime": "2025-06-26T08:16:32.528Z",
 				"reactions": []
 			}
@@ -4580,7 +4348,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-28T19:12:59.648Z",
 				"reactions": []
 			},
@@ -4593,7 +4360,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for reporting this issue. 4J will review investigate.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T20:33:05.192Z",
 				"reactions": []
 			},
@@ -4606,7 +4372,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue is fixed and should no longer occur in the most recent build. Please let us know if it continues to be an issue going forward. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-25T22:21:53.516Z",
 				"reactions": []
 			}
@@ -4634,7 +4399,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:32:01.308Z",
 				"reactions": []
 			},
@@ -4647,7 +4411,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J team is aware of this issue and it is being investigated internally. Hopefully, it will be fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:54:37.246Z",
 				"reactions": []
 			},
@@ -4660,7 +4423,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thanks!",
-				"replyTo": "",
 				"dateTime": "2025-05-03T22:44:34.882Z",
 				"reactions": []
 			},
@@ -4673,7 +4435,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I also noticed this. It’s on slabs too",
-				"replyTo": "",
 				"dateTime": "2025-05-04T03:50:20.181Z",
 				"reactions": []
 			},
@@ -4686,7 +4447,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the next build; please let us know if you still encounter it. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-25T09:43:39.540Z",
 				"reactions": [
 					{
@@ -4704,7 +4464,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-06-25T12:08:54.355Z",
 				"reactions": []
 			}
@@ -4726,7 +4485,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-20T19:50:21.641Z",
 				"reactions": []
 			},
@@ -4739,7 +4497,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report. We're aware of this one internally and will hopefully have a fix in the next update.",
-				"replyTo": "",
 				"dateTime": "2025-06-23T08:14:16.183Z",
 				"reactions": []
 			},
@@ -4752,7 +4509,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "thank you! (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-23T15:25:01.722Z",
 				"reactions": []
 			},
@@ -4765,7 +4521,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue has been fixed for the upcoming build; please let us know if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T10:07:38.131Z",
 				"reactions": [
 					{
@@ -4783,7 +4538,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-06-25T12:08:40.750Z",
 				"reactions": []
 			}
@@ -4805,7 +4559,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, thanks for the bug report! We'll look into this one",
-				"replyTo": "",
 				"dateTime": "2025-06-12T07:46:35.794Z",
 				"reactions": []
 			},
@@ -4818,7 +4571,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This bug has been fixed for the upcoming build; let us know if it still happens.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T10:09:47.009Z",
 				"reactions": []
 			}
@@ -4840,7 +4592,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-15T13:30:49.987Z",
 				"reactions": []
 			},
@@ -4853,7 +4604,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "The issue has been fixed and should longer happen in the next build. Please let us know if you are able to reproduce it again.",
-				"replyTo": "",
 				"dateTime": "2025-06-25T10:06:45.045Z",
 				"reactions": []
 			}
@@ -4875,7 +4625,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-15T00:04:40.140Z",
 				"reactions": []
 			},
@@ -4888,7 +4637,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I can no longer reproduce this bug.",
-				"replyTo": "",
 				"dateTime": "2025-05-15T00:21:29.600Z",
 				"reactions": []
 			},
@@ -4901,7 +4649,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report. If you experience the issue again feel free to ping here and we can look into it!",
-				"replyTo": "",
 				"dateTime": "2025-05-15T07:17:45.025Z",
 				"reactions": []
 			},
@@ -4914,7 +4661,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue is fixed and should no longer occur in the upcoming build. Please let us know if you can reproduce it again. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-25T09:47:33.411Z",
 				"reactions": []
 			}
@@ -4936,7 +4682,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T13:09:31.169Z",
 				"reactions": []
 			},
@@ -4949,7 +4694,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Probably can be fixed by making it so input does not happen during loading",
-				"replyTo": "",
 				"dateTime": "2025-05-02T13:28:27.245Z",
 				"reactions": []
 			},
@@ -4962,7 +4706,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J team has been investigating the issue and it is expected to be fixed in the future builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:44:57.767Z",
 				"reactions": []
 			},
@@ -4975,7 +4718,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "The issue has been fixed and should no longer occur in the next build. Please let us know if you are still able to reproduce it. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-25T09:45:21.853Z",
 				"reactions": []
 			}
@@ -5003,7 +4745,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-01T07:42:55.337Z",
 				"reactions": []
 			},
@@ -5016,7 +4757,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will look into the issue.",
-				"replyTo": "",
 				"dateTime": "2025-06-01T08:45:52.313Z",
 				"reactions": []
 			},
@@ -5029,7 +4769,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "That's a great find",
-				"replyTo": "",
 				"dateTime": "2025-06-01T17:04:05.068Z",
 				"reactions": []
 			},
@@ -5042,7 +4781,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "@LuigiLvr Can you provide any additional information on this? Was it just a random spontaneous event or do you think you know how it might have been triggered? Any additional information you can provide would be helpful and appreciated.",
-				"replyTo": "",
 				"dateTime": "2025-06-02T20:17:32.151Z",
 				"reactions": []
 			},
@@ -5055,7 +4793,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "i was able to recreate it in my creative world\n\ni thought it was because i was crafting at a high speed but since its 10 extra again maybe its because my inventory is full beforehand?",
-				"replyTo": "",
 				"dateTime": "2025-06-02T20:27:00.779Z",
 				"reactions": []
 			},
@@ -5068,7 +4805,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Definitely a possibility though couldn't say for certain. But if you do manage to lock down what is causing it to happen please do update again. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-02T20:37:01.394Z",
 				"reactions": []
 			},
@@ -5081,7 +4817,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "decided to test it with iron and i got an additional 30 ingots afterward",
-				"replyTo": "",
 				"dateTime": "2025-06-02T21:00:25.343Z",
 				"reactions": []
 			},
@@ -5094,7 +4829,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "might also work with full inventory of wood turning to timber i just didn’t want to craft that much for that long that fast",
-				"replyTo": "",
 				"dateTime": "2025-06-02T21:00:37.753Z",
 				"reactions": []
 			},
@@ -5107,7 +4841,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "No problem. The update and all information is definitely welcome and appreciated.",
-				"replyTo": "",
 				"dateTime": "2025-06-02T21:14:41.373Z",
 				"reactions": []
 			},
@@ -5120,7 +4853,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi @LuigiLvr - Could you let me know how you have been gathering large amounts of Aura? Is it through converting Aurium to Aura or killing mobs?",
-				"replyTo": "",
 				"dateTime": "2025-06-24T15:34:33.373Z",
 				"reactions": []
 			},
@@ -5133,7 +4865,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "@4J DJ killing mobs mainly, kibis during day and tunneler scouts at night in survival, also if either of them fall into water they die and turn into aura so I’ve been using water around my base for that as well sorta like a moat",
-				"replyTo": "",
 				"dateTime": "2025-06-24T19:41:26.236Z",
 				"reactions": [
 					{
@@ -5173,7 +4904,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi, this issue has already been reported, please add any additional info here: [[⁠unknown]]",
-				"replyTo": "",
 				"dateTime": "2025-06-25T07:26:10.848Z",
 				"reactions": []
 			}
@@ -5195,7 +4925,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report. There are a number of issues with decor placement but we'll look into this one to hopefully resolve in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-06-16T08:01:40.754Z",
 				"reactions": []
 			}
@@ -5223,7 +4952,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-15T13:33:46.387Z",
 				"reactions": []
 			},
@@ -5236,7 +4964,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! Yeah we know about this one internally, we'll hopefully have a fix for this one in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-06-16T07:50:21.741Z",
 				"reactions": []
 			}
@@ -5258,7 +4985,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-11T18:52:58.806Z",
 				"reactions": []
 			},
@@ -5271,7 +4997,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Pretty useful xD",
-				"replyTo": "",
 				"dateTime": "2025-06-11T20:26:46.967Z",
 				"reactions": []
 			},
@@ -5284,7 +5009,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report. This is actually behaving as expected as we don't save velocity though we can pass this on to the design team for their consideration! (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-12T07:48:10.476Z",
 				"reactions": []
 			}
@@ -5306,7 +5030,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "[[⁠🐛﹒bug-reports]][[⁠Kibis always spawn in the same…]]",
-				"replyTo": "",
 				"dateTime": "2025-06-11T20:19:15.327Z",
 				"reactions": []
 			},
@@ -5319,7 +5042,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Yup I'm locking this thread as it is a duplicate of this issue here: [[⁠🐛﹒bug-reports]][[⁠Kibis always spawn in the same…]] Please add any info in here but I can add that we are aware of this and may have a potential fix in an update soon",
-				"replyTo": "",
 				"dateTime": "2025-06-12T07:37:52.716Z",
 				"reactions": []
 			}
@@ -5341,7 +5063,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "When I first noticed it, I'm not sure if its system (series S) or game related and not rendering fast enough while I'm moving. But as you can see the POV shrinks the blinks in and out. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-12T03:40:43.759Z",
 				"reactions": []
 			},
@@ -5354,7 +5075,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Recreated:",
-				"replyTo": "",
 				"dateTime": "2025-06-12T03:41:04.679Z",
 				"reactions": []
 			},
@@ -5367,7 +5087,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "@CrumbledHam is this similar to what you were talking about?",
-				"replyTo": "",
 				"dateTime": "2025-06-12T03:45:42.436Z",
 				"reactions": []
 			},
@@ -5380,7 +5099,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! Yeah this should be unique to the Series S, we are aware of it internally and will hopefully be able to fix in a future update",
-				"replyTo": "",
 				"dateTime": "2025-06-12T07:29:54.279Z",
 				"reactions": []
 			}
@@ -5402,7 +5120,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "this is the video to fully show what happened",
-				"replyTo": "",
 				"dateTime": "2025-06-06T20:17:28.645Z",
 				"reactions": []
 			},
@@ -5415,7 +5132,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I'm pretty sure they can spawn anywhere",
-				"replyTo": "",
 				"dateTime": "2025-06-06T20:30:00.149Z",
 				"reactions": []
 			},
@@ -5428,7 +5144,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "But I think they shouldn't maybe it is not a bug per se. But for proper gameplay, there should be areas, such as your own builds, where they don't spawn.",
-				"replyTo": "",
 				"dateTime": "2025-06-06T21:13:32.213Z",
 				"reactions": []
 			},
@@ -5441,7 +5156,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "There should be something that prevents them from spawning. Such as light level etc.",
-				"replyTo": "",
 				"dateTime": "2025-06-06T21:13:54.005Z",
 				"reactions": []
 			},
@@ -5454,7 +5168,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hey thanks for the bug report! Yeah as you say it isn't really a bug, it's currently expected though we are aware that this isn't ideal, should be some improvements at some point in the future, not sure when though!",
-				"replyTo": "",
 				"dateTime": "2025-06-09T08:33:54.189Z",
 				"reactions": [
 					{
@@ -5500,7 +5213,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Update on this! If you're in creative, flying and stop moving then you can just become stuck in the ground and can look around. Moving will cause it to glitch around like mad though and you'll either die in the void or move into a cave",
-				"replyTo": "",
 				"dateTime": "2025-05-13T21:24:32.593Z",
 				"reactions": []
 			},
@@ -5513,7 +5225,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "UPDATE AGAIN! You can move around as long as you don't move down",
-				"replyTo": "",
 				"dateTime": "2025-05-13T21:28:58.134Z",
 				"reactions": []
 			},
@@ -5526,7 +5237,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I just saw your post. I was about to say if you don't move down you can just keep moving.  Neat to know you can do this glitch in survival (only issue is dying lol). I thought it was only in creative when flying into sloped  surfaces",
-				"replyTo": "",
 				"dateTime": "2025-05-13T22:48:43.069Z",
 				"reactions": []
 			},
@@ -5539,7 +5249,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I, too, have had this issue and have a couple clips to add. There are at least two spots in the tutorial world, one of them being basically at spawn leading right into a block of aurium. I hit it my first day. Will post once I get the video moved to my computer.",
-				"replyTo": "",
 				"dateTime": "2025-05-14T04:51:34.353Z",
 				"reactions": []
 			},
@@ -5552,7 +5261,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Staying alive is definitely harder to do as it requires you to just get lucky and not be pushed slightly too far by the collisions. I also think it's probably easier to do at a cave that's lower down. It's quite fun when you can do it honestly. the world looks very cool from below but definitely not an intended feature lol",
-				"replyTo": "",
 				"dateTime": "2025-05-14T13:12:41.244Z",
 				"reactions": []
 			},
@@ -5565,7 +5273,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-14T13:48:31.491Z",
 				"reactions": []
 			},
@@ -5578,7 +5285,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Yeah definitely can be tricky.  Spent half a stream just doing it lol",
-				"replyTo": "",
 				"dateTime": "2025-05-14T13:48:47.435Z",
 				"reactions": []
 			},
@@ -5591,7 +5297,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi! Thanks for the bug report. We're aware of this one internally and working on fixes for future builds. All of your info has been very useful in getting more solid repros!",
-				"replyTo": "",
 				"dateTime": "2025-05-14T14:22:51.298Z",
 				"reactions": []
 			},
@@ -5604,7 +5309,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Here are a couple more video captures, for documentation",
-				"replyTo": "",
 				"dateTime": "2025-05-15T19:48:36.722Z",
 				"reactions": [
 					{
@@ -5622,7 +5326,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should no longer occur in the new build, but please let us know if you encounter it again.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T07:38:15.449Z",
 				"reactions": []
 			},
@@ -5635,7 +5338,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Sounds like a challenge",
-				"replyTo": "",
 				"dateTime": "2025-06-01T19:00:15.888Z",
 				"reactions": []
 			},
@@ -5648,7 +5350,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I feel like it's possible still just need to find a new way lol",
-				"replyTo": "",
 				"dateTime": "2025-06-01T19:36:58.812Z",
 				"reactions": []
 			},
@@ -5661,7 +5362,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Please don't hesitate to share if you can replicate the issue of course 👍",
-				"replyTo": "",
 				"dateTime": "2025-06-02T08:56:02.120Z",
 				"reactions": []
 			}
@@ -5683,7 +5383,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-01T21:43:48.836Z",
 				"reactions": []
 			},
@@ -5696,7 +5395,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will look into the issue.",
-				"replyTo": "",
 				"dateTime": "2025-06-02T08:27:02.278Z",
 				"reactions": []
 			}
@@ -5716,7 +5414,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:11:40.666Z",
 				"reactions": []
 			},
@@ -5729,7 +5426,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your bug report! 4J will investigate this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T20:22:56.246Z",
 				"reactions": []
 			},
@@ -5742,7 +5438,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "From @CrumbledHam:\n\n\"Have a block 1 or maybe 2 blocks above the sea and be under it and wait for a wave to push you into the block.\"",
-				"replyTo": "",
 				"dateTime": "2025-06-02T07:57:57.247Z",
 				"reactions": []
 			}
@@ -5764,7 +5459,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-01T21:54:53.898Z",
 				"reactions": []
 			},
@@ -5777,7 +5471,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your bug report! 4J is aware of this issue which has been reported previously as well, and the team hope to fix it in a future build. \n\nIn the meantime, please share any further info & findings in the original thread at [[⁠Water bobbing vibration]].",
-				"replyTo": "",
 				"dateTime": "2025-06-02T07:57:06.280Z",
 				"reactions": []
 			}
@@ -5799,7 +5492,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-06-01T22:07:22.677Z",
 				"reactions": []
 			},
@@ -5812,7 +5504,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J has been aware of this issue and hope to fix it in a future build. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-06-02T07:23:45.977Z",
 				"reactions": []
 			}
@@ -5853,7 +5544,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I still have not replicated this after doing it once randomly",
-				"replyTo": "",
 				"dateTime": "2025-05-14T23:55:27.353Z",
 				"reactions": []
 			},
@@ -5866,7 +5556,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-15T02:24:54.442Z",
 				"reactions": []
 			},
@@ -5892,7 +5581,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi! Thanks for the bug report. Yup we're aware of this one internally and it should be fixed whenever we release the next update. No I won't tell you how to reproduce it 😛",
-				"replyTo": "",
 				"dateTime": "2025-05-15T07:14:14.737Z",
 				"reactions": []
 			},
@@ -5905,7 +5593,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "lol 😂",
-				"replyTo": "",
 				"dateTime": "2025-05-15T13:27:09.706Z",
 				"reactions": []
 			},
@@ -5918,7 +5605,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "NOOOOOOOO that was one of the only fun mechanics to do in the game",
-				"replyTo": "",
 				"dateTime": "2025-05-16T02:07:48.720Z",
 				"reactions": []
 			},
@@ -5931,7 +5617,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Also no the animation doesn’t become inverted it’s a completely fun and harmless bug",
-				"replyTo": "",
 				"dateTime": "2025-05-16T02:10:03.191Z",
 				"reactions": []
 			},
@@ -5944,7 +5629,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the new build. Please let us know if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T08:36:19.266Z",
 				"reactions": []
 			},
@@ -5957,7 +5641,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Some bugs should be embraced",
-				"replyTo": "",
 				"dateTime": "2025-05-30T11:38:52.959Z",
 				"reactions": []
 			}
@@ -5987,7 +5670,6 @@
 					}
 				},
 				"text": "I have had a very similar experience when building along the 0/4096 axis! I just keep forgetting to record it happening!",
-				"replyTo": "",
 				"dateTime": "2025-05-01T18:40:54.396Z",
 				"reactions": []
 			},
@@ -5998,7 +5680,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for your bug report! 4J will be looking into the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:46:23.579Z",
 				"reactions": []
 			},
@@ -6011,7 +5692,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should no longer occur in the new build. Let us know if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T08:51:07.046Z",
 				"reactions": []
 			}
@@ -6033,7 +5713,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Okay turns out you do not need to go passed 32 for glitched characters",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:33:26.777Z",
 				"reactions": []
 			},
@@ -6046,7 +5725,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Seems like 16 and up",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:34:15.205Z",
 				"reactions": []
 			},
@@ -6059,7 +5737,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:34:55.779Z",
 				"reactions": []
 			},
@@ -6072,7 +5749,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi @CrumbledHam thanks for the bug report. We're looking into this now, even though it lets you input 64 in the load menu it shouldn't let you have more than 32 chars - what did you rename your world?",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:37:26.000Z",
 				"reactions": []
 			},
@@ -6085,7 +5761,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "The world name does not save the only issue it causes is the world not loading",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:39:14.261Z",
 				"reactions": []
 			},
@@ -6098,7 +5773,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I am doing names like 16 'w's",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:39:59.129Z",
 				"reactions": []
 			},
@@ -6111,7 +5785,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "I see, I'm not experiencing the glitched characters but I've managed to repro the infinite load - Thanks for the help! We'll hopefully get this fixed for the next update",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:41:33.754Z",
 				"reactions": []
 			},
@@ -6124,7 +5797,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Oh yes it appears the infinite load is unrelated to the glitched characters",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:42:18.356Z",
 				"reactions": []
 			},
@@ -6137,7 +5809,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This bug should be fixed in the new build; please let us know if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T08:43:58.870Z",
 				"reactions": []
 			}
@@ -6159,7 +5830,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T22:15:07.646Z",
 				"reactions": []
 			},
@@ -6172,7 +5842,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "@JHayden damn nice fine need that fixed now I'mma have to be careful",
-				"replyTo": "",
 				"dateTime": "2025-04-30T22:59:18.137Z",
 				"reactions": []
 			},
@@ -6185,7 +5854,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J is currently investigating this known issue, hopefully it will be fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:03:29.883Z",
 				"reactions": []
 			},
@@ -6198,7 +5866,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This bug should no longer occur in the new build. Let us know if you still encounter it.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T08:28:27.373Z",
 				"reactions": []
 			}
@@ -6220,7 +5887,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "10:50 in this video \n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T13:04:16.245Z",
 				"reactions": []
 			},
@@ -6233,7 +5899,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! 4J is aware of the bug and hope to fix it in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T21:17:12.676Z",
 				"reactions": []
 			},
@@ -6246,7 +5911,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "The issue should be fixed in the new build. Let us know if you encounter it again.",
-				"replyTo": "",
 				"dateTime": "2025-05-30T08:01:12.717Z",
 				"reactions": []
 			}
@@ -6268,7 +5932,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "this has to do with the form of tree where the leaves are touching the ground. At that point the other blocks touching are considered part of the tree. will upload a video shortly",
-				"replyTo": "",
 				"dateTime": "2025-05-28T22:04:59.247Z",
 				"reactions": []
 			},
@@ -6281,7 +5944,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the your report! Currently this is expected behaviour, but it will be reworked in a future build.\n\nIn the meantime, please also provide the aforementioned screenshots/video for further investigation. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-29T07:15:36.434Z",
 				"reactions": []
 			},
@@ -6294,7 +5956,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Will do. Need to edit it out first. But will come round to it today",
-				"replyTo": "",
 				"dateTime": "2025-05-29T09:12:35.692Z",
 				"reactions": [
 					{
@@ -6312,7 +5973,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Here is a clip from the video. (can not show more due to file size restrictions)",
-				"replyTo": "",
 				"dateTime": "2025-05-29T15:18:19.156Z",
 				"reactions": []
 			},
@@ -6325,7 +5985,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Your video has been passed along. Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-05-29T21:53:30.159Z",
 				"reactions": []
 			}
@@ -6347,7 +6006,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-29T18:13:28.948Z",
 				"reactions": []
 			},
@@ -6360,7 +6018,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your report. 4J will investigate.",
-				"replyTo": "",
 				"dateTime": "2025-05-29T21:32:40.518Z",
 				"reactions": []
 			}
@@ -6388,7 +6045,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I also noticed this, but didn't realize this was the cause",
-				"replyTo": "",
 				"dateTime": "2025-05-29T20:46:04.466Z",
 				"reactions": []
 			},
@@ -6401,7 +6057,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This is an intentional item and working as designed.",
-				"replyTo": "",
 				"dateTime": "2025-05-29T21:17:38.933Z",
 				"reactions": []
 			}
@@ -6429,7 +6084,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-17T05:24:27.736Z",
 				"reactions": []
 			},
@@ -6442,7 +6096,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-17T05:24:34.761Z",
 				"reactions": []
 			},
@@ -6455,7 +6108,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-17T05:28:35.116Z",
 				"reactions": []
 			},
@@ -6468,7 +6120,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Please ping me if there are any questions",
-				"replyTo": "",
 				"dateTime": "2025-05-17T05:28:54.256Z",
 				"reactions": []
 			},
@@ -6481,7 +6132,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! We are aware of this issue internally, however, this is all really useful information! It's a bit of a tricky one to fix but we'll hopefully have a fix in a future update 🙂",
-				"replyTo": "",
 				"dateTime": "2025-05-19T08:05:35.018Z",
 				"reactions": []
 			},
@@ -6494,7 +6144,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Hold on does this mean blocks are bigger than their actual axis grid by more than 0",
-				"replyTo": "",
 				"dateTime": "2025-05-21T01:03:02.992Z",
 				"reactions": []
 			},
@@ -6533,7 +6182,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I imagine it's not nearly that simple. Even if you use exact coordinates (which 4J has already done), rounding errors can still occur.",
-				"replyTo": "",
 				"dateTime": "2025-05-29T20:42:24.920Z",
 				"reactions": []
 			},
@@ -6546,7 +6194,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "The elements are not \"larger than their grid spaces\", not really. It's just that during rendering, it is difficult to control which surface appears in front of the other. At the moment, this is solved for some circumstance, but varies by shape",
-				"replyTo": "",
 				"dateTime": "2025-05-29T20:44:10.874Z",
 				"reactions": []
 			},
@@ -6559,7 +6206,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Oh i see now",
-				"replyTo": "",
 				"dateTime": "2025-05-29T21:06:45.922Z",
 				"reactions": []
 			}
@@ -6581,7 +6227,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for reporting this issue. 4J will review investigate.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T20:33:12.224Z",
 				"reactions": []
 			},
@@ -6594,7 +6239,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This is an intentional item as it's meant to be a toggle rather than a hold. Though the feedback is still highly appreciated.",
-				"replyTo": "",
 				"dateTime": "2025-05-29T21:04:36.513Z",
 				"reactions": []
 			}
@@ -6616,7 +6260,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "4:30 in this video for a\n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T12:53:01.751Z",
 				"reactions": []
 			},
@@ -6629,7 +6272,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T21:06:05.561Z",
 				"reactions": []
 			},
@@ -6642,7 +6284,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I thought this was intended lol",
-				"replyTo": "",
 				"dateTime": "2025-05-14T12:25:54.511Z",
 				"reactions": []
 			},
@@ -6655,7 +6296,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This should not occur anymore with the new build but please let us know if it persists.",
-				"replyTo": "",
 				"dateTime": "2025-05-29T10:12:57.050Z",
 				"reactions": []
 			}
@@ -6675,7 +6315,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-16T14:08:50.042Z",
 				"reactions": []
 			},
@@ -6688,7 +6327,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! Please note that currently this is expected behaviour but the feature will be reworked in future builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-29T07:46:32.810Z",
 				"reactions": []
 			}
@@ -6716,7 +6354,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T22:40:03.371Z",
 				"reactions": []
 			},
@@ -6729,7 +6366,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "@Jaxson nice fine",
-				"replyTo": "",
 				"dateTime": "2025-04-30T23:00:06.726Z",
 				"reactions": []
 			},
@@ -6742,7 +6378,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Yes",
-				"replyTo": "",
 				"dateTime": "2025-04-30T23:07:31.112Z",
 				"reactions": []
 			},
@@ -6755,7 +6390,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "@Jaxson I'mma abuse this until it's fix lol",
-				"replyTo": "",
 				"dateTime": "2025-05-01T00:02:50.519Z",
 				"reactions": []
 			},
@@ -6768,7 +6402,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J has been working on a fix for this issue which should be implemented in one of the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:12:21.327Z",
 				"reactions": []
 			},
@@ -6781,7 +6414,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the new build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:26:15.154Z",
 				"reactions": []
 			},
@@ -6794,7 +6426,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-05-28T18:33:37.277Z",
 				"reactions": []
 			}
@@ -6816,7 +6447,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T20:02:46.542Z",
 				"reactions": []
 			},
@@ -6829,7 +6459,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Was at maximum speed",
-				"replyTo": "",
 				"dateTime": "2025-04-30T20:03:05.001Z",
 				"reactions": []
 			},
@@ -6842,7 +6471,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will look into this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T22:01:22.366Z",
 				"reactions": []
 			},
@@ -6855,7 +6483,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue will be fixed in the new build. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:09:34.340Z",
 				"reactions": []
 			},
@@ -6868,7 +6495,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-05-28T18:33:31.707Z",
 				"reactions": []
 			}
@@ -6890,7 +6516,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T18:24:59.108Z",
 				"reactions": []
 			},
@@ -6903,7 +6528,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J team is aware of this issue and it is expected to fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T21:25:50.065Z",
 				"reactions": []
 			},
@@ -6916,7 +6540,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the new build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:45:48.036Z",
 				"reactions": []
 			},
@@ -6929,7 +6552,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-05-28T18:33:26.678Z",
 				"reactions": []
 			}
@@ -6951,7 +6573,6 @@
 					"specialRole": "Level 1"
 				},
 				"text": "Extra footage from @Jaxson:\n\n9c76df93-3a19-42b3-be82-1d27342518f1.mov",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:38:25.756Z",
 				"reactions": []
 			},
@@ -6964,7 +6585,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "He's just a tough guy",
-				"replyTo": "",
 				"dateTime": "2025-04-30T18:44:41.677Z",
 				"reactions": []
 			},
@@ -6979,7 +6599,6 @@
 					}
 				},
 				"text": "He is the current diety of this Reforj world...",
-				"replyTo": "",
 				"dateTime": "2025-04-30T19:02:23.539Z",
 				"reactions": []
 			},
@@ -6992,7 +6611,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "More info & footage from @Hacker1MC:\n\n\"In survival, I flew into an area with 3 Kibis to hunt them. I killed one, then I began to fight another. No matter how many times I hit it, it would not die. I was able to kill another Kibi immediately after.\"\n\n50552a98-8c03-4772-8886-b797a7254596.mov\n\n50552a98-8c03-4772-8886-b797a7254596.mov",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:45:48.550Z",
 				"reactions": [
 					{
@@ -7010,7 +6628,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the new build; please let us now if it persists.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:30:58.287Z",
 				"reactions": []
 			},
@@ -7023,7 +6640,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Thank you!",
-				"replyTo": "",
 				"dateTime": "2025-05-28T18:33:21.999Z",
 				"reactions": []
 			}
@@ -7045,7 +6661,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T19:31:31.512Z",
 				"reactions": []
 			},
@@ -7058,7 +6673,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for sharing this issue with us! 4J team will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T20:58:30.132Z",
 				"reactions": []
 			},
@@ -7071,7 +6685,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:27:50.369Z",
 				"reactions": []
 			},
@@ -7117,7 +6730,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:17:57.367Z",
 				"reactions": []
 			},
@@ -7130,7 +6742,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:07:38.364Z",
 				"reactions": [
 					{
@@ -7152,7 +6763,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the new build. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:03:16.544Z",
 				"reactions": []
 			},
@@ -7165,7 +6775,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Glad to hear!",
-				"replyTo": "",
 				"dateTime": "2025-05-28T10:12:15.551Z",
 				"reactions": []
 			}
@@ -7193,7 +6802,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-01T19:17:25.680Z",
 				"reactions": []
 			},
@@ -7206,7 +6814,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J team will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:56:52.155Z",
 				"reactions": []
 			},
@@ -7219,7 +6826,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the new build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:22:38.551Z",
 				"reactions": []
 			}
@@ -7241,7 +6847,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-01T22:05:43.378Z",
 				"reactions": []
 			},
@@ -7252,7 +6857,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for your bug report! 4J will be looking into the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:47:22.809Z",
 				"reactions": []
 			},
@@ -7278,7 +6882,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:35:12.224Z",
 				"reactions": [
 					{
@@ -7296,7 +6899,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:21:11.287Z",
 				"reactions": []
 			}
@@ -7318,7 +6920,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will investigate this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:21:31.693Z",
 				"reactions": []
 			},
@@ -7331,7 +6932,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue will be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T08:05:54.780Z",
 				"reactions": []
 			}
@@ -7353,7 +6953,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J team is investigating the issue and it is expected to be fixed in the upcoming builds. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:30:53.846Z",
 				"reactions": []
 			},
@@ -7366,7 +6965,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:59:22.960Z",
 				"reactions": []
 			}
@@ -7394,7 +6992,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:37:58.366Z",
 				"reactions": []
 			},
@@ -7407,7 +7004,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J team is aware of the issue and hoping to fix it in a future build.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:38:17.722Z",
 				"reactions": []
 			},
@@ -7420,7 +7016,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:55:37.107Z",
 				"reactions": []
 			}
@@ -7442,7 +7037,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "This is a video to clarify the situation",
-				"replyTo": "",
 				"dateTime": "2025-05-23T15:41:06.007Z",
 				"reactions": []
 			},
@@ -7455,7 +7049,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "That's funny lol",
-				"replyTo": "",
 				"dateTime": "2025-05-23T16:17:22.099Z",
 				"reactions": []
 			},
@@ -7468,7 +7061,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! We are aware of this issue internally, it's all related to \"immortal kibis\" - Should hopefully be resolved in an upcoming build",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:47:55.004Z",
 				"reactions": []
 			}
@@ -7490,7 +7082,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! 4J team is aware of it and currently investigating it.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T21:04:52.910Z",
 				"reactions": []
 			},
@@ -7503,7 +7094,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue will be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:42:16.807Z",
 				"reactions": []
 			}
@@ -7527,7 +7117,6 @@
 					}
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:58:07.113Z",
 				"reactions": []
 			},
@@ -7542,7 +7131,6 @@
 					}
 				},
 				"text": "It happens consistently as well! Nothing huge though for survival players!",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:58:11.104Z",
 				"reactions": []
 			},
@@ -7555,7 +7143,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue which is currently being investigated by the 4J team, and it is expected to be fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:09:09.131Z",
 				"reactions": [
 					{
@@ -7573,7 +7160,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the upcoming build.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:30:09.079Z",
 				"reactions": []
 			}
@@ -7595,7 +7181,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will look into this issue.\n\nIn the meantime, it would be helpful if you can also provide more info & footage for further investigation.",
-				"replyTo": "",
 				"dateTime": "2025-05-05T08:17:58.305Z",
 				"reactions": []
 			},
@@ -7608,7 +7193,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "This issue should be fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:24:38.786Z",
 				"reactions": []
 			}
@@ -7636,7 +7220,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-04T20:18:52.304Z",
 				"reactions": []
 			},
@@ -7649,7 +7232,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "@Sewell98 Could you please share more information and also provide screenshots/footage of the issue for further investigation?",
-				"replyTo": "",
 				"dateTime": "2025-05-05T20:32:48.216Z",
 				"reactions": []
 			},
@@ -7662,7 +7244,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Will try to get some shots soon",
-				"replyTo": "",
 				"dateTime": "2025-05-06T15:21:44.349Z",
 				"reactions": [
 					{
@@ -7680,7 +7261,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Honestly thought this was a feature more then a bug 😮",
-				"replyTo": "",
 				"dateTime": "2025-05-09T19:37:23.504Z",
 				"reactions": []
 			},
@@ -7693,7 +7273,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-09T23:06:50.140Z",
 				"reactions": []
 			},
@@ -7706,7 +7285,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-10T19:33:50.551Z",
 				"reactions": []
 			},
@@ -7745,7 +7323,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for providing more info. Currently, this behaviour is intended but the lighting feature might undergo a rework in the future.",
-				"replyTo": "",
 				"dateTime": "2025-05-28T07:09:46.590Z",
 				"reactions": []
 			}
@@ -7767,7 +7344,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi thanks for the bug report! This issue has already been reported, although worded a bit differently, it's the same issue. Please continue the discussion over here 👉  [[⁠unintentional horizontal moveme…]]",
-				"replyTo": "",
 				"dateTime": "2025-05-19T08:02:28.998Z",
 				"reactions": []
 			}
@@ -7789,7 +7365,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I had this happen a few times on my world. I was gonna make a bug report after I was finished with my aquarium but I've been beaten to it. Just searched through my recordings and I sadly don't have any video of it. Thought I did. Definitely an annoying thing when it occurs",
-				"replyTo": "",
 				"dateTime": "2025-05-16T16:56:49.303Z",
 				"reactions": []
 			},
@@ -7802,7 +7377,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-16T17:14:53.702Z",
 				"reactions": []
 			},
@@ -7815,7 +7389,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Hi! Thanks for the bug report. This issue has already been raised so feel free to continue the discussion over here 👉 [[⁠Flowing water occasionally repl…]]",
-				"replyTo": "",
 				"dateTime": "2025-05-19T07:57:51.055Z",
 				"reactions": []
 			}
@@ -7837,7 +7410,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for the bug report. We are aware of this issue happening near cave entrances/openings but if anyone else has any images to show similar issues that would be useful! (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-14T12:44:52.729Z",
 				"reactions": []
 			},
@@ -7850,7 +7422,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Not exactly the same, but similar. You want a tree to be fully rooted. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-15T19:36:01.955Z",
 				"reactions": []
 			}
@@ -7872,7 +7443,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-13T23:41:30.095Z",
 				"reactions": []
 			},
@@ -7885,7 +7455,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Lol he said move bro",
-				"replyTo": "",
 				"dateTime": "2025-05-13T23:49:14.168Z",
 				"reactions": []
 			},
@@ -7898,7 +7467,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-13T23:50:57.479Z",
 				"reactions": []
 			},
@@ -7911,7 +7479,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Haha thanks for the bug report 😂 We were aware of the issue of the Kibi pushing the player but we haven't seen one be quite this aggressive!",
-				"replyTo": "",
 				"dateTime": "2025-05-14T07:35:20.480Z",
 				"reactions": []
 			},
@@ -7924,7 +7491,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "@JurassicJc  messed with the wrong Kibi!",
-				"replyTo": "",
 				"dateTime": "2025-05-14T10:11:21.054Z",
 				"reactions": [
 					{
@@ -7942,7 +7508,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Kibi are the apex predators of reforj they just pretend their not to get their prey in close😆",
-				"replyTo": "",
 				"dateTime": "2025-05-14T14:30:13.862Z",
 				"reactions": []
 			},
@@ -7955,7 +7520,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "First they were immortal, now they are impatient. (I forget who found the kiwi that didn't take damage)",
-				"replyTo": "",
 				"dateTime": "2025-05-14T15:55:17.711Z",
 				"reactions": [
 					{
@@ -7982,7 +7546,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "First clip is freeze occuring.  Second is of audio still playing but world still stuck.",
-				"replyTo": "",
 				"dateTime": "2025-05-01T15:55:29.449Z",
 				"reactions": []
 			},
@@ -7995,7 +7558,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I’ve had this happen a fair few times to definitely Something regarding collecting the aura doesn’t happen all the time but has happened atleats twice for me today (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-01T19:48:30.310Z",
 				"reactions": []
 			},
@@ -8008,7 +7570,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Was testing it earlier only was able to replicate it once",
-				"replyTo": "",
 				"dateTime": "2025-05-01T19:48:50.648Z",
 				"reactions": []
 			},
@@ -8019,7 +7580,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for your bug report! 4J will be looking into the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:45:00.415Z",
 				"reactions": []
 			},
@@ -8032,7 +7592,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Happened to me just now. Definitely collecting too much aura at once issue",
-				"replyTo": "",
 				"dateTime": "2025-05-03T15:26:37.430Z",
 				"reactions": []
 			},
@@ -8045,7 +7604,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks again for this bug report. I'm happy to advise that this has been resolved as of our May 7th 2025 Patch (check out the patch notes here) \n\nThe cause of this issue was a tricky one to pin down, but thanks to your bug report and media, we resolved it with this change; \n\n• Fixed hang when collecting large amounts of Aura\"\nAs a result of the fix, I will be locking this thread. If you have encountered this issue after the May 7th patch, please log another bug ticket so we can track it as a new issue. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-13T11:47:32.166Z",
 				"reactions": []
 			}
@@ -8067,7 +7625,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J has been investigating this issue and hope to fix it in a future update.\n\nIn the meantime, please post any further info & findings to [[⁠Purple Buddleua]] as the issue has been reported there initially.",
-				"replyTo": "",
 				"dateTime": "2025-05-04T20:13:26.096Z",
 				"reactions": [
 					{
@@ -8085,7 +7642,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks again for this bug report. I'm happy to advise that this has been resolved as of our May 7th 2025 Patch (check out the patch notes here)\n\nAs a result of the fix, I will be locking this thread. If you have encountered this issue after the May 7th patch, please log another bug ticket so we can track it as a new issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-13T11:43:10.742Z",
 				"reactions": [
 					{
@@ -8112,7 +7668,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for the bug report! We are aware of this issue internally and are looking to have a fix in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:11:42.310Z",
 				"reactions": []
 			},
@@ -8125,7 +7680,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "More info & footage from @𝙁𝙮𝙧𝙞𝙪𝙨𝘾𝙧𝙪𝙨𝙖𝙙𝙚𝙧:\n\n\"When grabbing 2 purple buddleia it turns it to blue buddleia in my inventory\"\n\n20250502_111746.mp4",
-				"replyTo": "",
 				"dateTime": "2025-05-03T20:37:04.787Z",
 				"reactions": []
 			},
@@ -8138,7 +7692,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks again for this bug report. I'm happy to advise that this has been resolved as of our May 7th 2025 Patch (check out the patch notes here)\n\nAs a result of the fix, I will be locking this thread. If you have encountered this issue after the May 7th patch, please log another bug ticket so we can track it as a new issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-13T11:40:23.630Z",
 				"reactions": []
 			}
@@ -8160,7 +7713,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J has been investigating the issue and it is expected to be fixed in the upcoming builds.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:24:17.305Z",
 				"reactions": []
 			},
@@ -8173,7 +7725,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks again for this bug report. I'm happy to advise that this has been resolved as of our May 7th 2025 Patch (check out the patch notes here)\n\nAs a result of the fix, I will be locking this thread. If you have encountered this issue after the May 7th patch, please log another bug ticket so we can track it as a new issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-13T11:38:27.140Z",
 				"reactions": []
 			}
@@ -8195,7 +7746,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for the bug report! We have managed to reproduce this internally and are working on a fix to be included in the next update.",
-				"replyTo": "",
 				"dateTime": "2025-04-30T14:49:52.819Z",
 				"reactions": []
 			},
@@ -8208,7 +7758,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Not sure if this is known about sea grass as well, but i just tried placing one along the shore line, sloped sand block and game crashed as well. Can not reload successfully.",
-				"replyTo": "",
 				"dateTime": "2025-05-01T01:31:41.181Z",
 				"reactions": []
 			},
@@ -8221,7 +7770,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "More info & footage from @CrumbledHam:\n\n\"Once placing seagrass next to a block on land my game crashed. After repeated crashing, i managed to not crash anymore by no longer being nearby to where i placed the seagrass. Once entering again my game crashed now when loading the world i have 2 seconds where im in the air without UI or a character before the game crashes.\"\n\n2235e084-42da-4cb1-a70d-2b9c36355ed12.mp4\n\n3fb239c1-1718-4971-97e7-ec7db2c41c04.mp4",
-				"replyTo": "",
 				"dateTime": "2025-05-02T21:45:22.860Z",
 				"reactions": []
 			},
@@ -8234,7 +7782,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks again for this bug report. I'm happy to advise that this has been resolved as of our May 7th 2025 Patch (check out the patch notes here)\n\nAs a result of the fix, I will be locking this thread. If you have encountered this issue after the May 7th patch, please log another bug ticket so we can track it as a new issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-13T11:31:20.083Z",
 				"reactions": [
 					{
@@ -8267,7 +7814,6 @@
 					"specialRole": "4J Studios"
 				},
 				"text": "Thanks for the bug report! This is currently expected, however, we are hoping to make this possible at some point in the future",
-				"replyTo": "",
 				"dateTime": "2025-05-12T13:35:56.076Z",
 				"reactions": [
 					{
@@ -8294,7 +7840,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "17:56 in this video \n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T13:07:03.183Z",
 				"reactions": []
 			},
@@ -8307,7 +7852,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! Currently this is expected behaviour but 4J will take your feedback into consideration.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T21:20:37.534Z",
 				"reactions": []
 			}
@@ -8329,7 +7873,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "7:31 in this video \n\nReforj Bugs and Glitches! Unobtainable blocks, Aura farming +More\nhttps://youtu.be/e1-IHj6-iD4",
-				"replyTo": "",
 				"dateTime": "2025-05-06T12:53:38.298Z",
 				"reactions": []
 			},
@@ -8342,7 +7885,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will look into this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T21:14:04.696Z",
 				"reactions": []
 			}
@@ -8370,7 +7912,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-06T05:22:12.310Z",
 				"reactions": []
 			},
@@ -8383,7 +7924,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T08:12:07.012Z",
 				"reactions": []
 			}
@@ -8411,7 +7951,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-06T05:18:03.033Z",
 				"reactions": []
 			},
@@ -8424,7 +7963,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! 4J will look into this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-06T08:06:53.781Z",
 				"reactions": []
 			}
@@ -8446,7 +7984,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting the this bug! 4J is aware of the issue and it is being investigated internally.\n\nIn the meantime, please share any new info & footage at [[⁠Phantom Aurberry Bush]] as the issue has already been reported there.",
-				"replyTo": "",
 				"dateTime": "2025-05-05T20:27:26.348Z",
 				"reactions": []
 			}
@@ -8468,7 +8005,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:27:38.468Z",
 				"reactions": []
 			},
@@ -8481,7 +8017,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for sharing this issue! Currently this is expected behaviour but 4J will take your feedback into consideration.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:58:53.748Z",
 				"reactions": []
 			}
@@ -8509,7 +8044,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:33:47.183Z",
 				"reactions": []
 			},
@@ -8522,7 +8056,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I know video is might be bad because it is short but it anyway  been there super long",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:34:28.071Z",
 				"reactions": []
 			},
@@ -8535,7 +8068,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for sharing this issue with us! Currently this is expected behaviour but 4J will take your feedback into consideration.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:54:26.671Z",
 				"reactions": []
 			}
@@ -8557,7 +8089,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-01T22:00:08.134Z",
 				"reactions": []
 			},
@@ -8570,7 +8101,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Water flows around 7 Blocks i ve found out in horizontal.\nIf you dig down to the bottom of the world it flows Till that bottom.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T16:34:08.057Z",
 				"reactions": []
 			},
@@ -8583,7 +8113,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the feedback! 4J has been observing the behaviour of this feature and it may be overhauled in a future build.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:51:25.402Z",
 				"reactions": []
 			}
@@ -8605,7 +8134,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:32:10.966Z",
 				"reactions": []
 			},
@@ -8618,7 +8146,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T15:44:11.928Z",
 				"reactions": []
 			},
@@ -8631,7 +8158,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J will investigate the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:46:54.643Z",
 				"reactions": []
 			}
@@ -8653,7 +8179,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J is aware of the issue and it is currently being investigated internally.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T21:42:23.355Z",
 				"reactions": []
 			}
@@ -8675,7 +8200,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Here you go",
-				"replyTo": "",
 				"dateTime": "2025-05-02T16:33:20.141Z",
 				"reactions": []
 			},
@@ -8688,7 +8212,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your report! This is confirmed as intended behaviour in creative mode. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-03T20:49:01.151Z",
 				"reactions": []
 			}
@@ -8710,7 +8233,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Here it is",
-				"replyTo": "",
 				"dateTime": "2025-05-02T16:26:24.596Z",
 				"reactions": []
 			},
@@ -8723,7 +8245,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this bug! 4J is aware of the issue and it is currently being investigated with a view to be fixed in a future update.\n\nIn the meantime, please post any further info & findings to [[⁠Purple Buddleua]] as the issue has been reported there before.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T20:36:02.568Z",
 				"reactions": []
 			}
@@ -8745,7 +8266,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for reporting this issue! Could you please try applying basic troubleshooting steps such as: \n\n• Hard resetting your console,\n• Resetting your router,\n• Using another controller (or port),\n• Trying another connection (if possible)\n• Use performance mode (if available)\nLet us know if the issue persists after applying the steps, and please try to provide more info & footage for further investigation. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:48:10.487Z",
 				"reactions": []
 			}
@@ -8767,7 +8287,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your feedback! 4J is aware of the issue and this feature will be reworked in a future update.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:40:05.348Z",
 				"reactions": []
 			}
@@ -8789,7 +8308,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your report! 4J has been notified of this issue and the team will investigate it.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:33:15.159Z",
 				"reactions": []
 			}
@@ -8811,7 +8329,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your feedback! Currently this is expected behaviour, but 4J will take your feedback into consideration.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T09:06:23.000Z",
 				"reactions": []
 			}
@@ -8833,7 +8350,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for bringing this issue up! 4J is aware of the issue which expected to behave like that at the moment. However, we thank you for your feedback.",
-				"replyTo": "",
 				"dateTime": "2025-05-03T08:54:49.959Z",
 				"reactions": []
 			}
@@ -8855,7 +8371,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T20:05:12.916Z",
 				"reactions": []
 			},
@@ -8868,7 +8383,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "They don't seem to have a wall mount variation",
-				"replyTo": "",
 				"dateTime": "2025-04-30T20:14:24.531Z",
 				"reactions": []
 			},
@@ -8881,7 +8395,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for the bug report! This known issue is currently being investigated internally by 4J. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-03T08:33:30.873Z",
 				"reactions": []
 			}
@@ -8903,7 +8416,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T20:04:43.168Z",
 				"reactions": []
 			},
@@ -8916,7 +8428,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your report! Currently this feature is working as expected, but it may be reworked in a future build. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-03T08:21:55.238Z",
 				"reactions": []
 			}
@@ -8938,7 +8449,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T19:49:46.061Z",
 				"reactions": []
 			},
@@ -8951,7 +8461,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T19:50:50.962Z",
 				"reactions": []
 			},
@@ -8964,7 +8473,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "💀",
-				"replyTo": "",
 				"dateTime": "2025-04-30T19:54:52.746Z",
 				"reactions": []
 			},
@@ -8977,7 +8485,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your report, @CrumbledHam! 4J team is aware of this issue and already working on a fix for the upcoming builds. In the meantime, please share any further info & findings at [[⁠Sea grass crash]].",
-				"replyTo": "",
 				"dateTime": "2025-05-02T21:42:23.908Z",
 				"reactions": []
 			}
@@ -8999,7 +8506,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:18:48.392Z",
 				"reactions": []
 			},
@@ -9012,7 +8518,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Same video but longer",
-				"replyTo": "",
 				"dateTime": "2025-04-30T17:19:20.577Z",
 				"reactions": []
 			},
@@ -9025,7 +8530,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thanks for your report, @Hacker1MC! This issue is currently being investigated by the 4J team.\nAs the issue has been reported before, please share any further findings & information at [[⁠Invincible Kibi.]].",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:41:32.745Z",
 				"reactions": []
 			}
@@ -9047,7 +8551,6 @@
 					"specialRole": "Player Support"
 				},
 				"text": "Thank you for your bug report! 4J Team will be looking into this issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T20:27:51.212Z",
 				"reactions": []
 			}
@@ -9069,7 +8572,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-01T22:12:20.161Z",
 				"reactions": []
 			},
@@ -9080,7 +8582,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for your bug report! 4J will be looking into the issue.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:48:31.018Z",
 				"reactions": []
 			},
@@ -9093,7 +8594,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Are you not just in a cave?",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:26:12.028Z",
 				"reactions": []
 			},
@@ -9106,7 +8606,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Oh wait I see it",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:27:46.360Z",
 				"reactions": []
 			},
@@ -9119,7 +8618,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Yes I ended up in a cave, after phasing through some blocks",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:28:21.000Z",
 				"reactions": []
 			},
@@ -9145,7 +8643,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I just recreated the issue",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:10:03.802Z",
 				"reactions": []
 			},
@@ -9158,7 +8655,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "I think it may be caused by it surfacing forcing the player through blocks",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:10:20.193Z",
 				"reactions": []
 			},
@@ -9171,7 +8667,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Think i just confirmed it",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:16:50.740Z",
 				"reactions": []
 			},
@@ -9184,7 +8679,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-02T12:29:45.577Z",
 				"reactions": []
 			}
@@ -9206,7 +8700,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "",
-				"replyTo": "",
 				"dateTime": "2025-05-01T10:37:44.491Z",
 				"reactions": []
 			},
@@ -9217,7 +8710,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for your bug report! This is expected behaviour.",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:51:47.032Z",
 				"reactions": []
 			},
@@ -9243,7 +8735,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Ok thank @Deleted User",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:24:58.147Z",
 				"reactions": [
 					{
@@ -9270,7 +8761,6 @@
 					"specialRole": "Foundation Pioneer"
 				},
 				"text": "Looks like the videos didn’t send so here they are:",
-				"replyTo": "",
 				"dateTime": "2025-05-01T20:09:02.860Z",
 				"reactions": []
 			},
@@ -9281,7 +8771,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for the bug report! This is intended behaviour, however 4J shall be reviewing this. Great feedback, thank you!",
-				"replyTo": "",
 				"dateTime": "2025-05-02T09:06:55.859Z",
 				"reactions": [
 					{
@@ -9306,7 +8795,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "Thanks for the bug report! 4J are aware of this issue internally and are hoping to have a fix in a future update. (edited)",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:35:24.208Z",
 				"reactions": []
 			}
@@ -9326,7 +8814,6 @@
 					"displayName": "Deleted User"
 				},
 				"text": "@Sewell98Hi there, thank you for the bug report! This is a known issue which has some good news here 🙂  - [[⁠Sea grass crash]]",
-				"replyTo": "",
 				"dateTime": "2025-05-02T08:25:10.659Z",
 				"reactions": [
 					{
