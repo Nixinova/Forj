@@ -25,6 +25,11 @@
 	}
 }
 
+.noResults {
+	border: 1px solid #ccc;
+	padding: 10px;
+}
+
 .bugDetails {
 	box-sizing: border-box;
 	border: 1px solid #ccc;

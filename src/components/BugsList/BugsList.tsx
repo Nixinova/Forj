@@ -27,6 +27,7 @@ export function BugsList() {
 						<h2 className={s.bugTitle}>{bug.title}</h2>
 					</div>
 				))}
+				{!bugsList.length && <div className={s.noResults}>No results found</div>}
 			</div>
 			<div className={s.bugDetails}>
 				{selectedBug && (
