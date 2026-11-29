@@ -5,13 +5,13 @@ import { tuToDateRange } from "../../utils/tuToDateRange";
 import { useEffect, useState } from "react";
 import type { Bug } from "../../types/Bug";
 import { isBugTriaged } from "../../utils/isBugTriaged";
+import bugs from "../../data/bugs.json" with { type: "json" };
 
 type FiltersProps = {
-	bugs: Bug[];
 	setFilteredBugs: (bugs: Bug[]) => void;
 };
 
-export function Filters({ bugs, setFilteredBugs }: FiltersProps) {
+export function Filters({ setFilteredBugs }: FiltersProps) {
 	const [search, setSearch] = useState<string | null>(null);
 	const [dateRange, setDateRange] = useState<{ min: Date; max: Date } | null>(null);
 	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(null);

@@ -8,9 +8,10 @@ import { BugDetails } from "../BugDetails/BugDetails";
 import { dateToTU } from "../../utils/dateToTU";
 import { isBugTriaged } from "../../utils/isBugTriaged";
 import { formatDate } from "../../utils/formatDate";
+import { getUrlBug, saveUrlBug } from "../../utils/urlNav";
 
 export function BugsList() {
-	const [selectedBug, setSelectedBug] = useState<Bug | null>(null);
+	const [selectedBug, setSelectedBug] = useState<Bug | null>(getUrlBug());
 	const [filteredBugs, setFilteredBugs] = useState<Bug[]>(bugs);
 
 	const bugsList = filteredBugs.sort((a, b) => -a.dateTime.localeCompare(b.dateTime));
@@ -18,9 +19,16 @@ export function BugsList() {
 	return (
 		<div className={s.bugsList}>
 			<div className={s.bugListSidebar}>
-				<Filters bugs={bugs} setFilteredBugs={setFilteredBugs} />
+				<Filters setFilteredBugs={setFilteredBugs} />
 				{bugsList.map((bug: Bug) => (
-					<div key={bug.id} className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")} onClick={() => setSelectedBug(bug)}>
+					<div
+						key={bug.id}
+						className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")}
+						onClick={() => {
+							setSelectedBug(bug);
+							saveUrlBug(bug.id);
+						}}
+					>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
 						<span className={s.bugDate}>{formatDate(new Date(bug.dateTime))}</span>
 						<span className={s.pill}>{dateToTU(new Date(bug.dateTime))?.name}</span>
@@ -30,7 +38,7 @@ export function BugsList() {
 				))}
 				{!bugsList.length && <div className={s.noResults}>No results found</div>}
 			</div>
-			<div className={s.bugDetails}>{selectedBug && <BugDetails bug={selectedBug} />}</div>
+			<div className={s.bugDetails}>{selectedBug && <BugDetails key={selectedBug.id} bug={selectedBug} />}</div>
 		</div>
 	);
 }

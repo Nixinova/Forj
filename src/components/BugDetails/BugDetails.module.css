@@ -3,6 +3,7 @@
 
 	&:hover {
 		opacity: 0.9;
+		text-decoration: underline;
 	}
 }
 
@@ -11,6 +12,15 @@
 	margin-block-end: 0.5rem;
 	color: gray;
 	font-size: x-small;
+
+	&.copyable {
+		cursor: pointer;
+
+		&:hover {
+			opacity: 0.9;
+			text-decoration: underline;
+		}
+	}
 }
 
 .bugDateTime {
@@ -29,7 +39,7 @@
 .bugDescription {
 	margin-block: 0;
 	margin-inline: 0.5rem;
-    white-space: pre-wrap;
+	white-space: pre-wrap;
 }
 
 .bugReactions:not(:empty) {

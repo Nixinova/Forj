@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { Bug } from "../../types/Bug";
 import { dateToTU } from "../../utils/dateToTU";
 import { formatDateTime } from "../../utils/formatDate";
@@ -5,9 +6,19 @@ import { formatDateTime } from "../../utils/formatDate";
 import s from "./BugDetails.module.css";
 
 export function BugDetails({ bug }: { bug: Bug }) {
+	const [copied, setCopied] = useState(false);
 	return (
 		<>
-			<span className={s.bugId}>{bug.id}</span>
+			<span
+				className={[s.bugId, copied?'':s.copyable].join(' ')}
+				title={copied ? "Copied" : "Copy"}
+				onClick={() => {
+					navigator.clipboard.writeText(location.href);
+					setCopied(true);
+				}}
+			>
+				{bug.id}
+			</span>
 			<h2 className={s.bugTitle}>{bug.title}</h2>
 			<span className={s.bugDateTime}>
 				<a className={s.url} href={bug.url} target="_blank" rel="noopener noreferrer">
