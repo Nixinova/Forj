@@ -4,8 +4,7 @@
 }
 
 .bugListSidebar {
-	box-sizing: border-box;
-	max-height: 90vh;
+	max-height: 85vh;
 	overflow-y: auto;
 	border-top: 1px solid #ccc;
 	border-bottom: 1px solid #ccc;
@@ -31,10 +30,9 @@
 }
 
 .bugDetails {
-	box-sizing: border-box;
 	border: 1px solid #ccc;
 	padding: 10px;
-	max-height: 90vh;
+	max-height: 85vh;
 	overflow-y: auto;
 }
 

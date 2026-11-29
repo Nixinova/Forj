@@ -6,16 +6,56 @@
 	<meta name="viewport" content="width=device-width" />
 	<title>Forj</title>
 	<style>
+		* {
+			box-sizing: border-box;
+		}
+
 		body {
 			font-family: sans-serif;
 			background: #eee;
+			line-height: 1.2;
+		}
+
+		h1 {
+			margin: 0;
+		}
+
+		h2 {
+			font-size: 0.9rem;
+			margin-top: 0;
+		}
+
+		footer {
+			position: fixed;
+			bottom: 0.5rem;
+			width: 100%;
+			padding: 0.25rem;
+			text-align: center;
+			vertical-align: top;
+			line-height: 1.5;
+			font-size: small;
 		}
 	</style>
 </head>
 
 <body>
+	<h1>Forj</h1>
+	<h2>The Reforj bug repository</h2>
 	<div id="root"></div>
 	<script type="module" src="/src/main.tsx"></script>
+	<footer>
+		<span>
+			Made by <b>Nixinova</b>
+		</span>
+		<br />
+		<span>
+			<a href="https://github.com/Nixinova/Forj">View code</a>
+		</span>
+		<b>&middot;</b>
+		<span>
+			Data scraped from the official <a href="https://discord.com/channels/1212769882001776650">Reforj Discord</a>
+		</span>
+	</footer>
 </body>
 
 </html>
