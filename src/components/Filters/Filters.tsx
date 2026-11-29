@@ -1,29 +1,37 @@
-import { useState } from "react";
 // @ts-ignore css bundle import
 import s from "./Filters.module.css";
+import { VersionsInfo } from "../../data/versions";
+import { tuToDateRange } from "../../utils/tuToDateRange";
 
 type FiltersProps = {
 	onSearchChanged: (newSearch: string) => void;
+	onVersionChanged: (newDateRange: { min: Date; max: Date }) => void;
 };
 
-export function Filters({ onSearchChanged }: FiltersProps) {
-	const [search, _setSearch] = useState("");
-
-	const setSearch = (newSearch: string) => {
-		_setSearch(newSearch);
-		onSearchChanged(newSearch);
-	};
-
+export function Filters({ onSearchChanged, onVersionChanged }: FiltersProps) {
 	return (
 		<>
-			<label className={s.search}>
+			<label className={s.label}>
 				<>Search: </>
 				<input
 					onChange={({ target: { value } }) => {
-						setSearch(value);
+						onSearchChanged(value);
 					}}
-					value={search}
 				/>
+			</label>
+			<label className={s.label}>
+				<>Reported version: </>
+				<select
+					onChange={({ target: { value } }) => {
+						const dateRange = tuToDateRange(value);
+						onVersionChanged(dateRange);
+					}}
+				>
+					<option></option>
+					{VersionsInfo.map((x) => (
+						<option key={x.version}>{x.name}</option>
+					))}
+				</select>
 			</label>
 		</>
 	);
