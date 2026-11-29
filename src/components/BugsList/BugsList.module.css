@@ -44,6 +44,12 @@
 	margin-block: 0;
 }
 
+.bugDate {
+	display: block;
+	font-size: 70%;
+	margin-inline: 0.1em;
+}
+
 .pill:not(:empty) {
 	margin-inline: 0.1em;
 	padding: 0.1em 0.25em;

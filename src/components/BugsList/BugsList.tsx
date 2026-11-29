@@ -7,6 +7,7 @@ import { Filters } from "../Filters/Filters";
 import { BugDetails } from "../BugDetails/BugDetails";
 import { dateToTU } from "../../utils/dateToTU";
 import { isBugTriaged } from "../../utils/isBugTriaged";
+import { formatDate } from "../../utils/formatDate";
 
 export function BugsList() {
 	const [selectedBug, setSelectedBug] = useState<Bug | null>(null);
@@ -21,6 +22,7 @@ export function BugsList() {
 				{bugsList.map((bug: Bug) => (
 					<div key={bug.id} className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")} onClick={() => setSelectedBug(bug)}>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
+						<span className={s.bugDate}>{formatDate(new Date(bug.dateTime))}</span>
 						<span className={s.pill}>{dateToTU(new Date(bug.dateTime))?.name}</span>
 						<span className={s.pill}>💬 {bug.replies?.length ?? 0}</span>
 						<span className={[s.pill, s.smallPill].join(" ")}>{isBugTriaged(bug) ? "Triaged" : ""}</span>
