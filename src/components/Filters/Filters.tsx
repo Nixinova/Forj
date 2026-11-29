@@ -5,7 +5,7 @@ import { tuToDateRange } from "../../utils/tuToDateRange";
 
 type FiltersProps = {
 	onSearchChanged: (newSearch: string) => void;
-	onVersionChanged: (newDateRange: { min: Date; max: Date }) => void;
+	onVersionChanged: (newDateRange: { min: Date; max: Date } | null) => void;
 };
 
 export function Filters({ onSearchChanged, onVersionChanged }: FiltersProps) {
@@ -23,6 +23,10 @@ export function Filters({ onSearchChanged, onVersionChanged }: FiltersProps) {
 				<>Reported version: </>
 				<select
 					onChange={({ target: { value } }) => {
+						if (!value) {
+							onVersionChanged(null);
+							return;
+						}
 						const dateRange = tuToDateRange(value);
 						onVersionChanged(dateRange);
 					}}
