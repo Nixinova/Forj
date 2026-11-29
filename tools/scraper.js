@@ -30,7 +30,8 @@ function scrape() {
 		.querySelector(selectors.threadTitle)
 		.getAttribute("aria-label")
 		.replace(/ \(thread\)$/, "");
-	newBug.reactions = getReactions([document.querySelector(selectors.reactions)]);
+	const threadReactions = document.querySelector(selectors.reactions);
+	newBug.reactions = threadReactions ? getReactions([threadReactions]) : [];
 
 	const msgs = Array.from(document.querySelectorAll(selectors.msg));
 	let lastUser, lastRole;
