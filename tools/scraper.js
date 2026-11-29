@@ -1,7 +1,8 @@
 const selectors = {
 	threadTitle: 'div[class*="chat"] > section[class*="chatContent"][aria-label]',
 	msg: 'div[class*="chat"] [data-list-id="chat-messages"] li[id^="chat-messages-"]',
-	msg_text: 'div[id^="message-content"]',
+	msg_text: 'div[class*="contents"] > div[id^="message-content"]',
+	msg_reply: 'div[id^="message-reply-context"] div[id^="message-content"]',
 	msg_userText: 'span[id^="message-username"] > span:first-child',
 	msg_topRole: 'span[id^="message-username"] > span:last-child',
 	msg_time: 'time[id^="message-timestamp"]',
@@ -23,11 +24,13 @@ function scrape() {
 		.getAttribute("aria-label")
 		.replace(/ \(thread\)$/, "");
 	const msgs = Array.from(document.querySelectorAll(selectors.msg));
+	let lastUser, lastRole;
 	for (let i = 0; i < msgs.length; i++) {
 		const msg = msgs[i];
 		const msgText = msg.querySelector(selectors.msg_text);
-		const msgUser = msg.querySelector(selectors.msg_userText);
-		const msgRole = msg.querySelector(selectors.msg_topRole);
+		const msgReply = msg.querySelector(selectors.msg_reply);
+		const msgUser = (lastUser = msg.querySelector(selectors.msg_userText) || lastUser);
+		const msgRole = (lastRole = msg.querySelector(selectors.msg_topRole) || lastRole);
 		const msgTime = msg.querySelector(selectors.msg_time).getAttribute("datetime");
 		const msgReactions = Array.from(msg.querySelectorAll(selectors.msg_reactions)).map((reaction) => {
 			const emoji = reaction.querySelector(selectors.msg_reactions_emoji);
@@ -54,6 +57,7 @@ function scrape() {
 					},
 				},
 				text: msgText?.textContent ?? "",
+				replyTo: msgReply?.id.replace("message-content-", "") ?? "",
 				dateTime: msgTime,
 				reactions: msgReactions,
 			});
@@ -70,9 +74,8 @@ function prepare() {
 	document.querySelectorAll(selectors.msg_text + " " + '[class*="hiddenVisually"]').forEach((span) => span.remove());
 	// replace all lists (ol, ul) with text bullets
 	document.querySelectorAll(selectors.msg_text + " ol, " + selectors.msg_text + " ul").forEach((list) => {
-		const bullet = list.tagName === "OL" ? list.start + "." : "•";
 		const text = Array.from(list.querySelectorAll("li"))
-			.map((li) => `${bullet} ${li.textContent}`)
+			.map((li, index) => `${list.tagName === "OL" ? list.start + index + "." : "•"} ${li.textContent}`)
 			.join("\n");
 		list.replaceWith(document.createTextNode(text));
 	});
