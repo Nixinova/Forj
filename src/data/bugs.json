@@ -1532,7 +1532,7 @@
 		"title": "The ghost item bug causes worlds from before TU4 to change leaves texture",
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1414624072200880308",
 		"id": "869addxga",
-		"description": " \nWhen I was messing around testing different old bugs for a video I wanted to work on, I decided to test \n[[[[⁠If you leave a world and rejoin…]]]]\n this bug because I saw no one says it was patched...\n\n\n\n\nIt wasnt, and if you do this bug, It will cause the world once you load back in to... Reset the leaves texture into the new leaves (if you do it in worlds before TU4)\n\n\n\n\nI think its caused by the players pick up animtion being stopped mod way through and reloading the world \"resets\" the leaves part of the allow list that is in the code, but that is my guess since I don't know how to read code and I dont have access to the files\n\n\n\n\n\n\n",
+		"description": " \nWhen I was messing around testing different old bugs for a video I wanted to work on, I decided to test \n[[⁠If you leave a world and rejoin…]]\n this bug because I saw no one says it was patched...\n\n\n\n\nIt wasnt, and if you do this bug, It will cause the world once you load back in to... Reset the leaves texture into the new leaves (if you do it in worlds before TU4)\n\n\n\n\nI think its caused by the players pick up animtion being stopped mod way through and reloading the world \"resets\" the leaves part of the allow list that is in the code, but that is my guess since I don't know how to read code and I dont have access to the files\n\n\n\n\n\n\n",
 		"dateTime": "2025-09-08T14:51:01.257Z",
 		"replies": [
 			{
@@ -1556,7 +1556,7 @@
 					"colour": "rgb(255, 115, 250)",
 					"specialRole": "Foundation Pioneer Level 10"
 				},
-				"text": "The original bug report [[[[⁠If you leave a world and rejoin…]]]]",
+				"text": "The original bug report [[⁠If you leave a world and rejoin…]]",
 				"replyTo": "",
 				"dateTime": "2025-09-08T14:53:35.646Z",
 				"reactions": []

@@ -8,16 +8,15 @@
 
 .bugId {
 	display: block;
-	margin-inline-end: 1em;
-	margin-block-end: 0.5em;
+	margin-block-end: 0.5rem;
 	color: gray;
 	font-size: x-small;
 }
 
 .bugDateTime {
 	display: inline-block;
-	margin-inline-end: 1em;
-	margin-block: 0 1em;
+	margin-inline: 0.5rem;
+	margin-block: 0 0.25rem;
 	font-size: x-small;
 }
 
@@ -29,18 +28,19 @@
 
 .bugDescription {
 	margin-block: 0;
-	margin-inline: 0.25em;
+	margin-inline: 0.5rem;
+    white-space: pre-wrap;
 }
 
 .bugReactions:not(:empty) {
-	margin: 0.25em;
+	margin: 0.25rem;
 }
 
 .bugReaction {
-	margin-inline: 0.25em;
+	margin-inline: 0.25rem;
 	background-color: #f0f0f0;
-	border-radius: 0.25em;
-	padding: 0.1em 0.25em;
+	border-radius: 0.25rem;
+	padding: 0.1rem 0.25rem;
 	font-size: small;
 }
 
@@ -49,44 +49,47 @@
 }
 
 .bugReply {
-	border-top: 1px solid #ccc;
-	padding: 5px;
+	padding: 0.25rem;
 }
 
 .bugReplyUser {
+	margin-block: 0.25rem;
+}
+
+.bugReplyUsername {
 	font-weight: bold;
 }
 
 .bugReplyRoleLabel:not(:empty) {
 	background-color: gray;
 	color: white;
-	margin-inline: 0.25em 0.5em;
-	padding: 0.25em 0.5em;
-	border-radius: 0.25em;
+	margin-inline: 0.25rem 0.5rem;
+	padding: 0.1rem 0.25rem;
+	border-radius: 0.25rem;
 	font-size: xx-small;
 	vertical-align: middle;
 }
 
 .bugReplyText {
 	margin-block: 0;
-	margin-inline: 0.25em;
+	margin-inline: 0.5rem;
 }
 
 .bugReplyDateTime {
 	display: block;
-	margin-inline-end: 1em;
-	margin-block-end: 0.5em;
+	margin-block-end: 0.25rem;
+	margin-inline: 0.5rem;
 	font-size: x-small;
 }
 
 .bugReplyReactions:not(:empty) {
-	margin: 0.25em;
+	margin: 0.25rem;
 }
 
 .bugReplyReaction {
-	margin-inline: 0.25em;
+	margin-inline: 0.5rem;
 	background-color: #f0f0f0;
-	border-radius: 0.25em;
-	padding: 0.1em 0.25em;
+	border-radius: 0.25rem;
+	padding: 0.1rem 0.25rem;
 	font-size: small;
 }

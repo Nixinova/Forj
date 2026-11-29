@@ -12,9 +12,10 @@ export function BugDetails({ bug }: { bug: Bug }) {
 			<span className={s.bugDateTime}>
 				<a className={s.url} href={bug.url} target="_blank" rel="noopener noreferrer">
 					{formatDate(new Date(bug.dateTime))}
-				</a> • {dateToTU(new Date(bug.dateTime))?.name}
+				</a>{" "}
+				• {dateToTU(new Date(bug.dateTime))?.name}
 			</span>
-			<p className={s.bugDescription}>{bug.description}</p>
+			<p className={s.bugDescription}>{bug.description.trim()}</p>
 			<span className={s.bugReactions}>
 				{bug.reactions?.map((reaction) => (
 					<span key={reaction.emoji} className={s.bugReaction}>
@@ -24,16 +25,21 @@ export function BugDetails({ bug }: { bug: Bug }) {
 				))}
 			</span>
 			<div className={s.bugReplies}>
-				{bug.replies?.map((reply) => (
+				{bug.replies?.map((reply, index) => (
 					<div key={reply.id} className={s.bugReply}>
-						<span className={s.bugReplyUser} style={{ color: reply.user.colour }}>
-							{reply.user.displayName}
-						</span>
-						<span className={s.bugReplyRoleLabel}>{reply.user.specialRole}</span>
+						{reply.user.displayName !== bug.replies?.[index - 1]?.user.displayName && (
+							<div className={s.bugReplyUser}>
+								<span className={s.bugReplyUsername} style={{ color: reply.user.colour }}>
+									{reply.user.displayName}
+								</span>
+								<span className={s.bugReplyRoleLabel}>{reply.user.specialRole}</span>
+							</div>
+						)}
 						<span className={s.bugReplyDateTime}>
 							<a className={s.url} href={reply.url} target="_blank" rel="noopener noreferrer">
 								{formatDate(new Date(reply.dateTime))}
-							</a> • {dateToTU(new Date(reply.dateTime))?.name}
+							</a>{" "}
+							• {dateToTU(new Date(reply.dateTime))?.name}
 						</span>
 						<p className={s.bugReplyText}>{reply.text}</p>
 						<span className={s.bugReplyReactions}>
