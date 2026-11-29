@@ -1,0 +1,66 @@
+const selectors = {
+	threadTitle: 'div[class*="chat"] > section[class*="chatContent"][aria-label]',
+	msg: 'div[class*="chat"] [data-list-id="chat-messages"] li[id^="chat-messages-"]',
+	msg_text: 'div[id^="message-content"] > span',
+	msg_userText: 'span[id^="message-username"] > span:first-child',
+	msg_topRole: 'span[id^="message-username"] > span:last-child',
+	msg_time: 'time[id^="message-timestamp"]',
+	msg_reactions: 'div[id^="message-reactions"] div[class*="reactionInner"][role="button"]',
+	msg_reactions_emoji: 'img[class="emoji"]',
+	msg_reactions_count: 'div[class*="reactionCount"]',
+};
+
+function scrape() {
+	window.bugs ??= {};
+
+	/** @type {Partial<import('../src/types/Bug').Bug>} */
+	const newBug = {};
+
+	newBug.title = document
+		.querySelector(selectors.threadTitle)
+		.getAttribute("aria-label")
+		.replace(/ \(thread\)$/, "");
+	const msgs = Array.from(document.querySelectorAll(selectors.msg));
+	for (let i = 0; i < msgs.length; i++) {
+		const msg = msgs[i];
+		const msgText = msg.querySelector(selectors.msg_text);
+		const msgUser = msg.querySelector(selectors.msg_userText);
+		const msgRole = msg.querySelector(selectors.msg_topRole);
+		const msgTime = msg.querySelector(selectors.msg_time).getAttribute("datetime");
+		const msgReactions = Array.from(msg.querySelectorAll(selectors.msg_reactions)).map((reaction) => {
+			const emoji = reaction.querySelector(selectors.msg_reactions_emoji);
+			const count = reaction.querySelector(selectors.msg_reactions_count);
+			return { emoji: emoji.alt, count: count.textContent };
+		});
+		if (i === 0) {
+			const match = msgText.textContent.match(/^ID: (\S+)\s+Description: (.+)\s+Please add any relevant images as a reply.$/s);
+			newBug.id = match[1];
+			newBug.description = match[2];
+			newBug.dateTime = msgTime;
+			newBug.reactions = msgReactions;
+		} else {
+			newBug.replies ??= [];
+			newBug.replies.push({
+				id: msgs[i].id.split("-")[3],
+				user: {
+					displayName: msgUser.textContent,
+					topRole: {
+						name: msgRole.textContent,
+						colour: msgUser.style.color,
+					},
+				},
+				text: msgText?.textContent ?? "",
+				dateTime: msgTime,
+				reactions: msgReactions,
+			});
+		}
+	}
+
+	window.bugs[newBug.id] = newBug;
+}
+
+function copyBugs() {
+	copy(JSON.stringify(Array.from(Object.values(window.bugs)), null, 2));
+}
+
+scrape();
