@@ -12,9 +12,7 @@ import { getUrlBug, saveUrlBug } from "../../utils/urlNav";
 
 export function BugsList() {
 	const [selectedBug, setSelectedBug] = useState<Bug | null>(getUrlBug());
-	const [filteredBugs, setFilteredBugs] = useState<Bug[]>(bugs);
-
-	const bugsList = filteredBugs.sort((a, b) => -a.dateTime.localeCompare(b.dateTime));
+	const [bugsList, setFilteredBugs] = useState<Bug[]>(bugs);
 
 	return (
 		<div className={s.bugsList}>

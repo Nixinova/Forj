@@ -15,17 +15,30 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 	const [search, setSearch] = useState<string | null>(null);
 	const [dateRange, setDateRange] = useState<{ min: Date; max: Date } | null>(null);
 	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(null);
+	const [sort, setSort] = useState<{ type: "created" | "comments" | "votes"; dir: "asc" | "desc" }>({ type: "created", dir: "desc" });
 
 	useEffect(() => {
+		const sortFn = (a: Bug, b: Bug) => {
+			const dir = sort.dir === "asc" ? 1 : -1;
+			switch (sort.type) {
+				case "created":
+					return a.dateTime.localeCompare(b.dateTime) * dir;
+				case "comments":
+					return ((a.replies?.length ?? 0) - (b.replies?.length ?? 0)) * dir;
+				case "votes":
+					const getCount = (bug: Bug) => bug.reactions?.reduce((acc, cur) => (acc += cur.count), 0) ?? 0;
+					return (getCount(a) - getCount(b)) * dir;
+			}
+		};
 		const inclusionFilter = (bug: Bug) => {
 			const matchesSearch = !search || JSON.stringify(Object.values(bug)).toLocaleLowerCase().includes(search.toLocaleLowerCase());
 			const matchesDateRange = !dateRange || (new Date(bug.dateTime) >= dateRange.min && new Date(bug.dateTime) <= dateRange.max);
 			const matchesStatus = !status || (status === "triaged") === isBugTriaged(bug);
 			return matchesSearch && matchesDateRange && matchesStatus;
 		};
-		const newBugs = bugs.filter(inclusionFilter);
+		const newBugs = bugs.filter(inclusionFilter).sort(sortFn);
 		setFilteredBugs(newBugs);
-	}, [bugs, search, dateRange, status]);
+	}, [bugs, sort, search, dateRange, status]);
 
 	return (
 		<>
@@ -48,6 +61,22 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 					<option></option>
 					<option value="triaged">Triaged</option>
 					<option value="untriaged">Stale</option>
+				</select>
+			</label>
+			<label className={s.label}>
+				<>Sort: </>
+				<select
+					onChange={({ target: { value } }) => {
+						const [type, dir] = value.split("-");
+						setSort({ type, dir } as typeof sort);
+					}}
+				>
+					<option value="created-desc">Created &darr;</option>
+					<option value="created-asc">Created &uarr;</option>
+					<option value="votes-desc">Votes &darr;</option>
+					<option value="votes-asc">Votes &uarr;</option>
+					<option value="comments-desc">Comments &darr;</option>
+					<option value="comments-asc">Comments &uarr;</option>
 				</select>
 			</label>
 		</>
