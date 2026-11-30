@@ -1,3 +1,4 @@
+import type { Attachment } from "./Attachment";
 import type { Reaction } from "./Reaction";
 import type { User } from "./User";
 
@@ -11,4 +12,5 @@ export type Message = {
 	dateTime: string;
 	reactions?: Reaction[];
 	replyTo?: MessageId;
+	attachments?: Attachment[];
 };

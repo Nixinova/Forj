@@ -9,6 +9,7 @@ const selectors = {
 	msg_time: 'time[id^="message-timestamp"]',
 	msg_reactions_emoji: 'img[class="emoji"]',
 	msg_reactions_count: 'div[class*="reactionCount"]',
+	msg_attachments: 'div[id^="message-accessories"] :is(.imageWrapper a, video source)',
 };
 
 function scrape() {
@@ -43,6 +44,7 @@ function scrape() {
 		const msgRole = (lastRole = msg.querySelector(selectors.msg_topRole) || lastRole);
 		const msgTime = msg.querySelector(selectors.msg_time).getAttribute("datetime");
 		const msgReactions = getReactions(msg.querySelectorAll(selectors.reactions));
+		const msgAttachments = msg.querySelectorAll(selectors.msg_attachments);
 		if (i === 0) {
 			const match = msgText.textContent.match(/^ID:\s?(\S+)\s+Description:(.+)\s+Please add any relevant images as a reply.$/s);
 			newBug.url = window.location.href;
@@ -63,6 +65,13 @@ function scrape() {
 				replyTo: msgReply?.id.replace("message-content-", ""),
 				dateTime: msgTime,
 				reactions: msgReactions,
+				attachments: msgAttachments.length
+					? // elem is either an <a href> or a <source src>
+						[...msgAttachments].map((elem) => ({
+							type: elem.getAttribute("data-role") === "img" ? "image" : elem.tagName === "SOURCE" ? "video" : null,
+							href: elem.href ?? elem.src,
+						}))
+					: undefined,
 			});
 		}
 	}

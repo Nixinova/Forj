@@ -56,6 +56,13 @@ export function BugDetails({ bug }: { bug: Bug }) {
 						</span>
 						<span className={s.bugReplyTo}>{bug.replies?.find(x=>x.id===reply.replyTo)?.text.replace(/(?<=^.{60}).+$/, '...')}</span>
 						<p className={s.bugReplyText}>{reply.text}</p>
+						<span className={s.bugReplyAttachments}>
+							{reply.attachments?.map((attachment, i) => (
+								<a key={i} href={attachment.href} className={s.bugReplyAttachment}>
+									{{ image: "🖼️", video: "🎞️" }[attachment.type]}
+								</a>
+							))}
+						</span>
 						<span className={s.bugReplyReactions}>
 							{reply.reactions?.map((reaction) => (
 								<span key={reaction.emoji} className={s.bugReplyReaction}>
