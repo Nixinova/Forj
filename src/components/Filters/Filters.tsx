@@ -13,16 +13,17 @@ type FiltersProps = {
 
 export function Filters({ setFilteredBugs }: FiltersProps) {
 	const hashParams = useMemo(() => new URLSearchParams(location.hash.slice(1)), [location.hash]);
+	const getHashParam = (key: string) => decodeURIComponent(hashParams.get(key) ?? "") || null;
 	const queryFilters = {
-		version: hashParams.get("version"),
-		status: hashParams.get("status"),
+		version: getHashParam("version"),
+		status: getHashParam("status"),
 	};
 	const setHashParam = (key: keyof typeof queryFilters, value: string | null) => {
 		value ? hashParams.set(key, value) : hashParams.delete(key);
 	};
 
 	const [search, setSearch] = useState<string | null>(null);
-	const [dateRange, setDateRange] = useState<{ min: Date; max: Date } | null>(queryFilters.version ? tuToDateRange(queryFilters.version) : null);
+	const [dateRange, setDateRange] = useState<{ min: Date; max: Date | null } | null>(queryFilters.version ? tuToDateRange(queryFilters.version) : null);
 	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(queryFilters.status as "triaged" | "untriaged" | null);
 	const [sort, setSort] = useState<{ type: "created" | "comments" | "votes"; dir: "asc" | "desc" }>({ type: "created", dir: "desc" });
 
@@ -41,7 +42,7 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 		};
 		const inclusionFilter = (bug: Bug) => {
 			const matchesSearch = !search || JSON.stringify(Object.values(bug)).toLocaleLowerCase().includes(search.toLocaleLowerCase());
-			const matchesDateRange = !dateRange || (new Date(bug.dateTime) >= dateRange.min && new Date(bug.dateTime) <= dateRange.max);
+			const matchesDateRange = !dateRange || (new Date(bug.dateTime) >= dateRange.min && (!dateRange.max || new Date(bug.dateTime) <= dateRange.max));
 			const matchesStatus = !status || (status === "triaged") === isBugTriaged(bug);
 			return matchesSearch && matchesDateRange && matchesStatus;
 		};
