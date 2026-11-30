@@ -59,7 +59,15 @@ export function BugDetails({ bug }: { bug: Bug }) {
 						<span className={s.bugReplyAttachments}>
 							{reply.attachments?.map((attachment, i) => (
 								<a key={i} href={attachment.href} className={s.bugReplyAttachment}>
-									{{ image: "🖼️", video: "🎞️" }[attachment.type]}
+									{attachment.type === "image" ? (
+										<img src={attachment.href} style={{ width: 360 }} />
+									) : attachment.type === "video" ? (
+										<video style={{ width: 360 }}>
+											<source src={attachment.href} />
+										</video>
+									) : (
+										"unknown"
+									)}
 								</a>
 							))}
 						</span>
