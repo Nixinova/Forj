@@ -9,5 +9,5 @@ export function getUrlBug(): Bug | null {
 }
 
 export function saveUrlBug(bugId: string): void {
-	window.history.pushState({}, "", location.origin + "/?" + new URLSearchParams({ [bugIdQueryKey]: bugId }));
+	window.history.pushState({}, "", location.origin + "/?" + new URLSearchParams({ [bugIdQueryKey]: bugId }) + location.hash);
 }

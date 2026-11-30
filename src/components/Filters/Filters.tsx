@@ -2,7 +2,7 @@
 import s from "./Filters.module.css";
 import { VersionsInfo } from "../../data/versions";
 import { tuToDateRange } from "../../utils/tuToDateRange";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Bug } from "../../types/Bug";
 import { isBugTriaged } from "../../utils/isBugTriaged";
 import bugs from "../../data/bugs.json" with { type: "json" };
@@ -12,9 +12,18 @@ type FiltersProps = {
 };
 
 export function Filters({ setFilteredBugs }: FiltersProps) {
+	const hashParams = useMemo(() => new URLSearchParams(location.hash.slice(1)), [location.hash]);
+	const queryFilters = {
+		version: hashParams.get("version"),
+		status: hashParams.get("status"),
+	};
+	const setHashParam = (key: keyof typeof queryFilters, value: string | null) => {
+		value ? hashParams.set(key, value) : hashParams.delete(key);
+	};
+
 	const [search, setSearch] = useState<string | null>(null);
-	const [dateRange, setDateRange] = useState<{ min: Date; max: Date } | null>(null);
-	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(null);
+	const [dateRange, setDateRange] = useState<{ min: Date; max: Date } | null>(queryFilters.version ? tuToDateRange(queryFilters.version) : null);
+	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(queryFilters.status as "triaged" | "untriaged" | null);
 	const [sort, setSort] = useState<{ type: "created" | "comments" | "votes"; dir: "asc" | "desc" }>({ type: "created", dir: "desc" });
 
 	useEffect(() => {
@@ -48,7 +57,14 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 			</label>
 			<label className={s.label}>
 				<>Reported version: </>
-				<select onChange={({ target: { value } }) => setDateRange(!value ? null : tuToDateRange(value))}>
+				<select
+					onChange={({ target: { value } }) => {
+						setDateRange(!value ? null : tuToDateRange(value));
+						setHashParam("version", value);
+						location.hash = "#" + hashParams.toString();
+					}}
+					defaultValue={queryFilters.version ?? ""}
+				>
 					<option></option>
 					{VersionsInfo.map((x) => (
 						<option key={x.version}>{x.name}</option>
@@ -57,7 +73,15 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 			</label>
 			<label className={s.label}>
 				<>Status: </>
-				<select onChange={({ target: { value } }) => setStatus(!value ? null : (value as "triaged" | "untriaged"))}>
+				<select
+					onChange={({ target: { value } }) => {
+						const newStatus = !value ? null : (value as "triaged" | "untriaged");
+						setStatus(newStatus);
+						setHashParam("status", newStatus);
+						location.hash = "#" + hashParams.toString();
+					}}
+					defaultValue={queryFilters.status ?? ""}
+				>
 					<option></option>
 					<option value="triaged">Triaged</option>
 					<option value="untriaged">Stale</option>
