@@ -1,12 +1,13 @@
 const selectors = {
 	threadTitle: 'div[class*="chat"] > section[class*="chatContent"][aria-label]',
-	reactions: 'div[id^="message-reactions"] div[class*="reactionInner"][role="button"]',
+	reactions: '.container:has(div[class*="reactButtons"]) div[id^="message-reactions"] div[class*="reactionInner"][role="button"]',
 	msg: 'div[class*="chat"] [data-list-id="chat-messages"] li[id^="chat-messages-"]',
 	msg_text: 'div[class*="contents"] > div[id^="message-content"]',
 	msg_reply: 'div[id^="message-reply-context"] div[id^="message-content"]',
 	msg_userText: 'span[id^="message-username"] > span:first-child',
 	msg_topRole: 'span[id^="message-username"] > span:last-child',
 	msg_time: 'time[id^="message-timestamp"]',
+	msg_reactions: 'div[id^="message-reactions"] div[class*="reactionInner"][role="button"]',
 	msg_reactions_emoji: 'img[class="emoji"]',
 	msg_reactions_count: 'div[class*="reactionCount"]',
 	msg_attachments: 'div[id^="message-accessories"] :is(.imageWrapper a, video source)',
@@ -43,10 +44,10 @@ function scrape() {
 		const msgUser = (lastUser = msg.querySelector(selectors.msg_userText) || lastUser);
 		const msgRole = (lastRole = msg.querySelector(selectors.msg_topRole) || lastRole);
 		const msgTime = msg.querySelector(selectors.msg_time).getAttribute("datetime");
-		const msgReactions = getReactions(msg.querySelectorAll(selectors.reactions));
+		const msgReactions = getReactions(msg.querySelectorAll(selectors.msg_reactions));
 		const msgAttachments = msg.querySelectorAll(selectors.msg_attachments);
 		if (i === 0) {
-			const match = msgText.textContent.match(/^ID:\s?(\S+)\s+Description:(.+)\s+Please add any relevant images as a reply.$/s);
+			const match = msgText.textContent.match(/^ID:\s?(\S+)\s+Description:\s+(.+)\s+Please add any relevant images as a reply.$/s);
 			newBug.url = window.location.href;
 			newBug.id = match[1];
 			newBug.description = match[2];
@@ -97,6 +98,11 @@ function prepare() {
 
 function copyBugs() {
 	copy(JSON.stringify(Array.from(Object.values(window.bugs)), null, 4).replace(/ {4}/g, "\t"));
+}
+
+/** map bugs from the bugs.json format into the browser scraping format */
+function transformBugs() {
+	window.bugs = Object.fromEntries(window.bugs.map((x) => [x.id, x]));
 }
 
 scrape();
