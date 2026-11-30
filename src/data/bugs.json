@@ -1131,7 +1131,12 @@
 	},
 	{
 		"title": "Textures for stone bricks when using sculpting don't line up",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1495172450466398509",
 		"id": "869cyuedv",
 		"description": "I was sculpting some stone bricks and then noticed the textures don't line up.\n",
@@ -1716,7 +1721,7 @@
 		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1400463065434030091",
 		"id": "869a00dqe",
-		"description": " \nI left my world in 3rd person, then when I re-entered my world I was in 1st person. \n\n\n\n\n\n\n",
+		"description": "I left my world in 3rd person, then when I re-entered my world I was in 1st person. \n\n\n\n\n\n\n",
 		"dateTime": "2025-07-31T13:00:14.145Z",
 		"replies": [
 			{
@@ -2284,7 +2289,12 @@
 	},
 	{
 		"title": "Placing blocks has a visual delay sometimes when placing a long line at once",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1415364736421204182",
 		"id": "869aef5fb",
 		"description": "i was placing blocks in creative, in a line, and they just got delayed when placing. The blocks all still ended up correctly placed, but it meant i couldn't see that they were being placed. \n\n\nThis could potentially be a performance related thing?\n\n\n\n\n\n\n",
@@ -3024,7 +3034,12 @@
 	},
 	{
 		"title": "Phantom Aurberry Bush",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1368250324191543318",
 		"id": "8698y3tr9",
 		"description": "I was placing a bunch of the bushes, when suddenly they would stop rendering until others were placed or removed. And when a group came back, another vanished.\n\n\n\n\n",
@@ -3130,7 +3145,12 @@
 	},
 	{
 		"title": "Tunneller Scouts Don't Attack Players On Ice",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1372354307256488007",
 		"id": "86992dngt",
 		"description": "This might not actually be an issue, it could be an intended feature but it seems quite strange and I feel like it could be unintentional.\n\nI was messing around with my current favourite creature and noticed that they don't seem to attack players who are standing on (or at least have their hitbox over) ice. It also may be if the path from the creature to the player goes over ice, I haven't checked yet.\n\nWhenever the player is on ice, the Tunneller Scout will ALWAYS burrow into the ground even if standing just a short distance away and never attacks. Sometimes it won't even go anywhere, it will just dive underground and then pop back up in the same place.\n\nI thought maybe they just can't roll around on the ice due to it being slippery but then I saw them doing exactly that, just not towards the player. They always just burrow away!\n\nIt doesn't matter whether the Tunneller Scout is on ice itself or not, it always burrows when at all interested in the player. As soon as the player steps off the ice it can suddenly attack again, but something about standing on the ice means they won't attack even though they can still do everything naturally by themselves when the player isn't involved.\n\nI tried standing on a single block in the middle of the ice but I think the hitbox is too big for that. I haven't been able to try on a larger area surrounded by ice yet.\n\n\n\n\n",
@@ -3720,7 +3740,12 @@
 	},
 	{
 		"title": "Select tool not working properly",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "👍",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1382861388950798346",
 		"id": "8699dvgcm",
 		"description": "Started to play the tutorial and noticed pressing and holding b would not bring up the select tool. Was live streaming so everything's documented. When I would rotate the ls while holding b the select menu would flicker and dissapear.\n\n\nhttps://www.youtube.com/live/5YM_bhIVVnc?si=C2humhLVHjrBdx8U\n\n\nPlease watch there are also movement bugs running etc.\n\n\n\n\n",
@@ -3833,7 +3858,12 @@
 				},
 				"text": "That's really useful info both of you thank you. We'll still be looking into this and will hopefully be able to reproduce it now that the cause has been narrowed down.",
 				"dateTime": "2025-06-16T07:48:02.927Z",
-				"reactions": []
+				"reactions": [
+					{
+						"emoji": "❤️",
+						"count": 2
+					}
+				]
 			},
 			{
 				"url": "https://discord.com/channels/1212769882001776650/1382861388950798346/1410548523627315243",
@@ -4551,7 +4581,12 @@
 	},
 	{
 		"title": "Plants regenerating",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1377319386120978512",
 		"id": "86997mv5e",
 		"description": "Updating a world from the last build to the current one causes plants to regenerate, sometimes floating where players have previously destroyed elements.\n\n\n\n\n",
@@ -4788,7 +4823,12 @@
 	},
 	{
 		"title": "When going up stairs at some angles the game's camera stutters",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367191469860982814",
 		"id": "8698x8mtq",
 		"description": "When going up multiple steps in a straight or 90° angle the games camera seems to freaks out slightly. When in the other perspective it looks like the character is being teleported up those steps\n\n\n\n\n",
@@ -5163,7 +5203,12 @@
 	},
 	{
 		"title": "Can duplicate items while crafting at high enough speed",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1378635186740396093",
 		"id": "86998myed",
 		"description": "I decided to craft/cook all my raw meat at once at 10 at a time and was able to get an additional 10 cooked meat\n\n\n\n\n",
@@ -5183,7 +5228,7 @@
 				"attachments": [
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378635186740396093/1378639938425327737/acbcef24-45ed-4f9d-9c91-22aefd708b44.mov?ex=6b0dd1bf&is=6b0c803f&hm=d920fc0f8331b0e1d78d355b05356f1f266be19b0dc232c604749ee7a197f310&"
+						"href": "https://cdn.discordapp.com/attachments/1378635186740396093/1378639938425327737/acbcef24-45ed-4f9d-9c91-22aefd708b44.mov?ex=6b0e7a7f&is=6b0d28ff&hm=7f19e26b2301ed41d2a5a301aa57fd2b04c311ce21fec8c0975b314c0b2b2732&"
 					}
 				]
 			},
@@ -5383,7 +5428,12 @@
 	},
 	{
 		"title": "Respawning with very short render distance",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1383785694723444886",
 		"id": "8699ebzm8",
 		"description": "If you go far away from your spawn point, leave the world and rejoin and die, when respawning you will have a very short render distance temporarily.\n\n\n\n\n",
@@ -5659,7 +5709,12 @@
 	},
 	{
 		"title": "Glitching Collisions And Falling Through The Map",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1370472478354313378",
 		"id": "86990kenm",
 		"description": "Happened in two separate locations. It seems to be due to the complex shapes in the natural caves.\n\nIt looks like diagonal walls combined with sloping floors causes the collisions to mess up and push the hitbox into the walls/floor which can result in either falling through the world into a cave below you, or if there are no caves present then you will just fall right into the void and die. This is incredibly concerning when you lose your items in Survival mode.\n\nThis has happened both from trying to find an issue and also just whilst walking around exploring and stumbling into it.\n\nThe clips provided show that it can be very easy to do over and over again and it can be done very easily by accident when just exploring around (one of the clips even shows that).\n\nI think whilst this issue of course will need to be fixed separately, it would also be useful to make it so dying by falling through the map doesn't cause you to lose your items as players who do this by accident are likely upset by losing their items, and players who wish to do this intentionally are most likely perfectly fine with the idea of keeping their inventory from it. Though I do see how this could be used as an exploit on multiplayer worlds in future.\n\n\n\n\n",
@@ -5680,27 +5735,27 @@
 				"attachments": [
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821300964294778/Clip6.mp4?ex=6b0db852&is=6b0c66d2&hm=ecb6dabec288d50573d4d943de081d4a09c8c9b23c025b015bd47e16f824384d&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821300964294778/Clip6.mp4?ex=6b0e6112&is=6b0d0f92&hm=02a07f3108bdbb0692275a5738892ace5ca4da27278d53fa4afea0aeaecaa1bd&"
 					},
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821301870006425/Clip1.mp4?ex=6b0db852&is=6b0c66d2&hm=4ba5dc31a9d181e04db1847e1d3054b754645bf50b7bb4720345499cdd4aa34d&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821301870006425/Clip1.mp4?ex=6b0e6112&is=6b0d0f92&hm=f04cd4ce73594fdfa0bc02bad07e240b876798f5765e227bd58326ad8262afdf&"
 					},
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821303207985212/Clip2.mp4?ex=6b0db853&is=6b0c66d3&hm=855e35af19576f9f29c5490bb114edc9ad590ebcde2784ad8f321bf90c0932ca&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821303207985212/Clip2.mp4?ex=6b0e6113&is=6b0d0f93&hm=74f78353c2bde2bb1c438b7f2f303d38193ef85a39dd31e7761ee6b8b2514766&"
 					},
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821304738910268/Clip3.mp4?ex=6b0db853&is=6b0c66d3&hm=6965c5f941d9cdf8eb86c87ab8603d8ca63b89e90a630af377e0b2c67b997457&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821304738910268/Clip3.mp4?ex=6b0e6113&is=6b0d0f93&hm=b92591f846e2912ac37c06e02de0f0f9a15caae00e1929a5a95ad9796cea6ae3&"
 					},
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821305732956282/Clip4.mp4?ex=6b0db853&is=6b0c66d3&hm=826a3f00fe2ba616b7eb27aa565f114c8382cd8e1c410ec08c13c73188970582&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821305732956282/Clip4.mp4?ex=6b0e6113&is=6b0d0f93&hm=d538b1f62262bde43ead03a25d62a7a65f6a45cc852aa3c61cb63127f4ac845f&"
 					},
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821306907623595/Clip5.mp4?ex=6b0db854&is=6b0c66d4&hm=509150ba65240d2d0fad0ceb63887bca0e370ddaf4447ca0009fed8c48a948f2&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821306907623595/Clip5.mp4?ex=6b0e6114&is=6b0d0f94&hm=2bbcf008056b99611b6b34d69974bd5cb5499e446605e50baf06d4f44266e69d&"
 					}
 				]
 			},
@@ -5831,11 +5886,11 @@
 				"attachments": [
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372661969487794206/713303a2-894c-4d9d-9846-fd1152c9ca63.mov?ex=6b0dd314&is=6b0c8194&hm=fdc7ad55eee2bf698b176ef26c44566504ea23fdccddeab15f2d7d47fda7aad6&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372661969487794206/713303a2-894c-4d9d-9846-fd1152c9ca63.mov?ex=6b0e7bd4&is=6b0d2a54&hm=175c022638f596347f146b4ac838efc4bfe6abce66463febf1164b22744b28a5&"
 					},
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372661970339233862/50d9ea8e-0a1f-497d-9394-4e38beb7b93b.mov?ex=6b0dd314&is=6b0c8194&hm=8f587b180d68914c92bf155b001925f86c7e8d6fec9c16367f3e0a50939df6e4&"
+						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372661970339233862/50d9ea8e-0a1f-497d-9394-4e38beb7b93b.mov?ex=6b0e7bd4&is=6b0d2a54&hm=0bb5bdfbb6f90fb18e765489119555b9b85e273085ece1c5f3250a44570e0383&"
 					}
 				]
 			},
@@ -6068,7 +6123,12 @@
 	},
 	{
 		"title": "Animation Completely Messed Up",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1372349799420006542",
 		"id": "86992dkdy",
 		"description": "I'm not actually sure if anything triggered this to happen or if the game just completely went mad. The only thing I did before going into third person and seeing this was mess around and die in the void but I don't think that caused it.\n\nIt seems to be affecting every animation except idle flying.\n\nI thought it was just everything being inverted (so forwards becomes backwards etc) but then it seems like the animations could be different to what they were earlier.\n\n\n\n\n",
@@ -6232,7 +6292,7 @@
 		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367570871585079420",
 		"id": "8698xj03q",
-		"description": " \nIf you rapidly place blocks you notice that the sound stops when going past the 4096 border. Its also noticable when gliding but the sound replays after a bit.\n\n\n\n\n",
+		"description": "If you rapidly place blocks you notice that the sound stops when going past the 4096 border. Its also noticable when gliding but the sound replays after a bit.\n\n\n\n\n",
 		"dateTime": "2025-05-01T18:38:24.024Z",
 		"replies": [
 			{
@@ -6240,10 +6300,8 @@
 				"id": "1367571502291091568",
 				"user": {
 					"displayName": "Ashlynn The Fox🏳️‍⚧️",
-					"topRole": {
-						"name": " [MC], Server Tag: MCMC",
-						"colour": ""
-					}
+					"colour": "",
+					"specialRole": " [MC], Server Tag: MCMC"
 				},
 				"text": "I have had a very similar experience when building along the 0/4096 axis! I just keep forgetting to record it happening!",
 				"dateTime": "2025-05-01T18:40:54.396Z",
@@ -6253,7 +6311,8 @@
 				"url": "https://discord.com/channels/1212769882001776650/1367570871585079420/1367784275906265138",
 				"id": "1367784275906265138",
 				"user": {
-					"displayName": "Deleted User"
+					"displayName": "Deleted User",
+					"colour": ""
 				},
 				"text": "Thanks for your bug report! 4J will be looking into the issue.",
 				"dateTime": "2025-05-02T08:46:23.579Z",
@@ -6644,7 +6703,7 @@
 		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1377612240001171477",
 		"id": "86997w58y",
-		"description": " \nI was building something in my creative world, went into survival mode to do something and then went back into creative. After some time, I realised the game has re-enabled the daylight cycle toggle without me touching it.\n\n\n\n\n",
+		"description": "I was building something in my creative world, went into survival mode to do something and then went back into creative. After some time, I realised the game has re-enabled the daylight cycle toggle without me touching it.\n\n\n\n\n",
 		"dateTime": "2025-05-29T11:39:12.814Z",
 		"replies": [
 			{
@@ -6675,7 +6734,12 @@
 	},
 	{
 		"title": "Z-fighting between carved glass and carved elements",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1373168918981644360",
 		"id": "86993bhvm",
 		"description": "Carved glass with a partially removed flat face touching a partially removed flat face of another element causes texture fighting, also known as z-fighting, stitching, or plane fighting.\n\nThe section where two differently shaped non-square faces overlap will have the z-fighting. The fighting itself occurs between the partially transparent far side of the glass and the texture of the element behind it. This causes the visible texture to alternate between slightly muted and heavily muted by the glass. Slightly muted is the current expected result for a full element touching a full glass element (the front of the glass causes it to be slightly muted). Heavily muted is the current result when air separates the element from the glass. Heavily muted is seen despite there being no air between the elements.\n\nWhen texture fighting occurs, the texture shifts rapidly as a player changes their position or camera angle. It occurs in triangles that are characteristic of the polygon meshes of the both elements, as well as jagged stripes and patches that seem like rounding errors. The heavily muted texture tends to dominate.\n\nZ-fighting occurs only when the two shapes of carving are not both square in nature. Particularly, if only stairs and/or slabs are used, there will be no z-fighting, and the slightly muted texture is correctly seen. This may be due to the precision of the mesh's coordinates for square-based carvings.\n\nZ-fighting occurs in all 6 directions (NWSE Up Down), at seemingly all possible coordinates. Z-fighting appears less random and less jagged the closer the player character gets to the elements.\n\n\n\n\n",
@@ -7001,7 +7065,12 @@
 	},
 	{
 		"title": "Hitting Mobs Through Blocks",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367269078825439362",
 		"id": "8698xaegj",
 		"description": "Consistent bug.\n\n\n\n\n",
@@ -7398,7 +7467,12 @@
 	},
 	{
 		"title": "Flying through blocks",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 2
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367958164955205652",
 		"id": "8698y0t8z",
 		"description": "Flying into a corner that has a slope.\nIt deals with how fast you are going as you have to be moving fast for it to glitch you through the wall.\nI got to do it multiple times but the video I attached had me go into a cave below.\n\n\n\n\n",
@@ -7471,7 +7545,12 @@
 	},
 	{
 		"title": "unintentional horizontal movements while building vertically underwater",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367580303656353882",
 		"id": "8698xj3z8",
 		"description": "While quickly building vertically underwater from the water floor to the surface, the player keeps moving\n\n\n\n\n",
@@ -7491,7 +7570,7 @@
 				"attachments": [
 					{
 						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367580303656353882/1367580691642060920/Unknown-2025_05_01-19_03_51.mp4?ex=6b0dcbc5&is=6b0c7a45&hm=9f90c1f0b4bf9ed325127e6674651745ac505c16734eef8bd491840d9e732c0b&"
+						"href": "https://cdn.discordapp.com/attachments/1367580303656353882/1367580691642060920/Unknown-2025_05_01-19_03_51.mp4?ex=6b0e7485&is=6b0d2305&hm=e6ebefb9896787cf3f808d14221cfa781ff491e48bc9d37bfa03fb8adbeb2e65&"
 					}
 				]
 			},
@@ -7677,7 +7756,12 @@
 	},
 	{
 		"title": "When rapid placing you can place blocks inside mobs",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367838875753386106",
 		"id": "8698xwugc",
 		"description": "Place a block away from a mob and continue holding place while moving. You can now place blocks inside the mob\n\n\n\n\n",
@@ -7924,7 +8008,12 @@
 	},
 	{
 		"title": "Lighting",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1368661139730333787",
 		"id": "8698y9t9d",
 		"description": "Lighting at nighttime is discolouring blocks I assume more than planned. Sand goes green. Bricks go black\n\n\n\n\n",
@@ -7964,7 +8053,12 @@
 				},
 				"text": "Will try to get some shots soon",
 				"dateTime": "2025-05-06T15:21:44.349Z",
-				"reactions": []
+				"reactions": [
+					{
+						"emoji": "🫶",
+						"count": 1
+					}
+				]
 			},
 			{
 				"url": "https://discord.com/channels/1212769882001776650/1368661139730333787/1370484820165005422",
@@ -8010,19 +8104,19 @@
 				"attachments": [
 					{
 						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846312769130627/b5c9839d-624b-44dd-a1a9-1875e7ab11b6.png?ex=6b0dcf9e&is=6b0c7e1e&hm=eb7f2618f44bb7a49d86c519abb8f79483549f005fb43ba631659b448c7ca06d&"
+						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846312769130627/b5c9839d-624b-44dd-a1a9-1875e7ab11b6.png?ex=6b0e785e&is=6b0d26de&hm=c757a3e419cef540ff65eb63c17bdd896347cc72d4ce0bedd5dac5e19c52f416&"
 					},
 					{
 						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846313331294359/e6414993-a911-4ad5-823f-161427f90e51.png?ex=6b0dcf9e&is=6b0c7e1e&hm=c0c49d4a6cc7c16c9d0fd7325f2f2720fbc3986db35c13fa51c2e9476bd76ac9&"
+						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846313331294359/e6414993-a911-4ad5-823f-161427f90e51.png?ex=6b0e785e&is=6b0d26de&hm=f3d161ed3c6662326bc6d9ca5e5ac66a95ce152ef55c41a08401fa2bfae41d7a&"
 					},
 					{
 						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846313859518464/2f568fb0-9589-493a-bd19-7fa6b446ae42.png?ex=6b0dcf9e&is=6b0c7e1e&hm=94b7aca85b3f0a7feaac44d0d68e9dbcc80914e762708b07f9ca6a8bc6829596&"
+						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846313859518464/2f568fb0-9589-493a-bd19-7fa6b446ae42.png?ex=6b0e785e&is=6b0d26de&hm=5305286a13ccbaf1138efe43fb9c7281848c683c0bfe6cb208ca20f7d6704c51&"
 					},
 					{
 						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846314518020216/e6414993-a911-4ad5-823f-161427f90e51.png?ex=6b0dcf9e&is=6b0c7e1e&hm=7e86459154dd4460b3e22dd3ce5eaad08f3b347db82520a94033cb347b121322&"
+						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846314518020216/e6414993-a911-4ad5-823f-161427f90e51.png?ex=6b0e785e&is=6b0d26de&hm=d46f52a3687b76368b827bc115ef60319e9525b4b2486211eaae802e86d119bd&"
 					}
 				]
 			},
@@ -8585,7 +8679,7 @@
 		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1371317298094145536",
 		"id": "86990wack",
-		"description": " \nWhen looking down, I cannot place flowers nor torchers on the block I am standing on. Since you can just walk right through them, I believe normally you should be able to place it directly under you without jumping or being in the air.\n\n\n\n\n",
+		"description": "When looking down, I cannot place flowers nor torchers on the block I am standing on. Since you can just walk right through them, I believe normally you should be able to place it directly under you without jumping or being in the air.\n\n\n\n\n",
 		"dateTime": "2025-05-12T02:45:21.709Z",
 		"replies": [
 			{
@@ -8682,7 +8776,12 @@
 	},
 	{
 		"title": "Light can pass through certain sculpted elements",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1369180488656486473",
 		"id": "8698yvdga",
 		"description": "If a stair and ramp element are placed by each other on opposite sides of the block, there is no visible gap between the elements. however light can still pass through them. The same can occur with the concave and convex sloped elements.\n\n\n\n\n",
@@ -8726,7 +8825,12 @@
 	},
 	{
 		"title": "Flowing water occasionally replaces newly placed blocks",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 3
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1369178260021313667",
 		"id": "8698yvcxw",
 		"description": "I was working on building a dock off an island into some water. Occasionally when I would break a block and replace it with another one, the newly placed block would disappear after a few seconds. I assume this is due to the water wanting to flow into that space, but not realizing that there is already a solid block there. \n\n\n\n\n",
@@ -8831,7 +8935,12 @@
 	},
 	{
 		"title": "Kibi sometimes gets stuck with eating animation",
-		"reactions": [],
+		"reactions": [
+			{
+				"emoji": "⬆️",
+				"count": 1
+			}
+		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1367434245643046942",
 		"id": "8698xd3wm",
 		"description": "Mostly this happens randomly and  it happen near of places where Kibi cannot go somewhere! When it is gets stuck it is only sit down and eat (and can be in there like multiple minutes (not take time but i seen it not moved there even he/she has way go what i make him)\n\n\n\n\n",

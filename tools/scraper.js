@@ -1,6 +1,6 @@
 const selectors = {
 	threadTitle: 'div[class*="chat"] > section[class*="chatContent"][aria-label]',
-	reactions: '.container:has(div[class*="reactButtons"]) div[id^="message-reactions"] div[class*="reactionInner"][role="button"]',
+	reactions: ':has(div[class*="reactButtons"]) div[id^="message-reactions"] div[class*="reactionInner"][role="button"]',
 	msg: 'div[class*="chat"] [data-list-id="chat-messages"] li[id^="chat-messages-"]',
 	msg_text: 'div[class*="contents"] > div[id^="message-content"]',
 	msg_reply: 'div[id^="message-reply-context"] div[id^="message-content"]',
