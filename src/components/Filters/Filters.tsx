@@ -49,14 +49,14 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 			const matchesDateRange = !dateRange || (new Date(bug.dateTime) >= dateRange.min && (!dateRange.max || new Date(bug.dateTime) <= dateRange.max));
 			const matchesStatus = (() => {
 				const isTriaged = isBugTriaged(bug);
-				const createdWithinLastMonth = new Date(bug.dateTime) >= new Date(Date.now() - 30 * oneDay);
+				const isForLatestVer = new Date(bug.dateTime) >= VersionsInfo.at(-1)!.date;
 				switch (status) {
 					case "triaged":
 						return isTriaged;
 					case "pending":
-						return !isTriaged && createdWithinLastMonth;
+						return !isTriaged && isForLatestVer;
 					case "stale":
-						return !isTriaged && !createdWithinLastMonth;
+						return !isTriaged && !isForLatestVer;
 					default:
 						return true;
 				}
@@ -101,8 +101,8 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 					defaultValue={queryFilters.status ?? ""}
 				>
 					<option></option>
-					<option value="pending">Pending</option>
 					<option value="triaged">Triaged</option>
+					<option value="pending">Pending</option>
 					<option value="stale">Stale</option>
 				</select>
 			</label>
