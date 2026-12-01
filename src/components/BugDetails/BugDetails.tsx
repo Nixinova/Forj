@@ -58,16 +58,8 @@ export function BugDetails({ bug }: { bug: Bug }) {
 						<p className={s.bugReplyText}>{reply.text}</p>
 						<span className={s.bugReplyAttachments}>
 							{reply.attachments?.map((attachment, i) => (
-								<a key={i} href={attachment.href} className={s.bugReplyAttachment}>
-									{attachment.type === "image" ? (
-										<img src={attachment.href} style={{ width: 360 }} />
-									) : attachment.type === "video" ? (
-										<video style={{ width: 360 }}>
-											<source src={attachment.href} />
-										</video>
-									) : (
-										"unknown"
-									)}
+								<a key={i} className={s.bugReplyAttachment} title="Go to original message to view attachment">
+									{{ image: "🖼️", video: "🎞️" }[attachment.type]}
 								</a>
 							))}
 						</span>

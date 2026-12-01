@@ -67,10 +67,8 @@ function scrape() {
 				dateTime: msgTime,
 				reactions: msgReactions,
 				attachments: msgAttachments.length
-					? // elem is either an <a href> or a <source src>
-						[...msgAttachments].map((elem) => ({
+					? [...msgAttachments].map((elem) => ({
 							type: elem.getAttribute("data-role") === "img" ? "image" : elem.tagName === "SOURCE" ? "video" : null,
-							href: elem.href ?? elem.src,
 						}))
 					: undefined,
 			});

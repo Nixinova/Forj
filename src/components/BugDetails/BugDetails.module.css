@@ -93,29 +93,11 @@
 
 .bugReplyAttachment {
 	margin-inline: 0.1rem;
+	background-color: #c3ceec;
+	border-radius: 0.25rem;
 	padding: 0.1rem 0.25rem;
-	font-size: 2rem;
-	position: relative;
-	display: inline-block;
-
-	&:hover {
-		opacity: 0.9;
-	}
-
-	video {
-		display: block;
-		width: 360px;
-	}
-
-	&:has(video)::after {
-		content: "▶︎⤓";
-		position: absolute;
-		top: 50%;
-		left: 50%;
-		transform: translate(-50%, -50%);
-		color: white;
-		pointer-events: none;
-	}
+	text-decoration: none;
+	cursor: default;
 }
 
 .bugReplyDateTime {

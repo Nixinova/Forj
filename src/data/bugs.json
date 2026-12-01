@@ -187,8 +187,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1559219208913424404/1559219645762764980/20261012_160139.mp4?ex=6b0e38b4&is=6b0ce734&hm=8c0c5b163619586299a8a4ebe5a5e04af1c54dde332572788f2ca517a91a0369&"
+						"type": "video"
 					}
 				]
 			},
@@ -341,16 +340,13 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1547270112925585418/1547270386272571532/image.png?ex=6b0e4196&is=6b0cf016&hm=0c27156be7a24760459ddac2156810a5033305f67569ef834bd5f95019e65632&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1547270112925585418/1547270386775760972/image.png?ex=6b0e4197&is=6b0cf017&hm=406dcac8cf585c51ff2962bb490c17d4e7d678d54e48d158ab8797e399b6786d&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1547270112925585418/1547270387182739537/image.png?ex=6b0e4197&is=6b0cf017&hm=14f31e0f1545df33116b0e83a9030477795119c0830e603c6822b0eb7387cec6&"
+						"type": "image"
 					}
 				]
 			},
@@ -570,12 +566,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1532047416189128915/1532047610804703446/eb6127a7-548b-4709-997c-4ff259edcb18.png?ex=6b0e3f46&is=6b0cedc6&hm=eb0acbc048ae547e3405c2096267bba082560d2084ba90022094ba6666cb9694&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1532047416189128915/1532047611559936080/0719d434-0fa2-43d9-9522-d91fe1f797b5.png?ex=6b0e3f46&is=6b0cedc6&hm=0447207d1396fcbadb329ab81e955dc61b2ce6c71ad2d78a7eecb2c2db833015&"
+						"type": "image"
 					}
 				]
 			},
@@ -732,8 +726,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1532069545005678622/1532069898824450105/a9041405-e382-49ed-afeb-7b09e25fcb63.mp4?ex=6b0e5408&is=6b0d0288&hm=dcef54801092fc7b0a94ae4445da2abafca894c70e9674c76369a38d6917d379&"
+						"type": "video"
 					}
 				]
 			},
@@ -779,8 +772,7 @@
 				],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1532069545005678622/1532070451164221521/6af1684e-9d1c-46e0-8af9-351e9696d704.png?ex=6b0e548c&is=6b0d030c&hm=991c7ce163f9a70ee28ca7e2e0e6d1a75d561aae5d00a758f9de5a3940d7b9e7&"
+						"type": "image"
 					}
 				]
 			},
@@ -994,8 +986,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1506268039660961863/1506283439438041098/2026-05-19_14-11-07.mp4?ex=6b0e1f05&is=6b0ccd85&hm=d08f55aacf44fe9b4d26a785ee865439e715be45f6ce57d95d3a1e249f09007b&"
+						"type": "video"
 					}
 				]
 			}
@@ -1155,8 +1146,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1495172450466398509/1495172546717421789/Screenshot_2026-04-18_23-15-55.png?ex=6b0de8f2&is=6b0c9772&hm=0e76a6d1a0d21bbeed4a2f529ab70ae053b8a4347fc552c50cc68a473ae057f5&"
+						"type": "image"
 					}
 				]
 			}
@@ -1288,8 +1278,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1446589849531318520/1446592818167677120/6abdcdbc-19ee-454f-8f9d-c9fd6839df67.mov?ex=6b0dd68c&is=6b0c850c&hm=1d516b2d1894f63b13534e588105553604dc3086335f28ee79ed02f08d1fe289&"
+						"type": "video"
 					}
 				]
 			},
@@ -1352,8 +1341,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1446592336837607618/1446592712580005991/e901bacf-cf3c-40bd-b9b1-e13146c4ec20.mov?ex=6b0dd673&is=6b0c84f3&hm=07e2b914dd3b592b6c8dc1df56d953298f06e1661be919457ced74a40573344c&"
+						"type": "video"
 					}
 				]
 			},
@@ -1428,8 +1416,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1376975845935022222/1376975922015637635/f53e8b1c-a1d1-4001-9169-08da950adb4b2.mp4?ex=6b0e5b82&is=6b0d0a02&hm=08cfdd090e23c06b12f815c5751aeb40663339b023fb0438cabcf7589a1568ab&"
+						"type": "video"
 					}
 				]
 			},
@@ -1480,12 +1467,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1446590505340243998/1446592425316454430/9435cbbc-3b5a-4844-bb45-06f9faca0a25.mov?ex=6b0dd62e&is=6b0c84ae&hm=7ca9a494371632d37c04e9dac1ee494efeb472d8246a7c1346c2579dfb6b81fa&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1446590505340243998/1446592427292102770/99a586af-435f-4011-b9fb-74b8419af455.mov?ex=6b0dd62f&is=6b0c84af&hm=903ef42ca8dd845393dc736121034e5ecd4f91942c73259a510c1cfac43bdd95&"
+						"type": "video"
 					}
 				]
 			},
@@ -1514,8 +1499,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1446590505340243998/1446593164621123706/30f50027-dc18-49f2-adf3-4407be276459.mov?ex=6b0dd6de&is=6b0c855e&hm=aef66132d331789bdc9f551f93dcb479a51f685bdec9a85507138fd5c5f1b050&"
+						"type": "video"
 					}
 				]
 			},
@@ -1587,8 +1571,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1402465196273828011/1402468847923232808/demo_clip.mp4?ex=6b0e27e5&is=6b0cd665&hm=3372e090f8048bcc5c28721f6d47ea83c54b21a149c7579947af652586047e17&"
+						"type": "video"
 					}
 				]
 			},
@@ -1639,8 +1622,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1414624072200880308/1414624177809264681/72d5a2e9-bea5-4081-8ba1-66be504d0c3e.mp4?ex=6b0e362e&is=6b0ce4ae&hm=33250057a6f959cb819b110e89dff2b076a7555c05b11d42749eb5c92cad1f32&"
+						"type": "video"
 					}
 				]
 			},
@@ -1849,8 +1831,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367237582747861012/1367237843709198418/e0bc7b19-b910-4e50-8cd4-de5aa46c64b62.mp4?ex=6b0dddf7&is=6b0c8c77&hm=08f69e6bc132cee25d4fae3fdd3203dc6b66ff579c259691e372fa7aad7c9b40&"
+						"type": "video"
 					}
 				]
 			},
@@ -1901,8 +1882,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1425275654437470278/1425275741695905823/0b2e38dd-39fe-463c-8741-d787ac580db0.mp4?ex=6b0e11f9&is=6b0cc079&hm=93229d526b2afeb28359f13fb4598f72ab91d529caa7694baf1d10652fc61763&"
+						"type": "video"
 					}
 				]
 			},
@@ -1965,8 +1945,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1431243779129737390/1431244829064691763/067cdb1d-2376-4bd4-b051-705b6b962601.mp4?ex=6b0e085e&is=6b0cb6de&hm=2d0695302e78fd654a0974c9f72696e85f6910a80137191fb88983f5ba1a08f7&"
+						"type": "video"
 					}
 				]
 			},
@@ -1983,8 +1962,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1431243779129737390/1431245004445319260/35d1b58f-da00-4d4d-827c-104dd62f91f6.mp4?ex=6b0e0888&is=6b0cb708&hm=08e18a61a736a354b6c35381489c2917283f2f7634aacfee873b8852449a083f&"
+						"type": "video"
 					}
 				]
 			},
@@ -2158,8 +2136,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1415849292932841488/1415849389376802867/a41bbf7d-9b61-407f-9864-78c06175476c.mp4?ex=6b0e0dff&is=6b0cbc7f&hm=246d8a79d16e161827b73bb0126a2e617f93bc66299108e218cec65ee81ab103&"
+						"type": "video"
 					}
 				]
 			},
@@ -2268,8 +2245,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1429666084604350655/1429666257531048026/f47219ee-ef10-4a3f-95f8-8fff065d14bc.mov?ex=6b0e38f5&is=6b0ce775&hm=ac8459593c7ce37a9dbff32ffefd27dfb12e4ff48b6cc76c19836f72fe109257&"
+						"type": "video"
 					}
 				]
 			},
@@ -2313,8 +2289,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1415364736421204182/1415377332604108871/Unknown-2025_09_10-12_47_02.mp4?ex=6b0e509c&is=6b0cff1c&hm=1586f8bc6ee2af67eba7104c8f72db222fa16dd7053919a03ccb34b30d83edec&"
+						"type": "video"
 					}
 				]
 			},
@@ -2368,8 +2343,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1415364736421204182/1416062728811974747/content.png?ex=6b0e2bef&is=6b0cda6f&hm=d87fb107fa701df11f8327b211f263044e793bc1b9eba0868350043ae5ecccd5&"
+						"type": "image"
 					}
 				]
 			},
@@ -2465,8 +2439,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1410287269499375747/1410287434398171136/15de453b-4547-4033-ae3a-92ce2fafad21.mov?ex=6b0e4146&is=6b0cefc6&hm=07e81943969a56782ff359eb7b587aef6e9734e5abf5a86c98ba217692e71e43&"
+						"type": "video"
 					}
 				]
 			},
@@ -2748,16 +2721,13 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1422065960239759412/1422066130469654569/99a0a578-6102-4ae0-9cfc-26d11dee2f5e.png?ex=6b0e424a&is=6b0cf0ca&hm=785d0a46298011b66945375913aaa3cc9574536780fa2ce21c4d4de607d51e07&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1422065960239759412/1422066130759057488/8071e06a-e1f4-4c52-a1b2-dff625f7668c.png?ex=6b0e424a&is=6b0cf0ca&hm=7d484a275c00cf7a2dbd1c782039a15a7d33f1b2ddb9207bad11ff18d7a49837&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1422065960239759412/1422066131090276382/b12dc127-46fb-46f1-9243-398d624d0f00.png?ex=6b0e424a&is=6b0cf0ca&hm=b0642f54f39d710259f03fd14c00afd2ea6732ab6aa3399ae98a4d7972cbd7de&"
+						"type": "image"
 					}
 				]
 			},
@@ -2822,8 +2792,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1415829352079294544/1415831132884307968/CampfireBug.mp4?ex=6b0dfcfe&is=6b0cab7e&hm=62777f1e94412607f14c585b3833a7494974b4a8cb1ca12fb0c45d3cc5678f09&"
+						"type": "video"
 					}
 				]
 			},
@@ -3001,8 +2970,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1389005205932085389/1389005352389050448/6f5655de-645a-4621-b70c-92f57e1a4bd9.mov?ex=6b0df48a&is=6b0ca30a&hm=2af5a65d7d74421083b6d5995ec6a8cd28d820e12a9053538ac734e109c09cdf&"
+						"type": "video"
 					}
 				]
 			},
@@ -3058,8 +3026,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1368250324191543318/1368250527472947270/0c9073df-a4e9-4e0c-9554-c61f15591e9b.mp4?ex=6b0e415a&is=6b0cefda&hm=72f3145db7152ffe8dd478809f37e7342bcea54850637cd06f4943d5575e492b&"
+						"type": "video"
 					}
 				]
 			},
@@ -3076,8 +3043,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1368250324191543318/1368250623082107031/dd6e3262-2c69-48f3-9db2-a521d08d7ae9.mp4?ex=6b0e4171&is=6b0ceff1&hm=690f4cece9c6acd733c68e3d8a48665dfa4cf363055626125312860bc9d470e7&"
+						"type": "video"
 					}
 				]
 			},
@@ -3170,12 +3136,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372354307256488007/1372354923479695512/Clip2.mp4?ex=6b0e069e&is=6b0cb51e&hm=c207b56204aa3a96131892972588a5ea5faa2f7f0a33ab823054a270a8090419&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372354307256488007/1372354927808221195/Clip1.mp4?ex=6b0e069f&is=6b0cb51f&hm=08987c0db4d0b4126a4e587af62041173d150ab316587e75c4a68376d592b087&"
+						"type": "video"
 					}
 				]
 			},
@@ -3308,16 +3272,13 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367206819595812937/1367207222438002802/fd762c92-b19e-4ed3-91df-1113f748d9c9.mp4?ex=6b0dc173&is=6b0c6ff3&hm=a482dab91787e4146734915a34aa513c2a74d26eaf12e54f504acac1ca273b06&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367206819595812937/1367207223041855590/7c64947d-45e8-4578-8c61-371ec77d0e92.mp4?ex=6b0dc173&is=6b0c6ff3&hm=34cf30588ff4be6cda090697af8e722c17c26554ebba0c3ccd696e05063af55c&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367206819595812937/1367207223624728757/e7f987cd-9c6b-4e57-9b64-ec5f5eb526c4.mp4?ex=6b0dc173&is=6b0c6ff3&hm=029522b719bd2c4a72860b67821c1faaa365fd3678f143f119ad0cf1181587f5&"
+						"type": "video"
 					}
 				]
 			},
@@ -3334,8 +3295,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367206819595812937/1367207522892648598/35f4940b-545a-4662-9458-b16e4e19f835.mp4?ex=6b0dc1ba&is=6b0c703a&hm=97dec8a17ad87d6c49bca903702175c43e6e68d710a47d1026b5f24e8f990835&"
+						"type": "video"
 					}
 				]
 			},
@@ -3391,8 +3351,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378848954271399966/1378856760491905074/27d21766-cb19-4445-91a0-8cf87553f1e92.mp4?ex=6b0df2ed&is=6b0ca16d&hm=a1ff17287cdf6b1cb83826da85b19cf9bc816c9f38053e6f20dc4bac44eccd87&"
+						"type": "video"
 					}
 				]
 			},
@@ -3409,8 +3368,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378848954271399966/1378857383710953482/b5a34358-62be-4f45-84f7-038a9e450e6d2.mp4?ex=6b0df382&is=6b0ca202&hm=bcf261ff953dc640ee97fd183148cd717b1d5f7578720a076d1ad99786252f0f&"
+						"type": "video"
 					}
 				]
 			},
@@ -3566,8 +3524,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367844157023977484/1367844531461951508/d2b3a7b0-2539-4bdd-93c9-d0725c4d0be12.mp4?ex=6b0e18bd&is=6b0cc73d&hm=5eec1f7bd9dafff7e72829dba5c384f17c62762f7b5acf07c4e45b7fbb1a8be4&"
+						"type": "video"
 					}
 				]
 			},
@@ -3618,8 +3575,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1391441349152342138/1391441603528495254/a35febe5-f725-44ff-9bc3-caba5cfe45c7.mp4?ex=6b0e3fba&is=6b0cee3a&hm=fcc1caa45dbee444d0330a2e2f5fe8f35fb253dd927bdd8f143e3414cb971cf5&"
+						"type": "video"
 					}
 				]
 			},
@@ -3649,8 +3605,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1391441349152342138/1391769070994587760/e42e2c00-d65c-43e6-b303-b3839ec10942.mp4?ex=6b0e1f34&is=6b0ccdb4&hm=1bbc84add6cdcb7f56839ec56eba459ad934d067c63ab06abd562153d4fff69f&"
+						"type": "video"
 					}
 				]
 			},
@@ -3667,8 +3622,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1391441349152342138/1391770445736317048/0db975a3-a35a-4d0f-9afa-47843b7ec4e1.png?ex=6b0e207c&is=6b0ccefc&hm=6548865d723404d41d85754946dc7fa449422cc3cc7103ff186b3934ead95cf4&"
+						"type": "image"
 					}
 				]
 			},
@@ -3707,8 +3661,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1388977151004381356/1388977720373022780/25a59988-83a6-4123-8e33-dfd8f4bb42dd.mp4?ex=6b0ddace&is=6b0c894e&hm=b229081bfd59608dc404b311bcdcaae371382687459127518d8d4508d5f95f55&"
+						"type": "video"
 					}
 				]
 			},
@@ -3900,8 +3853,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1377320463990132940/1377320564972326942/d83ad377-639c-4b18-af81-46261fa6b2c02.mp4?ex=6b0e4afc&is=6b0cf97c&hm=3ddd1d42ffce67afd44a206d8157ee8bd7d85c7886e355d5c4d05a52dd1ebc36&"
+						"type": "video"
 					}
 				]
 			},
@@ -3952,8 +3904,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1376975051215208539/1376975125051871343/9c736e6b-688e-4412-ac9e-247016decba32.mp4?ex=6b0e5ac4&is=6b0d0944&hm=f68c842057598879bf23dab2f02b5355bf244ff23d1323bbc0dca656a2e17b84&"
+						"type": "video"
 					}
 				]
 			},
@@ -4016,8 +3967,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1374301486821019699/1374385584318971987/1f1b3fcb-5183-4a58-beb0-9f96db212746.png?ex=6b0e2992&is=6b0cd812&hm=bc4a2521288f34ae62420f310984f10b7ccbb05d4675af6b3afe7cbd418eb855&"
+						"type": "image"
 					}
 				]
 			},
@@ -4199,8 +4149,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1390214161547395072/1390214259346112533/b71afe9d-7b31-4dd0-9836-354c7fe2ffde.mov?ex=6b0dbd2c&is=6b0c6bac&hm=675d24020651356b6853226b83230bac071d85e2c2221e8fe7430853b12ccf8d&"
+						"type": "video"
 					}
 				]
 			},
@@ -4251,8 +4200,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1377366660671082497/1377368012742590514/f679ecc7-1b26-4a0e-b3bc-4947ac0cc4fe.mov?ex=6b0dce6c&is=6b0c7cec&hm=56f7ed0dfcb00512abe44f9d4dd19596b2d204dfba9edb5004c646a797ffc0f8&"
+						"type": "video"
 					}
 				]
 			},
@@ -4360,8 +4308,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1387474237622849558/1387484744874459168/dd0b833b-9a9f-49e9-920e-d3945a5a3ef6.mp4?ex=6b0e5b1d&is=6b0d099d&hm=8214c9c15c0021feba15156e613337d238ae088805e5c893d1874ecbb94d1c1a&"
+						"type": "video"
 					}
 				]
 			},
@@ -4412,8 +4359,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367201065216380958/1367201344141787237/0432ba9d-26d3-4fbc-b819-a1ae86a478d7.mov?ex=6b0dbbf9&is=6b0c6a79&hm=0a78c203c35ce98ccdf505d44fdad439796d9145c26f996ad700832252aa13c4&"
+						"type": "video"
 					}
 				]
 			},
@@ -4464,8 +4410,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1383494030872150079/1383494152410497034/71f71141-207d-44e7-ad24-0762588b1426.mp4?ex=6b0e5716&is=6b0d0596&hm=7acecd9931377de2803d82aec176993b55d524915166dc2ef65829f9133893db&"
+						"type": "video"
 					}
 				]
 			},
@@ -4518,12 +4463,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1383494030872150079/1390726818717372436/campfire_respawn_bug_2.mp4?ex=6b0e4908&is=6b0cf788&hm=a78b12bf970558d53066f342bcf332a13dd6b808120965a8e80ba47a0d5d6809&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1383494030872150079/1390726819698708671/campfire_respawn_bug.mp4?ex=6b0e4908&is=6b0cf788&hm=583a6b994322cedeb868b3c0349cc635f5061de553fcbdc3a3d1a0256576880e&"
+						"type": "video"
 					}
 				]
 			},
@@ -4605,8 +4548,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1377319386120978512/1377319443268505660/e5fd7775-33e3-462a-8551-67821174cdb1.png?ex=6b0e49f0&is=6b0cf870&hm=7637888d462f87ad45927d40d911197e83a2822de93e04f88ab16b7d159f5b13&"
+						"type": "image"
 					}
 				]
 			},
@@ -4678,8 +4620,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1379117086374367364/1379123351817027635/9edfb53c-9928-4318-9e89-d941d04004e6.mp4?ex=6b0e4275&is=6b0cf0f5&hm=28b3a0355974d1f80c092604e9de07965c598c39930b52ad27df188ae4ba1e78&"
+						"type": "video"
 					}
 				]
 			},
@@ -4708,8 +4649,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1379117086374367364/1379130077073375375/e9f5bcfb-088f-4165-a846-dd591a92eada.mp4?ex=6b0e48b9&is=6b0cf739&hm=27db5f87af3b5b341831dfcbe5d63097839564aa4ac48c8f795087b0d0999efe&"
+						"type": "video"
 					}
 				]
 			},
@@ -4738,8 +4678,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1379117086374367364/1379131772746596524/67f6f31b-c016-40f6-b8e3-944b00da2f3a.mp4?ex=6b0e4a4d&is=6b0cf8cd&hm=9ed3618865b7a2064c65aed5fc46e642882ea54436a0b1acc3a202c1709794d4&"
+						"type": "video"
 					}
 				]
 			},
@@ -4790,8 +4729,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1377363639249666208/1377364049406328916/5fb76349-fce1-416c-a90f-15289261852a.mov?ex=6b0dcabb&is=6b0c793b&hm=94d43db3936f7faa95754cae0757dec2b6126ed3ce076eb0c5ba2299886425f9&"
+						"type": "video"
 					}
 				]
 			},
@@ -4847,8 +4785,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367191469860982814/1367191778129870868/3fd42831-bb03-46a4-a888-6343ad4751f8.mp4?ex=6b0e5bd1&is=6b0d0a51&hm=dea9469b2ac10babc95afde8a42c056725ab4c2c3e3fb008a02399c421cd4da0&"
+						"type": "video"
 					}
 				]
 			},
@@ -4940,8 +4877,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1385708321872412733/1385708373781250248/621ad795-2aee-4fe2-9f4b-d94cbf312dc0.mp4?ex=6b0dd37d&is=6b0c81fd&hm=52ba1bdc86b60ad491f6b89a1958f8aeeace57eae243986addc9c0a04c571446&"
+						"type": "video"
 					}
 				]
 			},
@@ -5054,8 +4990,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1383781651703660564/1383800922177802322/83c8b757-eca9-4882-a109-b810604013362.mp4?ex=6b0e2349&is=6b0cd1c9&hm=218e07faf1eb2e86b07ef466780c3a824085694404162bd7d4b20928a573e9dc&"
+						"type": "video"
 					}
 				]
 			},
@@ -5094,8 +5029,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372363623506116719/1372364021344243764/c3fbf3a9-fd09-42ce-8528-04e7996de8d9.mov?ex=6b0e0f17&is=6b0cbd97&hm=a607c9da90cce5a4433eceb9ba6f5f4ae940a4e87a73fd08ce95ff5bc6fbc589&"
+						"type": "video"
 					}
 				]
 			},
@@ -5158,8 +5092,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367850016978239622/1367850492247539762/94400c68-6a8c-4c2f-9af0-6eb86fcf1c5c2.mp4?ex=6b0e1e4a&is=6b0cccca&hm=5fa0d4b1c72703c013ff132bdf4b66d2b5d2d63e8dc74282571dab4def5dc5e3&"
+						"type": "video"
 					}
 				]
 			},
@@ -5227,8 +5160,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378635186740396093/1378639938425327737/acbcef24-45ed-4f9d-9c91-22aefd708b44.mov?ex=6b0e7a7f&is=6b0d28ff&hm=7f19e26b2301ed41d2a5a301aa57fd2b04c311ce21fec8c0975b314c0b2b2732&"
+						"type": "video"
 					}
 				]
 			},
@@ -5281,8 +5213,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378635186740396093/1379194615298654288/ed0d6e8a-8a3f-42ec-b8b8-66aef40b8183.mov?ex=6b0ddc14&is=6b0c8a94&hm=e77971ccd01af3dbf2ead473210aca5518a6dbe4c3a5b597f28b98f7a6a21ba5&"
+						"type": "video"
 					}
 				]
 			},
@@ -5311,8 +5242,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378635186740396093/1379203023149994135/9ad26290-3854-446e-93f4-b334a5bd28c2.mov?ex=6b0de3e9&is=6b0c9269&hm=fe18e192d6666b8c299c40bdfde2194ab99110d5baf764d8635fc0f77909c583&"
+						"type": "video"
 					}
 				]
 			},
@@ -5452,8 +5382,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1383785694723444886/1383801662426320928/d016dfba-df6f-4acc-af53-f8f0949291362.mp4?ex=6b0e23fa&is=6b0cd27a&hm=be15f2dddd5927039d5b920aa31cd9defbad6d5078498b933eea614dace9ae54&"
+						"type": "video"
 					}
 				]
 			},
@@ -5492,8 +5421,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1382389458241847356/1382432442228539422/3741eece-c82a-4efc-9bbe-65581e3417722.mp4?ex=6b0dc60a&is=6b0c748a&hm=5a5559eac4e4ad256a9389222a120d2be355ad8bbde374f853907588001457c0&"
+						"type": "video"
 					}
 				]
 			},
@@ -5577,8 +5505,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1382564854862450699/1382565254646468719/e9d973ed-fdae-4ab3-b131-718b3a0cb442.mp4?ex=6b0e41bb&is=6b0cf03b&hm=561192aa681ded4c4d0a8b65b2a27e7376cd4513455ca55677f4a9d686cee0c1&"
+						"type": "video"
 					}
 				]
 			},
@@ -5595,8 +5522,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1382564854862450699/1382565342353559695/7825da9f-aa35-4b8f-a435-10dbcc957aee.mp4?ex=6b0e41d0&is=6b0cf050&hm=0fff3508be4832c94d6c5dc96868ab8f44a68c4f7c4a0dd06612df75bd319366&"
+						"type": "video"
 					}
 				]
 			},
@@ -5647,8 +5573,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1380639880924762232/1380641764276310116/BugReport_Reforj_Tunneler_spawning_high_in_the_tower.mp4?ex=6b0dd9d7&is=6b0c8857&hm=73c2a47f05a2f31773997d427dc0e701f046d8cb5ab7d3163f85d2185401c6a4&"
+						"type": "video"
 					}
 				]
 			},
@@ -5734,28 +5659,22 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821300964294778/Clip6.mp4?ex=6b0e6112&is=6b0d0f92&hm=02a07f3108bdbb0692275a5738892ace5ca4da27278d53fa4afea0aeaecaa1bd&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821301870006425/Clip1.mp4?ex=6b0e6112&is=6b0d0f92&hm=f04cd4ce73594fdfa0bc02bad07e240b876798f5765e227bd58326ad8262afdf&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821303207985212/Clip2.mp4?ex=6b0e6113&is=6b0d0f93&hm=74f78353c2bde2bb1c438b7f2f303d38193ef85a39dd31e7761ee6b8b2514766&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821304738910268/Clip3.mp4?ex=6b0e6113&is=6b0d0f93&hm=b92591f846e2912ac37c06e02de0f0f9a15caae00e1929a5a95ad9796cea6ae3&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821305732956282/Clip4.mp4?ex=6b0e6113&is=6b0d0f93&hm=d538b1f62262bde43ead03a25d62a7a65f6a45cc852aa3c61cb63127f4ac845f&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1370821306907623595/Clip5.mp4?ex=6b0e6114&is=6b0d0f94&hm=2bbcf008056b99611b6b34d69974bd5cb5499e446605e50baf06d4f44266e69d&"
+						"type": "video"
 					}
 				]
 			},
@@ -5772,8 +5691,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1371961336812273784/image.png?ex=6b0de990&is=6b0c9810&hm=44e8ead45f2bfd3ef654ca77d2bb7f9361770f21a6c8ee8423ec90e713220ebd&"
+						"type": "image"
 					}
 				]
 			},
@@ -5838,8 +5756,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372208963847983264/image.png?ex=6b0e276f&is=6b0cd5ef&hm=dd2a7daa6eac119d252b3e51128a7fe24043ebdc672578dae6a31d58a1c95147&"
+						"type": "image"
 					}
 				]
 			},
@@ -5885,12 +5802,10 @@
 				],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372661969487794206/713303a2-894c-4d9d-9846-fd1152c9ca63.mov?ex=6b0e7bd4&is=6b0d2a54&hm=175c022638f596347f146b4ac838efc4bfe6abce66463febf1164b22744b28a5&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1370472478354313378/1372661970339233862/50d9ea8e-0a1f-497d-9394-4e38beb7b93b.mov?ex=6b0e7bd4&is=6b0d2a54&hm=0bb5bdfbb6f90fb18e765489119555b9b85e273085ece1c5f3250a44570e0383&"
+						"type": "video"
 					}
 				]
 			},
@@ -5965,8 +5880,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1378851431905366016/1378851556052566026/a7c34982-3a4b-47da-847d-17f0135b8279.png?ex=6b0dee14&is=6b0c9c94&hm=865414583904d249ce6c710783ffabafceaae2d628d274cc65382aa3f15b7e01&"
+						"type": "image"
 					}
 				]
 			},
@@ -6004,8 +5918,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367835504485077055/1367835937224265788/8086b3f3-76f0-4d8e-b5c2-fed68812a520.mp4?ex=6b0e10bc&is=6b0cbf3c&hm=eba737e4c10a6980cf571348ddb9196d9f46b3e0bc0e7dc04ea197d78ff9b74b&"
+						"type": "video"
 					}
 				]
 			},
@@ -6034,8 +5947,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367835504485077055/1379006109334896732/5d49d499-74de-4f40-a850-fc357a935e752.mp4?ex=6b0dd545&is=6b0c83c5&hm=e9785377a85a17628fcc27adfd8e7c6c3f252d94d5bd23ac5e99887b86360e06&"
+						"type": "video"
 					}
 				]
 			}
@@ -6062,8 +5974,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378846236945154108/1378854344727728229/5d49d499-74de-4f40-a850-fc357a935e752.mp4?ex=6b0df0ad&is=6b0c9f2d&hm=e909e455669e891def3078fc9f3154c4009532553bc11d436eb276e18ff16523&"
+						"type": "video"
 					}
 				]
 			},
@@ -6102,8 +6013,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1378853955681128518/1378857484487495741/9843005a-819d-4c27-886f-16e4af9789ba.mp4?ex=6b0df39a&is=6b0ca21a&hm=ddba8e6aa5b62a144f92067afc278d48324cb9292273de50b0b0b43990d14773&"
+						"type": "video"
 					}
 				]
 			},
@@ -6148,20 +6058,16 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372349799420006542/1372354601407217845/Clip1.mp4?ex=6b0e0652&is=6b0cb4d2&hm=f3a7677f2b09915ffcfe5b123ad6f08e57155e27431a3152a791af5d6fb5e169&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372349799420006542/1372354604129587301/Clip2.mp4?ex=6b0e0652&is=6b0cb4d2&hm=864e9e61f1f97323f5a8d6c288ab0a9bc390c0e324bb685224cf36c60e2dae48&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372349799420006542/1372354607845474414/Clip3.mp4?ex=6b0e0653&is=6b0cb4d3&hm=294e36729ea902a2ff1b26f371e51b483b679ee09fd04965c6ef12c460a38a37&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372349799420006542/1372354610945196032/Clip4.mp4?ex=6b0e0654&is=6b0cb4d4&hm=b4459142434391b13cc6c7116144321afe5fc07f0a6c1e9820846fa2ba2cea15&"
+						"type": "video"
 					}
 				]
 			},
@@ -6190,8 +6096,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1372349799420006542/1372399313858330755/image.png?ex=6b0e2ff6&is=6b0cde76&hm=d3946c020fc9980b8954b8acf6141fe9a0c6bc2d3c2f51100ad7d89f546838e7&"
+						"type": "image"
 					}
 				]
 			},
@@ -6377,8 +6282,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1372233474290876578/1372235741563715657/20250514_163444.jpg?ex=6b0e405f&is=6b0ceedf&hm=0df0928abce31c3aaa0c7da90effd5eea6e7e702fab6681312f04761ac9108c6&"
+						"type": "image"
 					}
 				]
 			},
@@ -6477,8 +6381,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367262880977780777/1367263024401879212/5168a9bc-4cab-4ccc-a488-64a7667b4c8e.mp4?ex=6b0df56b&is=6b0ca3eb&hm=760a1f1aa868373e498d182440775881598d7aebcda52a7ee92f0c690da3b929&"
+						"type": "video"
 					}
 				]
 			},
@@ -6634,8 +6537,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1377400377187504300/1377667378724343919/Bug_Report.mp4?ex=6b0e3c7a&is=6b0ceafa&hm=155cf27fe6600c20a2700390a95a59d475d8fb978d536a8e8b06b3c25d7e88e6&"
+						"type": "video"
 					}
 				]
 			},
@@ -6674,8 +6576,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1377711347894194180/1377711460859510834/19bad902-73bd-4bda-8bfd-5dcab601f2e0.png?ex=6b0dbcc8&is=6b0c6b48&hm=a62f8686e792f55768b55bac0f062b1917122d02d3ebfd74a3db85d5c59c8b8d&"
+						"type": "image"
 					}
 				]
 			},
@@ -6758,24 +6659,19 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169273945456681/af729f08-9124-4c00-a2d2-c65208f08707.png?ex=6b0e5a0b&is=6b0d088b&hm=0d6708033a1961ca4ff677923fadc9bbb87848e94a911e8025257be2e7a8e2e9&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169274432127037/6b0350db-94c8-497a-94bf-340e05b66d60.png?ex=6b0e5a0b&is=6b0d088b&hm=93391723d44bfbdc0a40855e848ab6bfbb1356ce749319e7ed22bb171f6beea9&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169274931118203/222ac50f-f73d-47a5-b2c5-e188e0940626.png?ex=6b0e5a0b&is=6b0d088b&hm=ec0e07546c2feef25c329f35e24d2f796a584702e390d92d573902f306f8931f&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169275359068211/a299bf62-4a49-45ca-b5ed-2c210286b5bd.png?ex=6b0e5a0b&is=6b0d088b&hm=f8768dd01e208b02af4f6bcc8f79ddb30b955184b25de8427111fecea5b486a8&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169275971567768/5312b271-d9fd-42cc-b674-2378660e6490.png?ex=6b0e5a0b&is=6b0d088b&hm=16152892fba0f02101bf71d27f02203a13d32505a7d95e6fc5f170eaaecdf7b0&"
+						"type": "image"
 					}
 				]
 			},
@@ -6792,12 +6688,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169305264324629/adcbb3ac-1712-433a-9fc4-5823a3ed6e24.mov?ex=6b0e5a12&is=6b0d0892&hm=6fb3d10930e44a9a3e84baeef43e48125f1097337e8b65eb2cb3960d43ee1487&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373169305562386473/b873ceeb-cff2-47f9-b159-a9b4e986dfd4.mov?ex=6b0e5a12&is=6b0d0892&hm=0009c24a9aa4a5e28d734d384e358f7413b4428997a669dd57f67a4f68c7ca37&"
+						"type": "video"
 					}
 				]
 			},
@@ -6814,8 +6708,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1373168918981644360/1373170313604366346/1bbc8568-4894-4e28-a442-f7ec07ac40d0.png?ex=6b0e5b03&is=6b0d0983&hm=524f00600ee55575e269f0534b49444a0a661c9ecc7617ba7196815226baa0de&"
+						"type": "image"
 					}
 				]
 			},
@@ -7036,16 +6929,13 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1372937724717301901/1372938849327644783/9c818c6b-c587-4654-9c89-ede41c8a6786.png?ex=6b0e2c31&is=6b0cdab1&hm=ccae3fe84b34425a4d18e308834cbe9f3f4e9fc41518a4e59c99667e5ab63eea&"
+						"type": "image"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372937724717301901/1372938849776570471/81f55036-18e1-44b1-abe7-81706ff42c87.mp4?ex=6b0e2c31&is=6b0cdab1&hm=341112b8011dfbcdea8c1d23aedb78994fa256fb2274f40443402379f53ee315&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372937724717301901/1372938850527088670/ec204e23-6de2-43e5-9369-1b0386f4d065.mp4?ex=6b0e2c31&is=6b0cdab1&hm=c1872b842ce31dce3e292d026e61ac239e6d03ec7aea7a64ed336f754aba89e8&"
+						"type": "video"
 					}
 				]
 			},
@@ -7089,8 +6979,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367269078825439362/1367269297847799888/8c7ddb70-63e4-4d8e-b6d1-c609ee2e4049.mov?ex=6b0dfb43&is=6b0ca9c3&hm=ce3e601d9fbf4a59e1ae29d7a700f5f86be3e4d9fe54bf923e6375b98b056a0c&"
+						"type": "video"
 					}
 				]
 			},
@@ -7189,8 +7078,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367229627520651405/1367229717194735718/c8f2bf96-971c-4950-9622-cfaaf062b7a9.mov?ex=6b0dd666&is=6b0c84e6&hm=fbb466b6a5f67b05f8301902eb03bdc40e463fac8c3217baf87a986992baea28&"
+						"type": "video"
 					}
 				]
 			},
@@ -7265,8 +7153,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367205042133925938/1367205107325861999/a947487a-aa52-49eb-808c-3c26c0bb6e23.mov?ex=6b0dbf7b&is=6b0c6dfb&hm=a9768c339ff9d4219ba886170fa0451195449b9382896ec35a1e7ed3f9024392&"
+						"type": "video"
 					}
 				]
 			},
@@ -7416,8 +7303,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367946511056371726/1367946628303949957/230b670d-c94f-4fdf-af61-53572a924e13.mov?ex=6b0dcf13&is=6b0c7d93&hm=9febb24aeb1f77e052f08a074342c7c7e42cf62e1b4b3f607120e4f1a29a4cb7&"
+						"type": "video"
 					}
 				]
 			},
@@ -7491,8 +7377,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367958164955205652/1367958312930508992/Flying_through_blocks_into_a_cave_1746216899080.mp4?ex=6b0dd9f5&is=6b0c8875&hm=b26e0674f23c1b0b3669b8a194a2540665c6c56514f9c4b018b2a02929208c1b&"
+						"type": "video"
 					}
 				]
 			},
@@ -7569,8 +7454,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367580303656353882/1367580691642060920/Unknown-2025_05_01-19_03_51.mp4?ex=6b0e7485&is=6b0d2305&hm=e6ebefb9896787cf3f808d14221cfa781ff491e48bc9d37bfa03fb8adbeb2e65&"
+						"type": "video"
 					}
 				]
 			},
@@ -7621,8 +7505,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367622826600960184/1367623045656871067/aa20ccf2-afa7-4575-9b01-d7e8442cf037.mp4?ex=6b0df337&is=6b0ca1b7&hm=1f85b821604b5c0e2b964e7e1c67edd46e1eaaec1f88e3c3d4ebfc3153cde805&"
+						"type": "video"
 					}
 				]
 			},
@@ -7668,8 +7551,7 @@
 				],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367622826600960184/1367796559080718407/a38d4273-be66-4629-a4fe-2beeb20882ea.mp4?ex=6b0dec10&is=6b0c9a90&hm=19e68c52ee8980bff91f1171f68528dc607082b0e533bc5fe6e7167daa4022a6&"
+						"type": "video"
 					}
 				]
 			},
@@ -7780,8 +7662,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367838875753386106/1367842554284081294/d63805e4-91e7-4a8d-8cd9-39c2129820c9_12.mp4?ex=6b0e16e6&is=6b0cc566&hm=40855b2828289e2abbc749f246457167bfd62e89ab3faa7af55b4f1fdf0cf841&"
+						"type": "video"
 					}
 				]
 			},
@@ -7832,8 +7713,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1375498560669225071/1375498784213045299/ScreenRecording_05-23-2025_17-32-41_1.mov?ex=6b0e41d1&is=6b0cf051&hm=fc20e91752d45ab3d73d1e8df21d54331cd9f388db4ae85af1f21f556680fabc&"
+						"type": "video"
 					}
 				]
 			},
@@ -7917,16 +7797,13 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367197689862820003/1367198344371241031/832280f3-c3ce-4a8c-b669-ae0de004b5f1.mp4?ex=6b0db92e&is=6b0c67ae&hm=6ec773303d61bdbddd2288e3dc0070e81e15790c104d5d0be79809ca7c9e9f8c&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367197689862820003/1367198345142997113/71df624e-eac4-495f-bc5f-a1b8ccf7f535.mp4?ex=6b0db92e&is=6b0c67ae&hm=a17dc2655bcc93da9f9d8932561ec554bd154d5d9b7063f215ed0b16b664b2c4&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367197689862820003/1367198345998635149/942ee697-2466-446d-a210-05df22c07bda.mp4?ex=6b0db92f&is=6b0c67af&hm=cf34b0014285bc4049130dffb77d9149c17af8b66a7142559ad7142e55f16f9d&"
+						"type": "video"
 					}
 				]
 			},
@@ -8085,8 +7962,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370537528171696250/0f611610-37e6-4ab2-8ffc-037f6fbc5222.png?ex=6b0e018a&is=6b0cb00a&hm=ae72f02187abccdfa3f92b44a6414d67a1bf9247fa49249397663c08d771d0e3&"
+						"type": "image"
 					}
 				]
 			},
@@ -8103,20 +7979,16 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846312769130627/b5c9839d-624b-44dd-a1a9-1875e7ab11b6.png?ex=6b0e785e&is=6b0d26de&hm=c757a3e419cef540ff65eb63c17bdd896347cc72d4ce0bedd5dac5e19c52f416&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846313331294359/e6414993-a911-4ad5-823f-161427f90e51.png?ex=6b0e785e&is=6b0d26de&hm=f3d161ed3c6662326bc6d9ca5e5ac66a95ce152ef55c41a08401fa2bfae41d7a&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846313859518464/2f568fb0-9589-493a-bd19-7fa6b446ae42.png?ex=6b0e785e&is=6b0d26de&hm=5305286a13ccbaf1138efe43fb9c7281848c683c0bfe6cb208ca20f7d6704c51&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1368661139730333787/1370846314518020216/e6414993-a911-4ad5-823f-161427f90e51.png?ex=6b0e785e&is=6b0d26de&hm=d46f52a3687b76368b827bc115ef60319e9525b4b2486211eaae802e86d119bd&"
+						"type": "image"
 					}
 				]
 			},
@@ -8214,8 +8086,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1372978821489229876/1372985674646556804/ae54c493-53c3-4eda-9c17-1c96c29cd8ff.mov?ex=6b0e57cd&is=6b0d064d&hm=4cfa663d0eea818986ff1b015c8e408c39bb77c2087a134aaf53d32f55ba8dfa&"
+						"type": "video"
 					}
 				]
 			},
@@ -8266,12 +8137,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1372188372709281964/1372658804344225952/ae6c34bb-a112-48c3-ad15-cbf9ffbe1e3a.png?ex=6b0dd021&is=6b0c7ea1&hm=23759f642ea9c1f665599d0a6ad2e1979e0fb7d171f836ffd6a7824ad297c621&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1372188372709281964/1372658805019775056/982294a3-b458-4098-a1a4-14f6c9310f7a.png?ex=6b0dd021&is=6b0c7ea1&hm=f14a9915bb4944d8da3485352bc40aba8247a4ecce97a19793557cd1000f4561&"
+						"type": "image"
 					}
 				]
 			}
@@ -8298,8 +8167,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1371994629355864084/1371995803043762357/975da3fc-6e1f-495b-835d-085460cb89ab.mov?ex=6b0e09a9&is=6b0cb829&hm=6edfa49b8699c9d684ee8100e8d90dc5148028384da5a677d4ea9f69ab98cc93&"
+						"type": "video"
 					}
 				]
 			},
@@ -8357,8 +8225,7 @@
 				],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1371994629355864084/1372154310456119346/image.png?ex=6b0df489&is=6b0ca309&hm=79748b90dc487ecd069317d97844a30fcf148686948d5f40c92388c837aad7ad&"
+						"type": "image"
 					}
 				]
 			},
@@ -8414,12 +8281,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367529024145981541/1367529872498364487/ebbd5795-02c2-4026-ab67-52f7ef632c14.mp4?ex=6b0e4531&is=6b0cf3b1&hm=3c8a252e32987f655ef426c05b2053cdbcd9bfe44048592e7745d8b52b217076&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367529024145981541/1367529873404461136/9b56dc9e-5caf-4704-8d43-73e5de4619b2.mp4?ex=6b0e4531&is=6b0cf3b1&hm=6d98f962507b490719b60a811baae9c448ba5e4b9c58985653ebc03a35d101b2&"
+						"type": "video"
 					}
 				]
 			},
@@ -8800,12 +8665,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1369180488656486473/1369182440869986364/fc70c976-3f90-4574-9e05-f40a990a78db.mp4?ex=6b0e5984&is=6b0d0804&hm=0398fde1d839711e168cad6a3ee497b44711daac03e23c831ed1def17c301cf1&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1369180488656486473/1369182441406992394/096584d0-f863-4ff9-b206-e80f94de8922.mp4?ex=6b0e5984&is=6b0d0804&hm=7dda472e40f0ba20f0d93d45e0570fd906a8e4b8bc6854c9b0335b1d051b5611&"
+						"type": "video"
 					}
 				]
 			},
@@ -8849,12 +8712,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1369178260021313667/1369181395229872139/6897a54a-e999-4f86-bd4c-c06608a158a8.mp4?ex=6b0e588a&is=6b0d070a&hm=1cde3bf4398f55b69dc648f45e30472c7ea0262fb6f04a533bb3214c51f93628&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1369178260021313667/1369181396106608681/64aa12ae-4368-405d-8d18-aa960e85e7db.mp4?ex=6b0e588a&is=6b0d070a&hm=78363226b4cff8301ba7b3b2ac8904922a1a5f26d07e5dd5493cb7a2dc4589d0&"
+						"type": "video"
 					}
 				]
 			},
@@ -8914,8 +8775,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367839847183810573/1367839954331238580/d8d414c4-d169-4bff-9e83-ac739dfaa86b2.mp4?ex=6b0e147a&is=6b0cc2fa&hm=a1496e56134d2c30aeb7ce564b40c8ed0b9e2e31abee710327549a0a8e68ab45&"
+						"type": "video"
 					}
 				]
 			},
@@ -8959,12 +8819,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367434245643046942/1367796201704919062/14728adb-ad39-4d35-ad33-f15d343dc354.png?ex=6b0debba&is=6b0c9a3a&hm=2d2956b6fca242e73996101be3c1ccb942ed2f845d5abb016eebffb9a6b2d648&"
+						"type": "image"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367434245643046942/1367796202363555890/7fe3ec33-4deb-473c-b7a1-833bfc07ed4f.mp4?ex=6b0debbb&is=6b0c9a3b&hm=af0715124a67ed65830afe5df81bb1187cadbd4b4346eefbc35907d1a497e599&"
+						"type": "video"
 					}
 				]
 			},
@@ -9015,12 +8873,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367620785727868929/1367621637670699088/aeea3b75-6b70-49db-a710-4d87095055a6.png?ex=6b0df1e7&is=6b0ca067&hm=b9a075cbf0670817f9c46c24ab81a415305aa29f9cdf9baf7b7a0e52b1e19e2e&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367620785727868929/1367621638694375526/13b0eff8-d6cd-4271-b55b-f995f44cf90d.png?ex=6b0df1e7&is=6b0ca067&hm=2afd19963f5617092d14a7042c2bd533e2689343fb2f3691976b2a24919e00ba&"
+						"type": "image"
 					}
 				]
 			},
@@ -9071,12 +8927,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367626606692143146/1367795797717946368/90ea6fbd-157f-4a74-8f96-22632ad7dfdb.mp4?ex=6b0deb5a&is=6b0c99da&hm=fe1a970169a63b771e285a97fe3922d9bd4aea0ab5817f99da527f20df52c10c&"
+						"type": "video"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367626606692143146/1367795798837821491/cb2258fd-1bb7-49e7-ad88-039fc58e5a3e.png?ex=6b0deb5a&is=6b0c99da&hm=68a028067f788cf84c463c4ec8597dc5a61da7bae1c64878934f01a86333d81b&"
+						"type": "image"
 					}
 				]
 			},
@@ -9093,8 +8947,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367626606692143146/1367889419587293245/ae74ed01-7930-4437-9d3b-4f2cc77b0c1e.mp4?ex=6b0e428b&is=6b0cf10b&hm=9dbca0f7c6474241b355a14338014696fc7d02b0dac2c22fc8fa0e58a2cba6bf&"
+						"type": "video"
 					}
 				]
 			},
@@ -9154,8 +9007,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367901667936305202/1367901785578143846/20250502_112907.mp4?ex=6b0e4e10&is=6b0cfc90&hm=f4c8ff72e8d3cd5e748c436b4b1a8cfa789feb65d983083c6f3bb4b32106cb21&"
+						"type": "video"
 					}
 				]
 			},
@@ -9194,8 +9046,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367899814972493894/1367900042517676142/20250502_111746.mp4?ex=6b0e4c70&is=6b0cfaf0&hm=bcfed91277876547061216015b0dcc8c21b5bcd44018078c4fef7a7ea055b08a&"
+						"type": "video"
 					}
 				]
 			},
@@ -9339,28 +9190,22 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367229999320535202/1367230321652924471/5cd48014-638f-4333-9868-0e8e63793449.mp4?ex=6b0dd6f6&is=6b0c8576&hm=08ba9148f3e0cd4f9c3705ee1310a44c536197d21447c25eedc1e48b677dbe97&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367229999320535202/1367230322374217858/0c0a7e54-f211-42df-b998-8976b6b4e5ab.mp4?ex=6b0dd6f6&is=6b0c8576&hm=f174d7d4556e580c98452174ea18cfdeb8cc7a762c1df84e51edc4ae277a7bff&"
+						"type": "video"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367229999320535202/1367230323401949256/6a19af8a-7ecb-42dd-97d3-6a197d51d6d8.png?ex=6b0dd6f7&is=6b0c8577&hm=28d09fc6748d20c622a6d16d77c4f1306b285597462b34486eb7e7c86d5002bf&"
+						"type": "image"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367229999320535202/1367230324303728670/3a80287e-1d8d-4974-abd2-747ff259fbf9.png?ex=6b0dd6f7&is=6b0c8577&hm=53ce5fca143ddd962e14ab4f6411eed4649e44c2952b5b1578b3b3f2e5bfbc2e&"
+						"type": "image"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367229999320535202/1367230324748189827/0c3025f2-0ae2-4cfa-86ad-8ffa4f8b2cbd.mp4?ex=6b0dd6f7&is=6b0c8577&hm=a7a6bd901e01c57a9a3bf4038d619f324cd815ccd31644873315092c982554ad&"
+						"type": "video"
 					},
 					{
-						"type": "image",
-						"href": "https://cdn.discordapp.com/attachments/1367229999320535202/1367230331135987845/f1134fc8-83ba-4161-8aaf-3bc2050e052d.png?ex=6b0dd6f8&is=6b0c8578&hm=96546a5229c338136f1816cf856c130b3bf6b049dd07f61f590a88e41075c31e&"
+						"type": "image"
 					}
 				]
 			},
@@ -9411,8 +9256,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367210522411274242/1367230205994864710/e1110ced-24cb-4d1e-a62e-d18b6910bd79.mp4?ex=6b0dd6db&is=6b0c855b&hm=831df1958fea39aa6609b649c4c767d14a4b3fb28a73fc73a707fedf1c3f84a5&"
+						"type": "video"
 					}
 				]
 			},
@@ -9451,8 +9295,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367226269548285952/1367226443528142899/2235e084-42da-4cb1-a70d-2b9c36355ed12.mp4?ex=6b0dd359&is=6b0c81d9&hm=1ab0d94614dd57c25f209698609e5e41937b93573c3ca6834af544923bc240f9&"
+						"type": "video"
 					}
 				]
 			},
@@ -9469,8 +9312,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367226269548285952/1367226714500890715/3fb239c1-1718-4971-97e7-ec7db2c41c04.mp4?ex=6b0dd39a&is=6b0c821a&hm=36cd4ef18e013ea3bc52a963ae61dcc8d0ee1a6df7ee3544c36348486b67b1ce&"
+						"type": "video"
 					}
 				]
 			},
@@ -9521,8 +9363,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367187130291327148/1367188452675948617/50552a98-8c03-4772-8886-b797a7254596.mov?ex=6b0e58b8&is=6b0d0738&hm=31dc47d81a7343724014967d8d118e66830aa682d61066663621cf2cc36194c1&"
+						"type": "video"
 					}
 				]
 			},
@@ -9539,8 +9380,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367187130291327148/1367188586994073730/50552a98-8c03-4772-8886-b797a7254596.mov?ex=6b0e58d8&is=6b0d0758&hm=7e538cf65f7856d7e008e247bae5d7ad6a5a7f8859bdf7c7a5c71aacb348fdf3&"
+						"type": "video"
 					}
 				]
 			},
@@ -9600,8 +9440,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367624663634542704/1367624710183059456/448c062a-66c0-4e52-9c2b-0a0de171b4a4.mp4?ex=6b0df4c4&is=6b0ca344&hm=be04bb751e5011e2fa74bf8741e3fedbb98f538fa5049429bf8ef8de199f1034&"
+						"type": "video"
 					}
 				]
 			},
@@ -9714,8 +9553,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367624663634542704/1367840487385469068/eeb1da1d-1ad5-4770-b221-c77871a760e12.mp4?ex=6b0e14f9&is=6b0cc379&hm=6ac6818bce01479b966cbfe10bc7015e0b7add1dc4f0b12d0a12bf4d8fc0b130&"
+						"type": "video"
 					}
 				]
 			}
@@ -9742,8 +9580,7 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367449243668844594/1367449909741097051/2df17966-ac48-4c80-920b-8ae2864ec10d.mp4?ex=6b0dfab8&is=6b0ca938&hm=ef29fadda49944a2a7b0bad3de82f51bc945696e9673a913bdd4d85429c0bbfa&"
+						"type": "video"
 					}
 				]
 			},
@@ -9811,12 +9648,10 @@
 				"reactions": [],
 				"attachments": [
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367592880876687560/1367593682714366012/008587e8-c77e-4012-8d61-ac55a3d22df6.mov?ex=6b0dd7de&is=6b0c865e&hm=205fa320da91f45627a92507fc7b5def148e78abd4c695e64ffc78a0378387bc&"
+						"type": "video"
 					},
 					{
-						"type": "video",
-						"href": "https://cdn.discordapp.com/attachments/1367592880876687560/1367593683444170884/d9760c9d-53de-4812-a809-91fd57db6cf4.mov?ex=6b0dd7de&is=6b0c865e&hm=e7c2f24bcd6620ee82fd06a94d5a7cb52b8d224e56e2fb4e7af81968b8ce81b0&"
+						"type": "video"
 					}
 				]
 			},
