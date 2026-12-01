@@ -54,8 +54,21 @@ export function BugDetails({ bug }: { bug: Bug }) {
 							</a>{" "}
 							• {dateToTU(new Date(reply.dateTime))?.name}
 						</span>
-						<span className={s.bugReplyTo}>{bug.replies?.find(x=>x.id===reply.replyTo)?.text.replace(/(?<=^.{60}).+$/, '...')}</span>
-						<p className={s.bugReplyText}>{reply.text}</p>
+						<span className={s.bugReplyTo}>
+							{[bug.replies?.find((x) => x.id === reply.replyTo)]
+								.filter((x) => !!x)
+								.map((replyTo) => (
+									<a href={"#" + replyTo.id} className={s.bugReplyToLink}>
+										<span className={s.bugReplyToUsername}>
+											{replyTo.user.displayName}
+										</span>{' '}
+										{replyTo.text.replace(/(?<=^.{60}).+$/, "...")}
+									</a>
+								))}
+						</span>
+						<p className={s.bugReplyText} id={reply.id}>
+							{reply.text}
+						</p>
 						<span className={s.bugReplyAttachments}>
 							{reply.attachments?.map((attachment, i) => (
 								<a key={i} className={s.bugReplyAttachment} title="Go to original message to view attachment">

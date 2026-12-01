@@ -83,6 +83,10 @@
 .bugReplyText {
 	margin-block: 0;
 	margin-inline: 0.5rem;
+
+	:has(> &:target) {
+		background: #dd44;
+	}
 }
 
 .bugReplyAttachments:not(:empty) {
@@ -96,6 +100,7 @@
 	background-color: #c3ceec;
 	border-radius: 0.25rem;
 	padding: 0.1rem 0.25rem;
+	font-size: 2rem;
 	text-decoration: none;
 	cursor: default;
 }
@@ -116,6 +121,15 @@
 	&::before {
 		content: " ↪ ";
 	}
+}
+
+.bugReplyToUsername {
+	font-weight: bold;
+	margin-inline: 0.1rem;
+}
+
+.bugReplyToLink {
+	text-decoration: none;
 }
 
 .bugReplyReactions:not(:empty) {
