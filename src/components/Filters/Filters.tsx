@@ -11,6 +11,9 @@ type FiltersProps = {
 	setFilteredBugs: (bugs: Bug[]) => void;
 };
 
+type Status = "triaged" | "stale" | "pending" | null;
+type Sort = { type: "created" | "comments" | "votes"; dir: "asc" | "desc" };
+
 export function Filters({ setFilteredBugs }: FiltersProps) {
 	const hashParams = useMemo(() => new URLSearchParams(location.hash.slice(1)), [location.hash]);
 	const getHashParam = (key: string) => decodeURIComponent(hashParams.get(key) ?? "") || null;
@@ -24,8 +27,8 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 
 	const [search, setSearch] = useState<string | null>(null);
 	const [dateRange, setDateRange] = useState<{ min: Date; max: Date | null } | null>(queryFilters.version ? tuToDateRange(queryFilters.version) : null);
-	const [status, setStatus] = useState<"triaged" | "untriaged" | null>(queryFilters.status as "triaged" | "untriaged" | null);
-	const [sort, setSort] = useState<{ type: "created" | "comments" | "votes"; dir: "asc" | "desc" }>({ type: "created", dir: "desc" });
+	const [status, setStatus] = useState<Status>(queryFilters.status as Status);
+	const [sort, setSort] = useState<Sort>({ type: "created", dir: "desc" });
 
 	useEffect(() => {
 		const sortFn = (a: Bug, b: Bug) => {
@@ -40,10 +43,24 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 					return (getCount(a) - getCount(b)) * dir;
 			}
 		};
+		const oneDay = 24 * 60 * 60 * 1000;
 		const inclusionFilter = (bug: Bug) => {
 			const matchesSearch = !search || JSON.stringify(Object.values(bug)).toLocaleLowerCase().includes(search.toLocaleLowerCase());
 			const matchesDateRange = !dateRange || (new Date(bug.dateTime) >= dateRange.min && (!dateRange.max || new Date(bug.dateTime) <= dateRange.max));
-			const matchesStatus = !status || (status === "triaged") === isBugTriaged(bug);
+			const matchesStatus = (() => {
+				const isTriaged = isBugTriaged(bug);
+				const createdWithinLastMonth = new Date(bug.dateTime) >= new Date(Date.now() - 30 * oneDay);
+				switch (status) {
+					case "triaged":
+						return isTriaged;
+					case "pending":
+						return !isTriaged && createdWithinLastMonth;
+					case "stale":
+						return !isTriaged && !createdWithinLastMonth;
+					default:
+						return true;
+				}
+			})();
 			return matchesSearch && matchesDateRange && matchesStatus;
 		};
 		const newBugs = bugs.filter(inclusionFilter).sort(sortFn);
@@ -76,7 +93,7 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 				<>Status: </>
 				<select
 					onChange={({ target: { value } }) => {
-						const newStatus = !value ? null : (value as "triaged" | "untriaged");
+						const newStatus = !value ? null : (value as Status);
 						setStatus(newStatus);
 						setHashParam("status", newStatus);
 						location.hash = "#" + hashParams.toString();
@@ -84,8 +101,9 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 					defaultValue={queryFilters.status ?? ""}
 				>
 					<option></option>
+					<option value="pending">Pending</option>
 					<option value="triaged">Triaged</option>
-					<option value="untriaged">Stale</option>
+					<option value="stale">Stale</option>
 				</select>
 			</label>
 			<label className={s.label}>
