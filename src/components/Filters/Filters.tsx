@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Bug } from "../../types/Bug";
 import { isBugTriaged } from "../../utils/isBugTriaged";
 import bugs from "../../data/bugs.json" with { type: "json" };
+import { useSearchParams } from "react-router";
 
 type FiltersProps = {
 	setFilteredBugs: (bugs: Bug[]) => void;
@@ -15,15 +16,17 @@ type Status = "triaged" | "stale" | "pending" | null;
 type Sort = { type: "created" | "comments" | "votes"; dir: "asc" | "desc" };
 
 export function Filters({ setFilteredBugs }: FiltersProps) {
-	const hashParams = useMemo(() => new URLSearchParams(location.hash.slice(1)), [location.hash]);
-	const getHashParam = (key: string) => decodeURIComponent(hashParams.get(key) ?? "") || null;
+	const [searchParams, setSearchParams] = useSearchParams();
+	const getSearchParam = (key: string) => decodeURIComponent(searchParams.get(key) ?? "") || null;
 	const queryFilters = {
-		version: getHashParam("version"),
-		status: getHashParam("status"),
+		version: getSearchParam("version"),
+		status: getSearchParam("status"),
 	};
-	const setHashParam = (key: keyof typeof queryFilters, value: string | null) => {
-		value ? hashParams.set(key, value) : hashParams.delete(key);
-	};
+	const setSearchParam = (key: keyof typeof queryFilters, value: string | null) =>
+		setSearchParams((prev) => {
+			value ? prev.set(key, value) : prev.delete(key);
+			return prev;
+		});
 
 	const [search, setSearch] = useState<string | null>(null);
 	const [dateRange, setDateRange] = useState<{ min: Date; max: Date | null } | null>(queryFilters.version ? tuToDateRange(queryFilters.version) : null);
@@ -78,8 +81,7 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 				<select
 					onChange={({ target: { value } }) => {
 						setDateRange(!value ? null : tuToDateRange(value));
-						setHashParam("version", value);
-						location.hash = "#" + hashParams.toString();
+						setSearchParam("version", value);
 					}}
 					defaultValue={queryFilters.version ?? ""}
 				>
@@ -95,8 +97,7 @@ export function Filters({ setFilteredBugs }: FiltersProps) {
 					onChange={({ target: { value } }) => {
 						const newStatus = !value ? null : (value as Status);
 						setStatus(newStatus);
-						setHashParam("status", newStatus);
-						location.hash = "#" + hashParams.toString();
+						setSearchParam("status", newStatus);
 					}}
 					defaultValue={queryFilters.status ?? ""}
 				>
