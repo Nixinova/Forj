@@ -1,2 +1,3 @@
+/:splat                                                     /                                                           200     # Routing
 https://forj.nixinova.com/ id=:bug                          https://bugs.reforj.dev/:bug                                301!
 https://forj.nixinova.com/                                  https://bugs.reforj.dev/                                    301!
