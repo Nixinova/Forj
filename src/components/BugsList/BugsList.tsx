@@ -8,9 +8,10 @@ import { BugDetails } from "../BugDetails/BugDetails";
 import { dateToTU } from "../../utils/dateToTU";
 import { isBugTriaged } from "../../utils/isBugTriaged";
 import { formatDate } from "../../utils/formatDate";
-import { useNavigate } from "react-router";
+import { useNavigate, useSearchParams } from "react-router";
 
 export function BugsList() {
+	const [searchParams] = useSearchParams();
 	const navigate = useNavigate();
 	const urlBugId = location.pathname.slice(1);
 	const [bugsList, setFilteredBugs] = useState<Bug[]>(bugs);
@@ -25,7 +26,7 @@ export function BugsList() {
 						key={bug.id}
 						className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")}
 						onClick={() => {
-							navigate(`/${bug.id}`);
+							navigate(`/${bug.id}?${searchParams}`);
 							setSelectedBug(bugs.find((b) => b.id === bug.id) ?? null);
 						}}
 					>
