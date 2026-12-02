@@ -23,11 +23,25 @@
 	},
 	{
 		"title": "Water flowing on diagonal blocks leaves gaps",
+		"reactions": [],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1573605728910966814",
 		"id": "1amz0xe67b6",
 		"description": "I generated a new world and explored it, and in a hilly forest I saw a waterfall which had gaps every few blocks and just flowed on \"air\"\n",
 		"dateTime": "2026-11-21T07:47:21.953Z",
-		"reactions": []
+		"replies": [
+			{
+				"url": "https://discord.com/channels/1212769882001776650/1573605728910966814/1577240925313171517",
+				"id": "1577240925313171517",
+				"user": {
+					"displayName": "4JNeil",
+					"colour": "rgb(182, 18, 18)",
+					"specialRole": "4J Studios"
+				},
+				"text": "Hello, thanks for the bug report. We are aware of some issues with the way waterfalls are generating in worlds, and this is one of them. It's quite an involved fix but we're hoping to resolve it in a future update.",
+				"dateTime": "2026-12-01T08:32:20.314Z",
+				"reactions": []
+			}
+		]
 	},
 	{
 		"title": "Blue screened while swimming glitched thought a block",
@@ -3693,12 +3707,6 @@
 	},
 	{
 		"title": "Select tool not working properly",
-		"reactions": [
-			{
-				"emoji": "👍",
-				"count": 1
-			}
-		],
 		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1382861388950798346",
 		"id": "8699dvgcm",
 		"description": "Started to play the tutorial and noticed pressing and holding b would not bring up the select tool. Was live streaming so everything's documented. When I would rotate the ls while holding b the select menu would flicker and dissapear.\n\n\nhttps://www.youtube.com/live/5YM_bhIVVnc?si=C2humhLVHjrBdx8U\n\n\nPlease watch there are also movement bugs running etc.\n\n\n\n\n",
@@ -9713,6 +9721,28 @@
 						"count": 2
 					}
 				]
+			}
+		]
+	},
+	{
+		"title": "game crash due to seed?",
+		"reactions": [],
+		"url": "https://discord.com/channels/1212769882001776650/1365334376094892102/threads/1577073809465409557",
+		"id": "1amz0xe7eh0",
+		"description": "so I have a world I have been playing for a while and in the world using the portal I have made another 1 or 2 worlds using the same seed when I tried doing it again my game crashed when I try loading into the world my game freezes and I have to exit the game all together\n",
+		"dateTime": "2026-11-30T21:28:16.791Z",
+		"replies": [
+			{
+				"url": "https://discord.com/channels/1212769882001776650/1577073809465409557/1577277326851444790",
+				"id": "1577277326851444790",
+				"user": {
+					"displayName": "4JNeil",
+					"colour": "rgb(182, 18, 18)",
+					"specialRole": "4J Studios"
+				},
+				"text": "Hey, thanks for reporting this issue. Unable to reproduce this, however, we have encountered similar issues in the past so the team will continue to investigate when they can 🙂",
+				"dateTime": "2026-12-01T10:56:59.117Z",
+				"reactions": []
 			}
 		]
 	}
