@@ -8,11 +8,13 @@ import { BugDetails } from "../BugDetails/BugDetails";
 import { dateToTU } from "../../utils/dateToTU";
 import { isBugTriaged } from "../../utils/isBugTriaged";
 import { formatDate } from "../../utils/formatDate";
-import { getUrlBug, saveUrlBug } from "../../utils/urlNav";
+import { useNavigate } from "react-router";
 
 export function BugsList() {
-	const [selectedBug, setSelectedBug] = useState<Bug | null>(getUrlBug());
+	const navigate = useNavigate();
+	const urlBugId = location.pathname.slice(1);
 	const [bugsList, setFilteredBugs] = useState<Bug[]>(bugs);
+	const [selectedBug, setSelectedBug] = useState<Bug | null>(urlBugId ? (bugs.find((b) => b.id === urlBugId) ?? null) : null);
 
 	return (
 		<div className={s.bugsList}>
@@ -23,8 +25,8 @@ export function BugsList() {
 						key={bug.id}
 						className={[s.bugItem, selectedBug?.id === bug.id ? s.selectedBugItem : ""].join(" ")}
 						onClick={() => {
-							setSelectedBug(bug);
-							saveUrlBug(bug.id);
+							navigate(`/${bug.id}`);
+							setSelectedBug(bugs.find((b) => b.id === bug.id) ?? null);
 						}}
 					>
 						<h2 className={s.bugTitle}>{bug.title}</h2>
